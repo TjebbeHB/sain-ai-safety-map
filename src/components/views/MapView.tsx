@@ -767,7 +767,7 @@ export const MapView: React.FC<MapViewProps> = React.memo(({
         const lng = coords[0];
         const lat = coords[1];
         if (Number.isNaN(lng) || Number.isNaN(lat)) continue;
-        if (lng < 3.10 || lng > 5.80 || lat < 51.10 || lat > 52.90) continue;
+        if (lng < NL_MAX_BOUNDS[0][0] || lng > NL_MAX_BOUNDS[1][0] || lat < NL_MAX_BOUNDS[0][1] || lat > NL_MAX_BOUNDS[1][1]) continue;
 
         const clusterId = feat.properties?.cluster_id;
         if (clusterId == null) continue;
