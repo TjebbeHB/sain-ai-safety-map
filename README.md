@@ -5,6 +5,8 @@ universities of applied sciences (hogescholen), ELLIS units, government bodies a
 civil society, student groups, companies, compute and funders. Built by and for
 [SAIN — Safe AI Netherlands](https://safeainetherlands.org).
 
+**Open the map:** https://tjebbehb.github.io/sain-ai-safety-map/
+
 The map has one clear use inside SAIN: finding the strongest collaborators for each chapter, in particular for the
 new chapters in **The Hague & Delft** and **Eindhoven**. See
 [docs/strategic-collaborators.md](docs/strategic-collaborators.md) for the ranked lists.
@@ -114,7 +116,7 @@ largely as is; this edition
 - switches off the generated organisation dossiers, event reports and invitation emails (their templates were written
   for the energy study; see `ENABLE_REPORTS` in `src/lib/publicEdition.ts`).
 
-The upstream repository has no licence file. Check with its author before publishing this code more widely.
+The upstream repository has no licence file.
 
 ## Status
 
