@@ -83,6 +83,12 @@
   "lng": 6.850565,
   "match": "Drienerlolaan 5A, 7522NB Enschede"
  },
+ "address|Edisonweg 4, 4382 NW Vlissingen": {
+  "kind": "address",
+  "lat": 51.451659,
+  "lng": 3.589066,
+  "match": "Edisonweg 4a, 4382NW Vlissingen"
+ },
  "address|Emmasingel 1, 9726 AH Groningen": {
   "kind": "address",
   "lat": 53.212131,
@@ -454,6 +460,144 @@
   "lat": 52.061217,
   "lng": 5.107633,
   "match": "Winthontlaan 2, 3526KV Utrecht"
+ },
+ "citycentre|'s-Gravenhage": {
+  "kind": "city",
+  "lat": 52.074946,
+  "lng": 4.26968,
+  "match": "Den Haag, Zuid-Holland, Nederland"
+ },
+ "citycentre|Amstelveen": {
+  "kind": "city",
+  "lat": 52.286218,
+  "lng": 4.852649,
+  "match": "Amstelveen, Noord-Holland, Nederland"
+ },
+ "citycentre|Amsterdam": {
+  "kind": "city",
+  "lat": 52.37308,
+  "lng": 4.892453,
+  "match": "Amsterdam, Noord-Holland, Nederland"
+ },
+ "citycentre|Apeldoorn": {
+  "kind": "city",
+  "lat": 52.179574,
+  "lng": 5.930078,
+  "match": "Apeldoorn, Gelderland, Nederland"
+ },
+ "citycentre|Delft": {
+  "kind": "city",
+  "lat": 52.011402,
+  "lng": 4.35839,
+  "match": "Delft, Zuid-Holland, Nederland"
+ },
+ "citycentre|Eindhoven": {
+  "kind": "city",
+  "lat": 51.439265,
+  "lng": 5.478633,
+  "match": "Eindhoven, Noord-Brabant, Nederland"
+ },
+ "citycentre|Enschede": {
+  "kind": "city",
+  "lat": 52.220985,
+  "lng": 6.894054,
+  "match": "Enschede, Overijssel, Nederland"
+ },
+ "citycentre|Groningen": {
+  "kind": "city",
+  "lat": 53.219065,
+  "lng": 6.568008,
+  "match": "Groningen, Nederland"
+ },
+ "citycentre|Heerlen": {
+  "kind": "city",
+  "lat": 50.877524,
+  "lng": 5.981507,
+  "match": "Heerlen, Limburg, Nederland"
+ },
+ "citycentre|Hilversum": {
+  "kind": "city",
+  "lat": 52.231587,
+  "lng": 5.173494,
+  "match": "Hilversum, Noord-Holland, Nederland"
+ },
+ "citycentre|Leeuwarden": {
+  "kind": "city",
+  "lat": 53.200594,
+  "lng": 5.791855,
+  "match": "Leeuwarden, Fryslân, Nederland"
+ },
+ "citycentre|Leiden": {
+  "kind": "city",
+  "lat": 52.151816,
+  "lng": 4.481109,
+  "match": "Leiden, Zuid-Holland, Nederland"
+ },
+ "citycentre|Maastricht": {
+  "kind": "city",
+  "lat": 50.857985,
+  "lng": 5.696988,
+  "match": "Maastricht, Limburg, Nederland"
+ },
+ "citycentre|Nijmegen": {
+  "kind": "city",
+  "lat": 51.847495,
+  "lng": 5.863777,
+  "match": "Nijmegen, Gelderland, Nederland"
+ },
+ "citycentre|Rijswijk": {
+  "kind": "city",
+  "lat": 52.044626,
+  "lng": 4.318822,
+  "match": "Rijswijk, Zuid-Holland, Nederland"
+ },
+ "citycentre|Rotterdam": {
+  "kind": "city",
+  "lat": 51.924442,
+  "lng": 4.47775,
+  "match": "Rotterdam, Zuid-Holland, Nederland"
+ },
+ "citycentre|Tilburg": {
+  "kind": "city",
+  "lat": 51.585619,
+  "lng": 5.066062,
+  "match": "Tilburg, Noord-Brabant, Nederland"
+ },
+ "citycentre|Utrecht": {
+  "kind": "city",
+  "lat": 52.084192,
+  "lng": 5.098803,
+  "match": "Utrecht, Nederland"
+ },
+ "citycentre|Veldhoven": {
+  "kind": "city",
+  "lat": 51.407706,
+  "lng": 5.392731,
+  "match": "Veldhoven, Noord-Brabant, Nederland"
+ },
+ "citycentre|Vlissingen": {
+  "kind": "city",
+  "lat": 51.494339,
+  "lng": 3.415006,
+  "match": "Vlissingen, Zeeland, Nederland"
+ },
+ "citycentre|Wageningen": {
+  "kind": "city",
+  "lat": 51.968582,
+  "lng": 5.668298,
+  "match": "Wageningen, Gelderland, Nederland"
+ },
+ "citycentre|Zoetermeer": {
+  "kind": "city",
+  "lat": 52.062289,
+  "lng": 4.487755,
+  "match": "Zoetermeer, Zuid-Holland, Nederland"
+ },
+ "citycentre|Zwolle": {
+  "kind": "city",
+  "lat": 52.514565,
+  "lng": 6.09772,
+  "match": "Zwolle, Overijssel, Nederland"
  },
  "city|'s-Gravenhage": {
   "kind": "city",

@@ -69,6 +69,9 @@
     "SAIN-SAIN": {
       "city": "Groningen",
       "address": "Hereplein 4, 9711 GA Groningen"
+    },
+    "SAIN-HZ": {
+      "address": "Edisonweg 4, 4382 NW Vlissingen"
     }
   },
   "curatedRegions": [

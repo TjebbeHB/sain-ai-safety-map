@@ -67,7 +67,23 @@ REGION_PILLAR_BONUS = {
 # Geocoding
 # --------------------------------------------------------------------------------------------------------------
 
+def osm_city_centre(city: str) -> dict | None:
+    """City-centre point (the OSM place node) from Nominatim; PDOK only has municipality-area centroids."""
+    params = {"q": f"{city}, Netherlands", "format": "jsonv2", "limit": "1", "featureType": "settlement"}
+    url = f"https://nominatim.openstreetmap.org/search?{urllib.parse.urlencode(params)}"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        docs = json.load(resp)
+    if not docs:
+        return None
+    time.sleep(1.1)  # Nominatim usage policy: at most one request per second
+    return {"lng": round(float(docs[0]["lon"]), 6), "lat": round(float(docs[0]["lat"]), 6),
+            "match": docs[0].get("display_name"), "kind": "city"}
+
+
 def pdok_lookup(query: str, kind: str) -> dict | None:
+    if kind == "city":
+        return osm_city_centre(query)
     fq = "type:adres" if kind == "address" else "type:woonplaats"
     params = {"q": query, "rows": "1", "fl": "centroide_ll,weergavenaam,type,score", "fq": fq}
     url = f"{PDOK}?{urllib.parse.urlencode(params)}"
@@ -97,7 +113,7 @@ def geocode(org: dict, cache: dict, offline: bool) -> dict | None:
     if city:
         candidates.append(("city", CITY_QUERY_FIXES.get(city.lower(), city)))
     for kind, query in candidates:
-        key = f"{kind}|{query}"
+        key = f"{kind}|{query}" if kind == "address" else f"citycentre|{query}"
         if key in cache:
             hit = cache[key]
         elif offline:
