@@ -1,0 +1,954 @@
+{
+  "agent": "community",
+  "note": "Dutch AI-safety / EA community and field-building layer (EA local and university groups, student AI societies, study associations, rationalist and AI meetup communities); checked on live pages, 1 December 2026.",
+  "organizations": [
+    {
+      "name": "Effective Altruism Amsterdam",
+      "shortName": "EA Amsterdam",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "EDUCATION",
+        "EXISTENTIAL_RISK",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.eaamsterdam.com/",
+      "description": "Effective-altruism community in Amsterdam with a student branch (listed by EA Netherlands as the group for UvA, VU Amsterdam and Amsterdam University College) and a young-professionals branch. It runs a free six-week Introductory EA Fellowship starting each January, monthly drinks, talks and workshops, and hosts AI-related evenings such as a 'Should we pause AI?' talk and discussion with PauseAI at UvA Roeterseiland and 'Wine, dine and zine: Imagining AI Futures' (December 2026), which covers AI safety and governance and points participants to SAIN Amsterdam. It co-organises the EA Netherlands UnConference Winter 2027.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Introductory EA Fellowship",
+          "category": "Programme"
+        },
+        {
+          "name": "Young Professionals meetup",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Introductory EA Fellowship (six weeks, January)",
+        "Wine, dine and zine: Imagining AI Futures (Dec 2026)",
+        "EA Netherlands UnConference Winter 2027 (co-organiser)"
+      ],
+      "relationships": [
+        {
+          "partner": "Effective Altruism Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by EA Netherlands as the university group for UvA, VU and AUC and as the Amsterdam city group; co-organises the EA Netherlands UnConference Winter 2027",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        },
+        {
+          "partner": "PauseAI Netherlands",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Hosted a public talk and discussion 'Should we pause AI?' with a PauseAI speaker at UvA Roeterseiland",
+          "source": "https://luma.com/kjf4wp51"
+        },
+        {
+          "partner": "SAIN Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EA Amsterdam's AI-futures evening points participants to SAIN Amsterdam as the local AI-safety initiative",
+          "source": "https://www.meetup.com/effectiefaltruisme/"
+        },
+        {
+          "partner": "BlueDot Impact",
+          "partnerCountry": "GB",
+          "type": "collaboration",
+          "description": "Supported EA Amsterdam's 'Imagining AI Futures' evening",
+          "source": "https://www.meetup.com/effectiefaltruisme/"
+        },
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EA Netherlands lists EA Amsterdam as the university group for UvA students",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        },
+        {
+          "partner": "Vrije Universiteit Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EA Netherlands lists EA Amsterdam as the university group for VU students",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        }
+      ],
+      "chapterNote": "Its fellowship alumni and monthly socials are a steady feeder audience for SAIN Amsterdam's courses; AI-themed EA evenings are easy to co-host or cross-promote.",
+      "sources": [
+        "https://www.eaamsterdam.com/",
+        "https://linktr.ee/eaamsterdam",
+        "https://effectiefaltruisme.nl/en/join-a-group",
+        "https://www.meetup.com/effectiefaltruisme/",
+        "https://luma.com/eanetherlands",
+        "https://luma.com/kjf4wp51"
+      ]
+    },
+    {
+      "name": "Effective Altruism Leiden",
+      "shortName": "EA Leiden",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "EDUCATION"
+      ],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://www.ealeiden.org/",
+      "description": "Student-focused effective-altruism group in Leiden that EA Netherlands lists as the Leiden University group; the EA Forum describes it as a city-plus-student group. Its mission is to help students use their careers and resources to do the most good, and it communicates mainly through a WhatsApp community, Instagram and LinkedIn. No AI-safety activity or dated 2025-2026 events are shown on its site, so its current activity level is unclear.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Effective Altruism Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by EA Netherlands as the university group for Leiden University",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        },
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EA Netherlands lists EA Leiden as the student group for Leiden University",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        }
+      ],
+      "chapterNote": "The only EA student group on the Leiden side of the Leiden-The Hague corridor: SAIN The Hague could co-promote its governance course and intro talks to Leiden students through this group's WhatsApp community.",
+      "sources": [
+        "https://www.ealeiden.org/",
+        "https://effectiefaltruisme.nl/en/join-a-group",
+        "https://forum-bots.effectivealtruism.org/groups/DGhFzyj7a89ep9XJn"
+      ]
+    },
+    {
+      "name": "Effective Altruism Tilburg",
+      "shortName": "EA Tilburg",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "EDUCATION",
+        "AI_GOVERNANCE",
+        "EXISTENTIAL_RISK"
+      ],
+      "city": "Tilburg",
+      "address": null,
+      "website": "https://www.eatilburg.nl/",
+      "description": "Student effective-altruism community that EA Netherlands lists as the Tilburg University group. It runs introductory fellowships, talks, discussion groups, career-planning groups and socials, offers career guidance, collaborates with other Dutch EA university groups and travels to EA conferences. Its teams include the Tilburg AI Safety Initiative, which runs an in-person AI Governance Fellowship at Tilburg University, an Effective Animal Advocacy Group and an Understanding Society team; it also organised a live Q&A with OpenAI researchers.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Tilburg AI Safety Initiative",
+          "category": "Team"
+        },
+        {
+          "name": "Effective Animal Advocacy Group",
+          "category": "Team"
+        },
+        {
+          "name": "Understanding Society",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Introductory EA fellowship",
+        "AI Governance Fellowship (via TAISI)"
+      ],
+      "relationships": [
+        {
+          "partner": "Tilburg AI Safety Initiative",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "TAISI is EA Tilburg's AI-safety team",
+          "source": "https://www.eatilburg.nl/ai-safety-initiative"
+        },
+        {
+          "partner": "Effective Altruism Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by EA Netherlands as the university group for Tilburg University",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        },
+        {
+          "partner": "Tilburg University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EA Netherlands lists EA Tilburg as the Tilburg University group; its AI Governance Fellowship meets at the university",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        },
+        {
+          "partner": "Eindhoven AI Safety Team",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "EA Tilburg's AI-safety team refers students to the Eindhoven team's technical AI Safety Fundamentals programme while running the governance track itself",
+          "source": "https://www.eatilburg.nl/ai-safety-initiative"
+        }
+      ],
+      "chapterNote": "Tilburg is in SAIN Eindhoven's catchment: EA Tilburg and its AI-safety team could share speakers with SAIN Eindhoven or run a joint governance cohort, with Tilburg taking governance and Eindhoven the technical track.",
+      "sources": [
+        "https://www.eatilburg.nl/",
+        "https://www.eatilburg.nl/ai-safety-initiative",
+        "https://effectiefaltruisme.nl/en/join-a-group"
+      ]
+    },
+    {
+      "name": "Impact Makers Utrecht",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "EDUCATION"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.impactmakersutrecht.nl/",
+      "description": "Volunteer-run student movement founded by Utrecht University students about three years ago, which EA Netherlands lists as the Utrecht university group. Its main offer is a free Fellowship Programme (four sessions over eight weeks in groups of four to eight) that takes students from a broad ambition to a concrete action plan, plus info evenings at Bibliotheek Neude hosted by Huis van Actief Burgerschap; it reports four or more fellowship rounds and more than 50 participants. It has no AI-safety-specific programme; the EA Forum still lists an older 'Effective Altruism Utrecht University' group.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Effective Altruism Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by EA Netherlands as the Utrecht university group",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        },
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Student movement founded by Utrecht University students",
+          "source": "https://www.impactmakersutrecht.nl/"
+        }
+      ],
+      "chapterNote": "SAIN Utrecht could offer an AI-safety session or career talk to fellowship cohorts, since Impact Makers' alumni are students actively looking for impactful paths.",
+      "sources": [
+        "https://www.impactmakersutrecht.nl/",
+        "https://effectiefaltruisme.nl/en/join-a-group",
+        "https://forum-bots.effectivealtruism.org/groups/vHYQzFL78rdXhTpSc"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence Student Organization",
+      "shortName": "AISO",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.aisoamsterdam.com/",
+      "description": "Student-led non-profit based at the University of Amsterdam that educates students about AI through regular talks with AI experts, academics and entrepreneurs, conferences and hackathons, and presents itself as the Netherlands' leading student AI hub. In 2026 it co-organised the AI for Water Hackathon with the UvA (28 October 2026, REC Impact), and it supported the student-run AI Spring Amsterdam reading group and the 'Summer Readings: AI Papers Showcase' with Spring Labs and SAIN Amsterdam at VU Amsterdam. Its programme is mostly general AI and industry; safety appears occasionally.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI for Water Hackathon (Oct 2026)",
+        "Summer Readings: AI Papers Showcase (with Spring Labs and SAIN Amsterdam)"
+      ],
+      "relationships": [
+        {
+          "partner": "SAIN Amsterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-supported the 'Summer Readings: AI Papers Showcase' at VU Amsterdam",
+          "source": "https://luma.com/su9n5l8s"
+        },
+        {
+          "partner": "Spring Labs",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-organises the AI Spring Amsterdam reading group and its closing papers showcase",
+          "source": "https://luma.com/su9n5l8s"
+        },
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-organised the 2026 AI for Water Hackathon with the UvA; AISO is based at the UvA",
+          "source": "https://student.uva.nl/en/events/2026-ai-for-water-hackathon"
+        }
+      ],
+      "chapterNote": "Largest student AI audience in Amsterdam: SAIN Amsterdam already co-ran an event with AISO and can keep using it to recruit for courses and to place safety talks in AISO's programme.",
+      "sources": [
+        "https://www.aisoamsterdam.com/",
+        "https://www.meetup.com/aiso-network",
+        "https://student.uva.nl/en/events/2026-ai-for-water-hackathon",
+        "https://luma.com/su9n5l8s"
+      ]
+    },
+    {
+      "name": "Spring Labs",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "ALIGNMENT",
+        "INTERPRETABILITY",
+        "FOUNDATION_MODELS",
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": null,
+      "description": "Young student-led community in Amsterdam focused on foundational AI research. It runs AI Spring Amsterdam, a weekly in-person reading group (one paper and one companion piece per week, 60-90 minute discussions) that rotates through foundations, state of the art, AI safety and a free topic, meeting at VU Amsterdam in 2026. It closed its spring season with a 'Summer Readings: AI Papers Showcase' supported by AISO and SAIN Amsterdam.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [
+        {
+          "name": "AI Spring Amsterdam reading group",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "AI Spring Amsterdam weekly reading group",
+        "Summer Readings: AI Papers Showcase"
+      ],
+      "relationships": [
+        {
+          "partner": "Artificial Intelligence Student Organization",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-organises the AI Spring Amsterdam reading group and showcase with AISO",
+          "source": "https://luma.com/su9n5l8s"
+        },
+        {
+          "partner": "SAIN Amsterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "SAIN Amsterdam supported Spring Labs' papers showcase at VU Amsterdam",
+          "source": "https://luma.com/su9n5l8s"
+        }
+      ],
+      "chapterNote": "A ready-made technical reading group whose safety weeks overlap with SAIN Amsterdam's discussion group; merging calendars or sharing facilitators would avoid duplicated effort.",
+      "sources": [
+        "https://luma.com/su9n5l8s",
+        "https://michelexyz.github.io/ai-spring-amsterdam/"
+      ]
+    },
+    {
+      "name": "Amsterdam AI",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "FIELD_BUILDING",
+        "EDUCATION",
+        "HEALTH_AI"
+      ],
+      "city": "Amsterdam",
+      "address": "LAB42, Science Park 900, 1098 XH Amsterdam",
+      "website": "https://amsterdamai.com/",
+      "description": "Amsterdam network for responsible AI in the service sector, society and health care, built on a quadruple helix of knowledge institutions, government, business and society; its stated focus is the human-centred, fair, safe and reliable application of AI. It brings together AI labs (ELSA Labs, ICAI Labs and HvA labs), cases and communities, publishes a newsletter and runs events, including the annual AI020 day in Amsterdam (keynotes, workshops, startup pitches and an AI Salon) where SAIN Amsterdam has presented. Partners include UvA, VU Amsterdam, the Amsterdam University of Applied Sciences, Amsterdam UMC, CWI, the City of Amsterdam and the Amsterdam Economic Board.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI020 annual AI event",
+        "Amsterdam AI newsletter and community events"
+      ],
+      "relationships": [
+        {
+          "partner": "SAIN Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "SAIN Amsterdam presented at Amsterdam AI's AI020 conference",
+          "source": "https://safeainetherlands.org/chapters/amsterdam"
+        },
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed as an education and research partner",
+          "source": "https://amsterdamai.com/partners"
+        },
+        {
+          "partner": "Vrije Universiteit Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed as an education and research partner",
+          "source": "https://amsterdamai.com/partners"
+        },
+        {
+          "partner": "Amsterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed as an education and research partner; HvA labs are part of the network's AI labs",
+          "source": "https://amsterdamai.com/partners"
+        },
+        {
+          "partner": "Centrum Wiskunde & Informatica",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed as an education and research partner",
+          "source": "https://amsterdamai.com/partners"
+        },
+        {
+          "partner": "Innovation Center for Artificial Intelligence",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "ICAI Labs are listed among the network's AI labs",
+          "source": "https://amsterdamai.com/"
+        }
+      ],
+      "chapterNote": "AI020 and Amsterdam AI's event calendar give SAIN Amsterdam a stage in front of students, companies and researchers; a recurring AI-safety slot at AI020 is a realistic ask.",
+      "sources": [
+        "https://amsterdamai.com/",
+        "https://amsterdamai.com/partners",
+        "https://illc.uva.nl/NewsandEvents/Events/Upcoming-Events/newsitem/15588/17-April-2025-AI020-2025"
+      ]
+    },
+    {
+      "name": "Study Association Cover",
+      "shortName": "Cover",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://svcover.nl/",
+      "description": "Study association for students of Artificial Intelligence, Computing Science and Computational Cognitive Science at the University of Groningen, with more than 1,000 members of whom about 100 are active in committees; its room is in the Bernoulliborg. It has co-hosted AI-safety activities with AISIG (now SAIN Groningen), including an AI Safety Talk at the RUG AI programme's lustrum (November 2023) and an AISIG x Cover pub quiz (December 2024).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "SAIN Groningen",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-hosted an AI Safety Talk at the AI programme lustrum (2 Nov 2023) and the 'Pubquiz: AISIG X Cover' (11 Dec 2024)",
+          "source": "https://safeainetherlands.org/chapters/groningen/events"
+        },
+        {
+          "partner": "University of Groningen",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Study association for the university's AI, Computing Science and CCS students",
+          "source": "https://www.rug.nl/fse/education/welcome-packages/bsc-ai/welcome/study-association"
+        }
+      ],
+      "chapterNote": "Proven co-host for SAIN Groningen: joint talks and socials with Cover reach almost every AI and computing student in Groningen.",
+      "sources": [
+        "https://www.rug.nl/fse/education/welcome-packages/bsc-ai/welcome/study-association",
+        "https://safeainetherlands.org/chapters/groningen/events"
+      ]
+    },
+    {
+      "name": "Effective Altruism Maastricht",
+      "shortName": "EA Maastricht",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "EDUCATION"
+      ],
+      "city": "Maastricht",
+      "address": null,
+      "website": "https://www.instagram.com/ea_maastricht/",
+      "description": "University effective-altruism group in Maastricht that EA Netherlands lists among its university groups. The EA Forum describes it as a non-profit helping students do as much good as possible in the long term through knowledge, skills and career capital, and it has run a free introduction track. Its former website no longer resolves and current activity appears to run mainly through Instagram; an earlier University College Maastricht project (LEAP) is marked inactive.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Effective Altruism Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by EA Netherlands as the Maastricht university group",
+          "source": "https://effectiefaltruisme.nl/en/join-a-group"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://effectiefaltruisme.nl/en/join-a-group",
+        "https://forum-bots.effectivealtruism.org/groups/wN4wdadT8EzZHdf9q"
+      ]
+    },
+    {
+      "name": "Study Association CognAC",
+      "shortName": "CognAC",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Nijmegen",
+      "address": null,
+      "website": "https://svcognac.nl/",
+      "description": "Student-run study association for Artificial Intelligence students at Radboud University, listed in Radboud's overview of student organisations; it runs social, study and career activities (for example trivia nights and its December 2026 events). No AI-safety-specific activity was found, but it is the obvious channel to reach Radboud AI students alongside the existing ERET group.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by Radboud as the study organisation for Artificial Intelligence",
+          "source": "https://www.ru.nl/en/students/student-life/overview-of-student-organisations"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://svcognac.nl/",
+        "https://www.ru.nl/en/students/student-life/overview-of-student-organisations"
+      ]
+    },
+    {
+      "name": "Studievereniging via",
+      "shortName": "via",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Amsterdam",
+      "address": "Science Park 900, room L0.04, 1098 XH Amsterdam",
+      "website": "https://svia.nl/",
+      "description": "Study association (Vereniging Informatiewetenschappen Amsterdam) for bachelor's and master's students of Computer Science, Artificial Intelligence and Information Science at the University of Amsterdam, with its association room in LAB42. It offers academic, social and professional activities; no AI-safety or AI-ethics events were found on its current pages.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Study association for UvA's Computer Science, AI and Information Science students, housed in LAB42",
+          "source": "https://lab42.uva.nl/community/our-students/via"
+        }
+      ],
+      "chapterNote": "SAIN Amsterdam can reach UvA's AI and computing students through via's newsletter and LAB42 room, e.g. with a co-hosted technical AI-safety talk.",
+      "sources": [
+        "https://svia.nl/",
+        "https://lab42.uva.nl/community/our-students/via"
+      ]
+    },
+    {
+      "name": "Studievereniging Incognito",
+      "shortName": "Incognito",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.uscki.nl/",
+      "description": "Study association (U.S.C.K.I. Incognito) of Utrecht University's Artificial Intelligence (Kunstmatige Intelligentie) bachelor's programme, to which the university's student pages direct AI students; it organises study, social and career activities including an introduction camp. No AI-safety-specific activity was found on its pages.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Named by Utrecht University as the study association of the AI bachelor's programme",
+          "source": "https://students.uu.nl/gw/kunstmatige-intelligentie"
+        }
+      ],
+      "chapterNote": "SAIN Utrecht can promote its AI Safety Fundamentals and technical courses to UU's AI bachelor students through Incognito, or co-host a lecture.",
+      "sources": [
+        "https://www.uscki.nl/",
+        "https://students.uu.nl/gw/kunstmatige-intelligentie"
+      ]
+    },
+    {
+      "name": "De Leidsche Flesch",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://www.deleidscheflesch.nl/",
+      "description": "Leiden study association for physics, astronomy, mathematics and computer science, whose members include students of AI, Computer Science, Media Technology and ICT in Business; it runs a programming championship, puzzle events and an annual symposium (2027 theme 'Blueprints of Tomorrow'). No AI-safety-specific event was found.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Study association for Leiden's science and computer-science programmes",
+          "source": "https://www.deleidscheflesch.nl/"
+        }
+      ],
+      "chapterNote": "Its symposium and lecture formats reach Leiden's computer-science and AI students; SAIN The Hague could offer an AI-safety speaker or advertise a technical course there, since Leiden students are a short train ride from The Hague.",
+      "sources": [
+        "https://www.deleidscheflesch.nl/"
+      ]
+    },
+    {
+      "name": "W.T.S. Ideefiks",
+      "shortName": "Ideefiks",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "EDUCATION"
+      ],
+      "city": "Enschede",
+      "address": null,
+      "website": "http://www.ideefiks.utwente.nl/",
+      "description": "Study association of the University of Twente's master's programme in Philosophy of Science, Technology and Society (PSTS), whose members include students, alumni, PhD candidates and staff of the Philosophy and STePS departments. It runs monthly PhiloFilms, Kinetechne film events and 'Living(room) Philosophy' discussions on topics such as robotics; no dated AI-safety event was found.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by the University of Twente as the study association for Philosophy of Science, Technology & Society",
+          "source": "https://www.utwente.nl/en/ces/career-service/studentassociations"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "http://www.ideefiks.utwente.nl/",
+        "https://www.utwente.nl/en/ces/career-service/studentassociations"
+      ]
+    },
+    {
+      "name": "Studievereniging Inter-Actief",
+      "shortName": "Inter-Actief",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Enschede",
+      "address": null,
+      "website": "https://www.inter-actief.utwente.nl/",
+      "description": "Study association for (Technical) Computer Science and Business Information Technology students at the University of Twente. No AI-safety or AI-ethics events were found, but it is the main channel to reach Twente's computing students, where no AI-safety group currently exists.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by the University of Twente as the study association for Computer Science and Business IT",
+          "source": "https://www.utwente.nl/en/ces/career-service/studentassociations"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.inter-actief.utwente.nl/",
+        "https://www.utwente.nl/en/ces/career-service/studentassociations"
+      ]
+    },
+    {
+      "name": "Study Association Thalia",
+      "shortName": "Thalia",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Nijmegen",
+      "address": null,
+      "website": "https://thalia.nu/",
+      "description": "Study association for Computing Science and Information Sciences students at Radboud University, running study, career and social activities. No AI-safety-specific activity was found.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by Radboud as the study organisation for Computing Science",
+          "source": "https://www.ru.nl/en/students/student-life/overview-of-student-organisations"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://thalia.nu/",
+        "https://www.ru.nl/en/students/student-life/overview-of-student-organisations"
+      ]
+    },
+    {
+      "name": "Curius",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "EDUCATION",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Delft",
+      "address": "Jaffalaan 5, 2628 BX Delft",
+      "website": "https://www.curius.nl/",
+      "description": "Study association of TU Delft's faculty of Technology, Policy and Management (TPM), covering its bachelor's and master's programmes, with company visits, career events and socials. No AI-governance or AI-safety event was found, but TPM's policy and technology-ethics students are a natural audience for governance-oriented AI-safety work.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Study association of TU Delft's Technology, Policy and Management faculty",
+          "source": "https://www.curius.nl/"
+        }
+      ],
+      "chapterNote": "Best entry point to TU Delft's policy-minded students: SAIN Delft could advertise its Frontier AI Governance course through Curius or co-host a lunch lecture on AI regulation at the TPM faculty.",
+      "sources": [
+        "https://www.curius.nl/"
+      ]
+    },
+    {
+      "name": "Utrecht Data Science Community",
+      "shortName": "UDSC",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://udsc.sites.uu.nl/",
+      "description": "Student-run community at Utrecht University that connects students with professionals in data science and AI through an annual symposium ('Data Science in 2030 - Redefining the Future' in 2025, with 96+ attendees; the 2026 edition was held on 13 February 2026) and in-house days at companies. No AI-safety or AI-ethics events are listed.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Student community of Utrecht University",
+          "source": "https://udsc.sites.uu.nl/"
+        },
+        {
+          "partner": "Netherlands Forensic Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Partner of the UDSC Symposium 2026",
+          "source": "https://udsc.sites.uu.nl/"
+        },
+        {
+          "partner": "KPMG Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Partner of the UDSC Symposium 2026",
+          "source": "https://udsc.sites.uu.nl/"
+        }
+      ],
+      "chapterNote": "SAIN Utrecht could pitch an AI-safety or AI-evaluation talk for the UDSC symposium, which draws data-science students and industry partners.",
+      "sources": [
+        "https://udsc.sites.uu.nl/"
+      ]
+    },
+    {
+      "name": "Global AI Utrecht",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "AI_SECURITY",
+        "EDUCATION"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://globalai.community/chapters/utrecht",
+      "description": "Utrecht chapter of the worldwide Global AI Community, with about 590 members, holding monthly meetups on machine learning, data science, responsible AI and real-world applications in the Utrecht region. Recent events include a 'Security in AI' afternoon (June 2025), AI Nights (2025-2026) and AgentCon Utrecht (June 2026).",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": "A practitioner audience for SAIN Utrecht: an AI-security or agent-safety talk at an AI Night would reach developers rather than students.",
+      "sources": [
+        "https://globalai.community/chapters/utrecht"
+      ]
+    },
+    {
+      "name": "AI Tinkerers Amsterdam",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EVALUATIONS",
+        "AI_SECURITY",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://amsterdam.aitinkerers.org/",
+      "description": "Amsterdam chapter of the global AI Tinkerers network of hands-on AI builder meetups, with screened demo nights for engineers, founders and researchers on agents, RAG, AI coding tools, evals and observability. It held a 'Trust & Security in AI' demo night on production AI safety and security (December 2025) and scheduled a recap of agent failures in 2026 (15 December 2026).",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": "SAIN Amsterdam members working on evaluations or agent security could demo at a session, reaching AI engineers who rarely attend safety events.",
+      "sources": [
+        "https://amsterdam.aitinkerers.org/"
+      ]
+    },
+    {
+      "name": "Pakhuis de Zwijger",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "EXISTENTIAL_RISK",
+        "ADVOCACY"
+      ],
+      "city": "Amsterdam",
+      "address": "Piet Heinkade 179, 1019 HC Amsterdam",
+      "website": "https://dezwijger.nl/",
+      "description": "Amsterdam public platform and venue (ANBI, 20 years old in 2026) that programmes talks, debates, exhibitions and livecasts on societal themes. It has hosted the Existential Risk Observatory's public debates on AI risk, making it one of Amsterdam's main stages for public AI-safety discussion, although its current programme is broader.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Existential Risk Observatory",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Venue for the Existential Risk Observatory's public AI-risk debates",
+          "source": "https://www.existentialriskobservatory.org/events/"
+        }
+      ],
+      "chapterNote": "A large public venue for SAIN Amsterdam's outreach, for example a co-produced evening on AI risk with the Existential Risk Observatory.",
+      "sources": [
+        "https://dezwijger.nl/",
+        "https://www.existentialriskobservatory.org/events/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1487 @@
+{
+  "agent": "civil_society_international",
+  "note": "Dutch civil society, think tanks, advocacy, professional associations, funders and investigative journalism working on AI, algorithms, digital rights and disinformation, plus international organisations in The Hague with AI-relevant work; each checked on live web pages on 1 December 2026.",
+  "organizations": [
+    {
+      "name": "Privacy First",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PRIVACY_DATA",
+        "HUMAN_RIGHTS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "ADVOCACY"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.privacyfirst.nl/",
+      "description": "Independent Dutch privacy foundation (ANBI) that does research, coalition building, lobbying and strategic litigation for the right to privacy. It was part of the civil-society coalition in the SyRI risk-profiling case, and in 2026 it called for a ban on automated risk profiling by banks and challenged ANPR camera surveillance; it also organises the Dutch Privacy Awards.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Call for a ban on automated risk profiling by banks (Sep 2026)",
+        "Nederlandse Privacy Awards"
+      ],
+      "relationships": [
+        {
+          "partner": "Platform Bescherming Burgerrechten",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Platform Bescherming Burgerrechten lists Privacy First among the organisations it has cooperated with",
+          "source": "https://platformburgerrechten.nl/"
+        }
+      ],
+      "chapterNote": "Its campaigns on automated risk profiling and surveillance give a concrete public-sector angle for SAIN Amsterdam events on algorithmic accountability.",
+      "sources": [
+        "https://www.privacyfirst.nl/",
+        "https://platformburgerrechten.nl/"
+      ]
+    },
+    {
+      "name": "Platform Bescherming Burgerrechten",
+      "shortName": "Platform Burgerrechten",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_RIGHTS",
+        "PRIVACY_DATA",
+        "ADVOCACY"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://platformburgerrechten.nl/",
+      "description": "Dutch civil-rights organisation that campaigns, litigates and stirs public debate against expanding data collection and control by the state. A coalition it led won the case in which the court banned the SyRI welfare risk-profiling system; it campaigns with a union branch against municipal risk profiling with opaque algorithms and leads a coalition against the WGS data-sharing law. It remained active in 2026 on health-data and medical-confidentiality cases.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "SyRI litigation (system banned by the court)",
+        "Campaign against municipal risk profiling",
+        "Coalition against the Wet Gegevensverwerking door Samenwerkingsverbanden (WGS)"
+      ],
+      "relationships": [
+        {
+          "partner": "Privacy First",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among the Platform's cooperation partners",
+          "source": "https://platformburgerrechten.nl/"
+        },
+        {
+          "partner": "FNV",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Campaigns with FNV Uitkeringsgerechtigden in several municipalities to stop algorithmic risk profiling of benefit recipients",
+          "source": "https://platformburgerrechten.nl/"
+        },
+        {
+          "partner": "Public Interest Litigation Project",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among the Platform's cooperation partners",
+          "source": "https://platformburgerrechten.nl/"
+        },
+        {
+          "partner": "Nederlands Juristen Comité voor de Mensenrechten",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among the Platform's cooperation partners",
+          "source": "https://platformburgerrechten.nl/"
+        },
+        {
+          "partner": "Humanistisch Verbond",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among the Platform's cooperation partners",
+          "source": "https://platformburgerrechten.nl/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://platformburgerrechten.nl/"
+      ]
+    },
+    {
+      "name": "Open State Foundation",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "STANDARDS_AUDITING",
+        "ADVOCACY"
+      ],
+      "city": "Amsterdam",
+      "address": "Kattenburgerstraat 5, Gebouw 002 B, 1018 JA Amsterdam",
+      "website": "https://openstate.eu/",
+      "description": "Dutch transparency NGO working for open government ('no democracy without transparency'). It built the 5-star model for transparent algorithms, which helps public bodies step by step to explain and make auditable the algorithms and AI systems they use; the model was cited in a 2025 House of Representatives debate on government algorithms, and in 2026 the foundation promotes its uptake. It also offers algorithm assessments and runs open-government tools such as Open Lobby.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "AI & algoritmes",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "5-sterrenmodel voor transparante algoritmes (5SterrenAlgoritmes.nl)",
+        "Open Lobby"
+      ],
+      "relationships": [
+        {
+          "partner": "The Green Land",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Developed the 5-star model for transparent algorithms together with Open State, other professionals and a citizen panel",
+          "source": "https://openstate.eu/projecten/ai-algoritmes/5-sterren-model/"
+        }
+      ],
+      "chapterNote": "Its 5-star algorithm-transparency model is a ready-made, hands-on topic for a SAIN workshop with civil servants or students interested in public-sector AI governance.",
+      "sources": [
+        "https://openstate.eu/en/",
+        "https://openstate.eu/projecten/ai-algoritmes/5-sterren-model/"
+      ]
+    },
+    {
+      "name": "Public Interest Litigation Project",
+      "shortName": "PILP",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "HUMAN_RIGHTS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "PRIVACY_DATA",
+        "ADVOCACY"
+      ],
+      "city": "Amsterdam",
+      "address": "Keizersgracht 177, 1016 DR Amsterdam",
+      "website": "https://pilp.nu/",
+      "description": "Dutch foundation and law firm that runs strategic human-rights litigation and gives legal advice to social movements. Its dossiers include the SyRI risk-profiling system, which linked and analysed large amounts of citizens' personal data, the Amsterdam 'Top400' crime-prevention list and data retention; it published a 2026-2028 multi-year strategy and remained active in court in late 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "SyRI dossier (risk-profiling system)",
+        "Top400 dossier"
+      ],
+      "relationships": [
+        {
+          "partner": "Platform Bescherming Burgerrechten",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed by Platform Bescherming Burgerrechten as a cooperation partner; PILP keeps a dossier on the SyRI case that the Platform's coalition won",
+          "source": "https://platformburgerrechten.nl/"
+        }
+      ],
+      "chapterNote": "A possible speaker for SAIN sessions on how litigation can hold public-sector algorithms to account.",
+      "sources": [
+        "https://pilp.nu/",
+        "https://pilp.nu/dossiers/",
+        "https://pilp.nu/onze-organisatie/"
+      ]
+    },
+    {
+      "name": "Lighthouse Reports",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FAIRNESS",
+        "HUMAN_RIGHTS",
+        "AI_ETHICS"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.lighthousereports.com/",
+      "description": "Non-profit investigative newsroom registered in the Netherlands (ANBI) that runs cross-border investigations with media partners, combining freedom-of-information requests with data science and visual forensics. Its 'Tech and Power' work includes Suspicion Machines, an audit of the welfare-fraud risk-scoring algorithm of Rotterdam, and 'Asylum by Algorithm' (June 2026), which audited facial age-estimation AI used on asylum seekers; in 2026 it also investigated transparency about the environmental impact of the AI data-centre build-out.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [
+        {
+          "name": "Tech and Power",
+          "category": "Team"
+        },
+        {
+          "name": "Backlight podcast",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Suspicion Machines (welfare-fraud algorithm audit)",
+        "Asylum by Algorithm (2026)",
+        "Data Centre Silence (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "NOS",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among Lighthouse Reports' media partners",
+          "source": "https://www.lighthousereports.com/about/"
+        },
+        {
+          "partner": "NRC",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among Lighthouse Reports' media partners",
+          "source": "https://www.lighthousereports.com/about/"
+        },
+        {
+          "partner": "Follow the Money",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among Lighthouse Reports' media partners",
+          "source": "https://www.lighthousereports.com/about/"
+        },
+        {
+          "partner": "De Groene Amsterdammer",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among Lighthouse Reports' media partners",
+          "source": "https://www.lighthousereports.com/about/"
+        },
+        {
+          "partner": "Limelight Foundation",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Limelight Foundation grantee (1 Jul 2024 - 30 Jun 2027)",
+          "source": "https://limelight.foundation/grantees"
+        }
+      ],
+      "chapterNote": "Its published methodologies for auditing government algorithms are a good basis for a SAIN reading group or hands-on evaluation workshop, especially in Rotterdam where the first audit took place.",
+      "sources": [
+        "https://www.lighthousereports.com/",
+        "https://www.lighthousereports.com/about/",
+        "https://www.lighthousereports.com/methodology/suspicion-machine/",
+        "https://www.lighthousereports.com/methodology/how-we-analysed-ai-used-to-guess-asylum-seekers-ages/"
+      ]
+    },
+    {
+      "name": "Investico",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_GOVERNANCE",
+        "HUMAN_AI_INTERACTION",
+        "PUBLIC_SECTOR_ALGORITHMS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.platform-investico.nl/",
+      "description": "Non-profit Dutch platform for investigative journalism (Stichting Investico) that publishes with partner media and trains young investigative journalists. In October 2026 it reported that AI-generated text was read out in more than sixty percent of Dutch parliamentary debates, and in November 2026 it released a podcast on how politicians and scientists use AI.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Masterclass Onderzoeksjournalistiek",
+          "category": "Course"
+        }
+      ],
+      "flagshipProjects": [
+        "Investigation into AI-generated text in Tweede Kamer debates (Oct 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "De Groene Amsterdammer",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Media partner that publishes Investico investigations",
+          "source": "https://www.platform-investico.nl/"
+        },
+        {
+          "partner": "Trouw",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Media partner that publishes Investico investigations",
+          "source": "https://www.platform-investico.nl/"
+        },
+        {
+          "partner": "Bellingcat",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed among Investico's publication partners",
+          "source": "https://www.platform-investico.nl/"
+        },
+        {
+          "partner": "Limelight Foundation",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Limelight Foundation grantee (1 Jan 2026 - 31 Dec 2028)",
+          "source": "https://limelight.foundation/grantees"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.platform-investico.nl/",
+        "https://limelight.foundation/grantees"
+      ]
+    },
+    {
+      "name": "Bellingcat",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "DISINFORMATION",
+        "HUMAN_RIGHTS",
+        "FOUNDATION_MODELS",
+        "AI_ETHICS"
+      ],
+      "city": "Amsterdam",
+      "address": "Papaverweg 34 unit B100, 1032 KJ Amsterdam",
+      "website": "https://www.bellingcat.com/",
+      "description": "Independent investigative collective founded in 2014 that pioneered open-source research and is based in Amsterdam. It has an AI, Digital Hate and Harms team, has investigated campaign ads funded by AI-industry super PACs, publishes guides and tests on using LLMs and AI for geolocation and civilian-harm research, and trains journalists and human-rights researchers. It is a consortium partner in the BENEDMO disinformation hub.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2014,
+      "sizeBand": "11-50",
+      "departments": [
+        {
+          "name": "AI, Digital Hate and Harms Team",
+          "category": "Team"
+        },
+        {
+          "name": "Bellingcat Workshops",
+          "category": "Course"
+        }
+      ],
+      "flagshipProjects": [
+        "Guides on using LLMs and AI in open-source investigations",
+        "Guide on using AI to help find civilian harm"
+      ],
+      "relationships": [
+        {
+          "partner": "BENEDMO",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner in the EU co-funded Flemish-Dutch hub against disinformation",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "Limelight Foundation",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Limelight Foundation grantee (1 Dec 2025 - 30 Nov 2028)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "Investico",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed as a publication partner of Investico",
+          "source": "https://www.platform-investico.nl/"
+        }
+      ],
+      "chapterNote": "Its open-source and AI-verification workshops could be offered to SAIN members interested in disinformation, AI-generated media and military AI.",
+      "sources": [
+        "https://www.bellingcat.com/",
+        "https://www.bellingcat.com/about/who-we-are/",
+        "https://www.bellingcat.com/contact/"
+      ]
+    },
+    {
+      "name": "ALLAI",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "think_tank",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "AI_ETHICS",
+        "EDUCATION"
+      ],
+      "city": "Amsterdam",
+      "address": "Science Park 900, 1098 XH Amsterdam",
+      "website": "https://allai.nl/",
+      "description": "Amsterdam-based independent organisation promoting responsible, 'human-in-command' AI that is lawful, ethical and socio-technically robust. It advises national and international policymakers, building on the work of the EU High-Level Expert Group on AI, publishes analyses of the GPAI Code of Practice and open letters on the AI Act (including against narrowing its scope in the 2026 AI Omnibus), runs an academy, and is a partner in the EU-funded European AI Skills Academy (AISHA). Its president was selected for the EU AI Act Advisory Forum in June 2026.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "ALLAI Academy",
+          "category": "Course"
+        }
+      ],
+      "flagshipProjects": [
+        "GPAI Code of Practice analysis (2025)",
+        "Open letter: AI Act should keep its horizontal scope (2026)",
+        "European AI Skills Hub Academy (AISHA)"
+      ],
+      "relationships": [
+        {
+          "partner": "European Commission",
+          "partnerCountry": "EU",
+          "type": "curated_organisation_relation",
+          "description": "ALLAI's president was selected as a member of the EU AI Act Advisory Forum presented by the European Commission on 3 June 2026",
+          "source": "https://allai.nl/"
+        },
+        {
+          "partner": "Inspiring Futures Europe",
+          "partnerCountry": null,
+          "type": "subsidy_consortium",
+          "description": "ALLAI is a partner in the Digital Europe Programme co-funded European AI Skills Hub Academy (AISHA), led by Inspiring Futures Europe (kick-off May 2026)",
+          "source": "https://allai.nl/press-release-the-european-ai-skills-academy-is-lifting-off/"
+        }
+      ],
+      "chapterNote": "A natural partner for SAIN governance tracks: its AI Act and GPAI Code of Practice analyses suit reading groups, and it can supply speakers on EU AI policy for Amsterdam and The Hague events.",
+      "sources": [
+        "https://allai.nl/",
+        "https://allai.nl/press-release-the-european-ai-skills-academy-is-lifting-off/"
+      ]
+    },
+    {
+      "name": "Stichting Toekomstbeeld der Techniek",
+      "shortName": "STT",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "think_tank",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "The Hague",
+      "address": "Prinsessegracht 23, 2514 AP Den Haag",
+      "website": "https://stt.nl/",
+      "description": "Dutch technology-foresight foundation (ANBI) that has explored the intersection of technology and society since 1968 with a network from business, government and society. Current work includes a study on contact in the digital public space, a project on what a digital state using AI without new dependencies would look like (strategic autonomy) and Horizonscan 2055 on emerging technologies; in late 2026 it took part in a public debate on AI companions and in INNOvember.",
+      "aiSafetyRelevance": "low",
+      "founded": 1968,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Horizonscan 2055",
+        "Strategic autonomy: a digital state using AI without new dependencies",
+        "Als het klikt (contact in the digital public space)"
+      ],
+      "relationships": [
+        {
+          "partner": "VNG (Vereniging van Nederlandse Gemeenten)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "STT takes part in the Digitaal Dorpsplein symposium organised by VNG (1 Dec 2026)",
+          "source": "https://stt.nl/"
+        }
+      ],
+      "chapterNote": "Based on the Prinsessegracht in The Hague; its foresight studies (e.g. Horizonscan 2055, AI and strategic autonomy) and debates are a good fit for a SAIN The Hague session on long-term AI scenarios, and it may host or co-organise.",
+      "sources": [
+        "https://stt.nl/"
+      ]
+    },
+    {
+      "name": "Internet Society Nederland",
+      "shortName": "ISOC NL",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "INTERNATIONAL_GOVERNANCE",
+        "ADVOCACY"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://isoc.nl/",
+      "description": "Dutch chapter of the Internet Society, a membership association that argues that 'technology is not neutral' and comments on Dutch internet, spectrum and security policy. In 2026 its board started a new AI-governance working group combining legal, technical and societal perspectives, and it published commentary on who controls the internet as AI grows and on the AI-doom debate.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "AI-governance working group",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Internet Society",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Dutch chapter of the global Internet Society",
+          "source": "https://isoc.nl/over-ons/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://isoc.nl/",
+        "https://isoc.nl/over-ons/"
+      ]
+    },
+    {
+      "name": "Nederlandse Vereniging voor AI- en Robotrecht",
+      "shortName": "NVAIR",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "AI_ETHICS",
+        "EDUCATION"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://nvair.nl/",
+      "description": "Dutch multidisciplinary association for AI and robot law that brings together lawyers, students, technologists, researchers and others around the legal, ethical and societal impact of AI. It runs committees, publications, AI workshops, a youth branch, a certificate programme, twice-yearly thematic meetings and an annual thesis prize; the site was updated in late 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "NVAIR Jong",
+          "category": "Chapter"
+        },
+        {
+          "name": "NVAIR scriptieprijs",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": "Its thesis prize and youth branch are a route to law students working on AI governance; a joint SAIN-NVAIR session on the AI Act would suit Leiden, Tilburg or Amsterdam.",
+      "sources": [
+        "https://nvair.nl/"
+      ]
+    },
+    {
+      "name": "NOREA",
+      "shortName": "NOREA",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_ACT",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Hoofddorp",
+      "address": "Mercuriusplein 3, 2132 HA Hoofddorp",
+      "website": "https://www.norea.nl/",
+      "description": "Professional body of IT auditors in the Netherlands (Register EDP-auditors, about 1,800 registered), accredited by the NBA and supervising the quality of its members' work. In June 2026 it published, with the NBA, the joint guideline 'Leidraad 2: AI Toegepast' on using and assuring AI in audit practice, building on its Guiding Principles for Trustworthy AI.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Kennis- en werkgroepen",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Leidraad 2: AI Toegepast (with NBA, June 2026)",
+        "Guiding Principles for Trustworthy AI"
+      ],
+      "relationships": [
+        {
+          "partner": "Koninklijke Nederlandse Beroepsorganisatie van Accountants (NBA)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint publication of the guideline 'Leidraad 2: AI Toegepast' (4 June 2026)",
+          "source": "https://www.accountant.nl/nieuws/2026/6/nba-en-norea-publiceren-nieuwe-leidraad-voor-ai-toepassing/"
+        }
+      ],
+      "chapterNote": "IT auditors are a practical audience for SAIN evaluation and audit content; a joint session on AI assurance could draw members from the Randstad, including The Hague and Leiden.",
+      "sources": [
+        "https://www.norea.nl/",
+        "https://www.norea.nl/contact",
+        "https://www.accountant.nl/nieuws/2026/6/nba-en-norea-publiceren-nieuwe-leidraad-voor-ai-toepassing/"
+      ]
+    },
+    {
+      "name": "Verbond van Verzekeraars",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "AI_ETHICS",
+        "AI_ACT",
+        "STANDARDS_AUDITING",
+        "FAIRNESS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.verzekeraars.nl/",
+      "description": "Dutch Association of Insurers. Its Ethical Framework for data-driven applications, based on the EU High-Level Expert Group's requirements for trustworthy AI, has been binding self-regulation for all members since 2021 and is audited by the independent Stichting Toetsing Verzekeraars; a new explanatory version appeared in 2025. In 2026 it is updating the framework and helping members implement the AI Act through knowledge sharing and theme sessions.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Ethisch kader datagedreven toepassingen (binding since 2021)"
+      ],
+      "relationships": [
+        {
+          "partner": "Stichting Toetsing Verzekeraars",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Independent body that audits members' compliance with the ethical framework for data and AI",
+          "source": "https://www.verzekeraars.nl/verzekeringsthemas/bedrijfsvoering/verantwoord-met-data-en-ai"
+        }
+      ],
+      "chapterNote": "Based in The Hague; its binding sector framework for AI is a real-world case of industry self-regulation that a SAIN The Hague session on AI governance in finance could examine.",
+      "sources": [
+        "https://www.verzekeraars.nl/verzekeringsthemas/bedrijfsvoering/verantwoord-met-data-en-ai",
+        "https://www.verzekeraars.nl/publicaties/actueel/de-ai-wittebroodsweken-zijn-voorbij"
+      ]
+    },
+    {
+      "name": "FNV",
+      "shortName": "FNV",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "HUMAN_RIGHTS",
+        "ADVOCACY"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.fnv.nl/",
+      "description": "Largest Dutch trade-union federation. It treats AI as a fundamental reorganisation of work, informs works councils on AI and European AI and privacy rules, campaigns against loosening those rules, and in 2026 for the first time put workers' say over AI on the agenda of collective-bargaining negotiations. Its benefit-recipients branch campaigns against municipal algorithmic risk profiling.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Workers' say over AI in collective bargaining (2026)",
+        "AI, Europa en de OR (works-council guidance)"
+      ],
+      "relationships": [
+        {
+          "partner": "Platform Bescherming Burgerrechten",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "FNV Uitkeringsgerechtigden campaigns with the Platform against algorithmic risk profiling in municipalities",
+          "source": "https://platformburgerrechten.nl/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.fnv.nl/nieuwsbericht/algemeen-nieuws/2026/06/ai-europa-en-de-or",
+        "https://platformburgerrechten.nl/"
+      ]
+    },
+    {
+      "name": "Consumentenbond",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ACT",
+        "ADVOCACY",
+        "PRIVACY_DATA",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "The Hague",
+      "address": "Enthovenplein 1, 2521 DA Den Haag",
+      "website": "https://www.consumentenbond.nl/",
+      "description": "Dutch consumers' association. It gave input to the EU AI Act, called on Dutch regulators to protect consumer rights in generative AI, runs a consumer information dossier on AI, and tested Google's AI Overviews in 2025, finding that many answers were too commercial, too categorical or out of date.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Test of Google AI Overviews (2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Netherlands Authority for Consumers and Markets",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Addressed by the Consumentenbond's call to protect consumer rights in AI and generative AI",
+          "source": "https://www.consumentenbond.nl/nieuws/2023/consumentenorganisaties-roepen-op-tot-betere-bescherming-consumentenrechten-bij-ai"
+        },
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Addressed by the Consumentenbond's call to protect consumer rights in AI and generative AI",
+          "source": "https://www.consumentenbond.nl/nieuws/2023/consumentenorganisaties-roepen-op-tot-betere-bescherming-consumentenrechten-bij-ai"
+        }
+      ],
+      "chapterNote": "Based in The Hague; its product tests of AI systems (e.g. AI search answers) offer an accessible entry point for a SAIN The Hague public event on everyday AI risks.",
+      "sources": [
+        "https://www.consumentenbond.nl/nieuws/2025/consumentenbond-vertrouw-niet-zomaar-op-ai-antwoorden-van-google",
+        "https://www.consumentenbond.nl/nieuws/2023/consumentenorganisaties-roepen-op-tot-betere-bescherming-consumentenrechten-bij-ai",
+        "https://www.consumentenbond.nl/service/contactgegevens",
+        "https://www.consumentenbond.nl/veilig-online-opgroeien/invloed-van-kunstmatige-intelligentie-ai-op-kinderen"
+      ]
+    },
+    {
+      "name": "SIDN fonds",
+      "shortName": null,
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "DISINFORMATION",
+        "PRIVACY_DATA",
+        "CYBERSECURITY"
+      ],
+      "city": "Arnhem",
+      "address": "Meander 501, 6825 MD Arnhem",
+      "website": "https://www.sidnfonds.nl/",
+      "description": "Dutch fund for 'a strong internet for everyone' that funds projects through theme calls on cybersecurity, data autonomy, disinformation and digital accessibility, and scouts projects itself. Recent grants cover sovereign generative-AI workplaces, research on trusted flaggers and disinformation, and a project with the UvA AI, Media & Democracy Lab on digital autonomy for publishers facing AI search.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Theme call 'De transitie naar digitale autonomie'",
+        "Theme call 'Van liken naar luisteren'"
+      ],
+      "relationships": [
+        {
+          "partner": "AI, Media & Democracy Lab",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funds the project 'Digitale Autonomie die Past' in which the lab works with a university of applied sciences",
+          "source": "https://www.sidnfonds.nl/"
+        },
+        {
+          "partner": "Limelight Foundation",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Limelight Foundation grantee (SIDN Fund, 1 Jan 2025 - 31 Dec 2027)",
+          "source": "https://limelight.foundation/grantees"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.sidnfonds.nl/",
+        "https://limelight.foundation/grantees"
+      ]
+    },
+    {
+      "name": "World Benchmarking Alliance",
+      "shortName": "WBA",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_ETHICS",
+        "HUMAN_RIGHTS",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Amsterdam",
+      "address": "Prins Hendrikkade 25, 1012 TM Amsterdam",
+      "website": "https://www.worldbenchmarkingalliance.org/",
+      "description": "Amsterdam-based non-profit that benchmarks the world's most influential companies on sustainability and social impact. Its Digital Inclusion Benchmark assesses 200 digital-technology companies, including an 'ethical artificial intelligence' indicator on whether companies implement ethical AI practices that respect human rights (only 12% met expectations on AI governance); it coordinates a Collective Impact Coalition for Ethical AI, which issued a 2026 investor statement.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Digital Inclusion Benchmark",
+          "category": "Programme"
+        },
+        {
+          "name": "Collective Impact Coalition for Ethical AI",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Digital Inclusion Benchmark (ethical AI indicator)",
+        "2026 CIC for Ethical AI Investor Statement"
+      ],
+      "relationships": [],
+      "chapterNote": "Its company-level data on AI governance commitments could feed a SAIN Amsterdam project on corporate AI accountability.",
+      "sources": [
+        "https://www.worldbenchmarkingalliance.org/",
+        "https://www.worldbenchmarkingalliance.org/digital-inclusion-benchmark/",
+        "https://www.worldbenchmarkingalliance.org/contact-us"
+      ]
+    },
+    {
+      "name": "Centre for Humanitarian Data",
+      "shortName": null,
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": "United Nations Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PRIVACY_DATA",
+        "AI_ETHICS",
+        "HUMAN_RIGHTS",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://centre.humdata.org/",
+      "description": "Centre set up by UN OCHA in The Hague in 2017 to increase the use and impact of data in humanitarian response. It runs the Humanitarian Data Exchange (HDX), data-responsibility guidance and a peer-review process for predictive analytics models used in anticipatory action; its HDX Signals product is one of the first OCHA products to use generative AI for automated crisis summaries, and its 'State of Open Humanitarian Data 2026' report examines the impact of AI bots on open-data platforms.",
+      "aiSafetyRelevance": "low",
+      "founded": 2017,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Predictive Analytics Peer Review",
+          "category": "Programme"
+        },
+        {
+          "name": "Data Fellows Programme",
+          "category": "Programme"
+        },
+        {
+          "name": "Humanitarian Data Exchange (HDX)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "HDX Signals (generative-AI crisis alerts)",
+        "The State of Open Humanitarian Data 2026",
+        "Predictive Analytics Peer Review"
+      ],
+      "relationships": [],
+      "chapterNote": "Located in The Hague; its peer-review framework for predictive models and responsible-data work suit a SAIN The Hague talk on AI evaluation in high-stakes humanitarian settings.",
+      "sources": [
+        "https://centre.humdata.org/what-we-do/",
+        "https://centre.humdata.org/the-centres-new-strategy/",
+        "https://centre.humdata.org/hdx-signals-alerting-humanitarians-to-deteriorating-crises/",
+        "https://centre.humdata.org/the-state-of-open-humanitarian-data-2026/"
+      ]
+    },
+    {
+      "name": "European Union Agency for Criminal Justice Cooperation",
+      "shortName": "Eurojust",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_GOVERNANCE",
+        "INTERNATIONAL_GOVERNANCE",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.eurojust.europa.eu/",
+      "description": "EU agency in The Hague that supports judicial cooperation between national prosecutors on serious cross-border crime. It hosts the European Judicial Cybercrime Network, which holds twice-yearly plenaries (most recently 26-27 November 2026) and has addressed artificial intelligence in criminal proceedings, and in June 2026 it took part in a European Parliament roundtable on AI, security and reliable image and video evidence.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "European Judicial Cybercrime Network",
+          "category": "Programme"
+        },
+        {
+          "name": "Digital Criminal Justice Programme",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "European Union Agency for Law Enforcement Cooperation",
+          "partnerCountry": "EU",
+          "type": "curated_organisation_relation",
+          "description": "Listed by Eurojust among its EU partner agencies",
+          "source": "https://www.eurojust.europa.eu/judicial-cooperation/practitioner-networks/european-judicial-cybercrime-network"
+        }
+      ],
+      "chapterNote": "Located in The Hague; its work on AI-generated and manipulated evidence and on AI in criminal proceedings fits a SAIN The Hague session on AI, deepfakes and the justice system.",
+      "sources": [
+        "https://www.eurojust.europa.eu/judicial-cooperation/practitioner-networks/european-judicial-cybercrime-network",
+        "https://www.eurojust.europa.eu/agenda/roundtable-ai-security-and-digital-evidence-european-parliament-brussels"
+      ]
+    },
+    {
+      "name": "Europol Innovation Lab",
+      "shortName": null,
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": "European Union Agency for Law Enforcement Cooperation",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.europol.europa.eu/operations-services-and-innovation/innovation-lab",
+      "description": "Innovation unit of Europol in The Hague that monitors emerging technologies for European law enforcement. Its Observatory Report 'AI and Policing' covers the benefits and risks of AI (including generative AI) for policing and the implications of the EU AI Act, and in December 2025 it published a report on how robotics and unmanned systems may reshape crime and law enforcement.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Observatory Report: AI and Policing",
+        "Report on robotics and unmanned systems (8 Dec 2025)"
+      ],
+      "relationships": [],
+      "chapterNote": "Located in The Hague; its foresight reports on AI misuse by criminals are useful reading for SAIN The Hague discussions on AI security.",
+      "sources": [
+        "https://www.europol.europa.eu/operations-services-and-innovation/innovation-lab",
+        "https://eucrim.eu/news/europol-report-benefits-and-challenges-of-ai-for-law-enforcement/",
+        "https://eucrim.eu/news/europol-report-on-the-impact-of-robotics-and-unmanned-systems-on-law-enforcement/"
+      ]
+    },
+    {
+      "name": "International Criminal Court",
+      "shortName": "ICC",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "INTERNATIONAL_GOVERNANCE",
+        "HUMAN_RIGHTS",
+        "MILITARY_AI",
+        "CYBERSECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.icc-cpi.int/",
+      "description": "Permanent international court in The Hague that tries individuals for genocide, war crimes, crimes against humanity and aggression. Its Office of the Prosecutor runs OTPLink, an evidence-submission platform that uses AI and machine learning to review large volumes of information; its jurisdiction over war crimes makes it a reference point in debates on accountability for AI-enabled weapons. The 25th session of the Assembly of States Parties opened in The Hague on 30 November 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Office of the Prosecutor",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "OTPLink (AI- and ML-assisted evidence intake)"
+      ],
+      "relationships": [],
+      "chapterNote": "Located in The Hague; a SAIN The Hague event on accountability for military AI under international criminal law could draw on ICC practitioners and the surrounding international-justice community.",
+      "sources": [
+        "https://www.icc-cpi.int/"
+      ]
+    },
+    {
+      "name": "Koninklijke Vereniging ter Beoefening van de Krijgswetenschap",
+      "shortName": "KVBK",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "INTERNATIONAL_GOVERNANCE"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://kvbk.nl/",
+      "description": "Royal Netherlands Society for Military Science, a platform for debate on peace, security and the role of the armed forces for more than 160 years. It publishes the Militaire Spectator, which in November 2026 ran articles on AI as a co-decision-maker in combat and its tension with the law of armed conflict and on AI and cyber, and organises events in The Hague and Leiden and an annual prize for the best master's thesis in military science.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Militaire Spectator",
+          "category": "Programme"
+        },
+        {
+          "name": "KVBK Krijgswetenschapsprijs",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Militaire Spectator articles on AI in military decision-making (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "Holds its events in The Hague (Campus Spui, Wijnhaven); co-hosting or speaking at a KVBK session on military AI would connect SAIN The Hague with defence practitioners and the REAIM community.",
+      "sources": [
+        "https://kvbk.nl/",
+        "https://kvbk.nl/over-de-kvbk",
+        "https://militairespectator.nl/"
+      ]
+    },
+    {
+      "name": "NLdigital",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA",
+        "CYBERSECURITY"
+      ],
+      "city": "Breukelen",
+      "address": "De Corridor 5, 3621 ZA Breukelen",
+      "website": "https://www.nldigital.nl/",
+      "description": "Trade association of the Dutch digital sector with more than 600 IT organisations as members, from start-ups to global companies. It does advocacy and gives legal advice, including a 2026 guidance series for members on AI governance and their obligations under the AI Act, alongside work on GDPR (Data Pro Code), NIS2 and the Cyber Resilience Act; in November 2026 it presented its vision 'Nederland Digitaal 2035'.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Act in zicht (member guidance series, 2026)",
+        "Nederland Digitaal 2035"
+      ],
+      "relationships": [
+        {
+          "partner": "VNO-NCW",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint boardroom digital-transformation study with NR Governance and VNO-NCW (Oct 2026)",
+          "source": "https://www.nldigital.nl/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.nldigital.nl/",
+        "https://www.nldigital.nl/kennis-producten/ai-act-in-zicht-voorkom-verrassingen/"
+      ]
+    },
+    {
+      "name": "Netwerk Mediawijsheid",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "DISINFORMATION",
+        "EDUCATION",
+        "AI_ETHICS"
+      ],
+      "city": "Hilversum",
+      "address": "Media Parkboulevard 1, 1217 WE Hilversum",
+      "website": "https://www.netwerkmediawijsheid.nl/",
+      "description": "National media-literacy network of more than 1,000 organisations (libraries, cultural institutions, schools, media makers, care organisations), started as a programme in 2008 on the initiative of the Ministry of Education, Culture and Science and steered by Beeld & Geluid, ECP, Omroep HUMAN, Kennisnet and the KB. Its public site mediawijsheid.nl carries dossiers on artificial intelligence and fake news, and it is a knowledge partner of the BENEDMO disinformation hub.",
+      "aiSafetyRelevance": "low",
+      "founded": 2008,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Safer Internet Centre Nederland",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Dossier Kunstmatige intelligentie (mediawijsheid.nl)",
+        "Dossier Nepnieuws"
+      ],
+      "relationships": [
+        {
+          "partner": "ECP | Platform voor de InformatieSamenleving",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the five organisations steering the network; also runs Safer Internet Centre Nederland with it",
+          "source": "https://www.netwerkmediawijsheid.nl/over-ons/"
+        },
+        {
+          "partner": "Ministry of Education, Culture and Science",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The network was founded as a programme in 2008 on the ministry's initiative",
+          "source": "https://www.netwerkmediawijsheid.nl/over-ons/"
+        },
+        {
+          "partner": "Beeld & Geluid",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Steering organisation; the programme team is housed at Beeld & Geluid in Hilversum",
+          "source": "https://netwerkmediawijsheid.nl/over-ons/contact/"
+        },
+        {
+          "partner": "Kennisnet",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the five organisations steering the network",
+          "source": "https://www.netwerkmediawijsheid.nl/over-ons/"
+        },
+        {
+          "partner": "BENEDMO",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Knowledge partner of BENEDMO for its media-literacy work",
+          "source": "https://benedmo.eu/over-het-project/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.netwerkmediawijsheid.nl/over-ons/",
+        "https://netwerkmediawijsheid.nl/over-ons/contact/",
+        "https://www.mediawijsheid.nl/"
+      ]
+    },
+    {
+      "name": "BENEDMO",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "DISINFORMATION",
+        "FOUNDATION_MODELS",
+        "EDUCATION"
+      ],
+      "city": "Hilversum",
+      "address": null,
+      "website": "https://benedmo.eu/",
+      "description": "Flemish-Dutch hub of the European Digital Media Observatory (EDMO), co-funded by the EU and coordinated by Beeld & Geluid, that brings fact-checkers, media professionals, researchers and media-literacy experts together against disinformation. It runs an expert network, monthly fact-check overviews and trend reports, research on the effect of new techniques such as generative AI on the spread of disinformation and on technology to detect it, FIMI trainings and media-literacy campaigns; it was publishing regularly through November-December 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Fact-check trend reports (Trend report 4, Nov 2026)",
+        "BENEDMO Factsheet 9 (Oct 2026)",
+        "Media literacy summit (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Beeld & Geluid",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Coordinator of the BENEDMO consortium",
+          "source": "https://benedmo.eu/"
+        },
+        {
+          "partner": "Bellingcat",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner, taking part through its fact-checking initiative Nieuwscheckers",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner through its Political Communication & Journalism group",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "ANP (Algemeen Nederlands Persbureau)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "VRT",
+          "partnerCountry": "BE",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner (Flemish public broadcaster)",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "KU Leuven",
+          "partnerCountry": "BE",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "Textgain",
+          "partnerCountry": "BE",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner developing NLP technology",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "Pointer (KRO-NCRV)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Associate partner",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "Netwerk Mediawijsheid",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Knowledge partner for media-literacy work",
+          "source": "https://benedmo.eu/over-het-project/"
+        },
+        {
+          "partner": "European Digital Media Observatory (EDMO)",
+          "partnerCountry": "EU",
+          "type": "curated_organisation_relation",
+          "description": "BENEDMO is one of the EDMO hubs",
+          "source": "https://benedmo.eu/over-het-project/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://benedmo.eu/",
+        "https://benedmo.eu/over-het-project/"
+      ]
+    },
+    {
+      "name": "Limelight Foundation",
+      "shortName": null,
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "DISINFORMATION",
+        "HUMAN_RIGHTS",
+        "ADVOCACY"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://limelight.foundation/",
+      "description": "Dutch public-benefit foundation (ANBI) that describes itself as Europe's leading journalism fund, strengthening the continent's information infrastructure. It gives multi-year core grants to investigative newsrooms and to digital-rights and technology-accountability organisations, among them Bellingcat, Lighthouse Reports, Investico, Bits of Freedom, SIDN fonds, AI Forensics and the European AI & Society Fund.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Bellingcat",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Dec 2025 - 30 Nov 2028)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "Lighthouse Reports",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Jul 2024 - 30 Jun 2027)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "Investico",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Jan 2026 - 31 Dec 2028)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "Bits of Freedom",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Dec 2025 - 30 Nov 2028)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "SIDN fonds",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Jan 2025 - 31 Dec 2027)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "Follow the Money",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Jan 2025 - 31 Dec 2027)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "European AI & Society Fund",
+          "partnerCountry": null,
+          "type": "curated_organisation_relation",
+          "description": "Grantee (1 Jan 2024 - 31 Dec 2026)",
+          "source": "https://limelight.foundation/grantees"
+        },
+        {
+          "partner": "AI Forensics",
+          "partnerCountry": null,
+          "type": "curated_organisation_relation",
+          "description": "Grantee (15 Dec 2023 - 14 Dec 2026)",
+          "source": "https://limelight.foundation/grantees"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://limelight.foundation/",
+        "https://limelight.foundation/grantees"
+      ]
+    },
+    {
+      "name": "Stichting Kafkabrigade",
+      "shortName": "Kafkabrigade",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "think_tank",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "HUMAN_RIGHTS"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://kafkabrigade.nl/",
+      "description": "Dutch foundation that investigates and tackles dysfunctional bureaucracy and works on legal certainty in the digital rule of law. It edits 'The Algorithmic Society' on AI, algorithms and public values (a revised edition with new chapters on data-level bureaucracy and ELSA & AI ecosystems appeared in 2026), runs a masterclass, and publishes a monthly newsletter with an 'AI Chatter' section tracking Dutch government use of AI.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "The Algorithmic Society (revised edition, 2026)",
+        "AI Chatter newsletter section"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://kafkabrigade.nl/",
+        "https://kafkabrigade.nl/contact/"
+      ]
+    },
+    {
+      "name": "Nieuwscheckers",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "Leiden University",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "DISINFORMATION",
+        "EDUCATION"
+      ],
+      "city": "Leiden",
+      "address": "P.N. van Eyckhof 4, 2311 BV Leiden",
+      "website": "https://nieuwscheckers.nl/",
+      "description": "Fact-checking initiative of Leiden University that combines education, research and journalism, publishing fact-checks and check tips. It represents Leiden University in the BENEDMO disinformation hub; in November 2026 it reported on fake-news farms spamming Facebook with far-right propaganda about Dutch politics.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Fact-checking initiative of Leiden University",
+          "source": "https://nieuwscheckers.nl/"
+        },
+        {
+          "partner": "BENEDMO",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Takes part in the BENEDMO consortium on behalf of Leiden University",
+          "source": "https://benedmo.eu/over-het-project/"
+        }
+      ],
+      "chapterNote": "In Leiden, close to The Hague; a joint SAIN session on AI-generated disinformation and verification would suit students from Leiden and The Hague.",
+      "sources": [
+        "https://nieuwscheckers.nl/",
+        "https://benedmo.eu/over-het-project/"
+      ]
+    },
+    {
+      "name": "Adessium Foundation",
+      "shortName": "Adessium",
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "PRIVACY_DATA",
+        "HUMAN_RIGHTS",
+        "ADVOCACY"
+      ],
+      "city": "Reeuwijk",
+      "address": null,
+      "website": "https://www.adessium.org/",
+      "description": "Dutch philanthropic foundation (twenty years old in 2026) that funds work for an informed society, nature and a just society. Under its informed-society theme it supports public-interest journalism and digital-rights advocacy, including Bits of Freedom; it published its 2025 annual report in May 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Bits of Freedom",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed by Adessium among the organisations it supports",
+          "source": "https://www.adessium.org/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.adessium.org/"
+      ]
+    }
+  ]
+}

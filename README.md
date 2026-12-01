@@ -55,13 +55,14 @@ in `data/curation.json`.
 Everything comes from public sources (organisations' own websites, programme and project pages, news), collected in
 December 2026. The map is organisation-level only: it holds no personal data and names no individuals.
 
-**Current dataset:** 196 organisations — 87 knowledge institutions (all 14 research universities, 17 universities of
-applied sciences and their centres, 3 ELLIS units, research centres and institutes), 43 civil-society organisations,
-networks and communities (including 10 student groups and the SAIN chapters), 31 government bodies, 28 companies and
-7 funders — with 381 sourced ties between them and 32 international partners.
+**Current dataset:** 391 organisations — 162 knowledge institutions (all 14 research universities, 17 universities of
+applied sciences, 90 research groups, labs, lectorates and centres, 3 ELLIS units and 10 research institutes), 95
+civil-society organisations, networks and communities (including 26 student groups and study associations and the SAIN
+chapters), 60 government bodies (ministries, regulators, inspectorates, advisory councils, defence, provinces and
+municipalities), 57 companies and 17 funders — with 753 sourced ties between them and 50 international partners.
 
-**Known gaps:** the research ran into search limits towards the end, so smaller study associations, AI-governance
-consultancies and some AI-security firms are under-covered; several founding years and sizes are unknown; and
+**Known gaps:** both research rounds ran into search limits towards the end, so some smaller groups will be missing;
+inactive student groups were left out; several founding years and sizes are unknown; and
 organisations whose street address could not be confirmed sit near their city centre (marked *approximate*).
 Organisations without any fixed location (e.g. national networks) are in the *Nationwide* bubble at sea.
 

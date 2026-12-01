@@ -1,0 +1,2022 @@
+{
+  "agent": "university_labs",
+  "note": "Research groups, labs, centres and institutes at Dutch research universities and CWI relevant to AI safety, not yet in the map; deepest on TU Delft, Leiden, Erasmus and TU/e; checked on live pages, 1 December 2026.",
+  "organizations": [
+    {
+      "name": "AI DeMoS Lab",
+      "shortName": "AI DeMoS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "DISINFORMATION",
+        "HUMAN_AI_INTERACTION",
+        "AI_ETHICS",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Delft",
+      "address": "Jaffalaan 5, 2628 BX Delft",
+      "website": "https://tudelft.nl/ai/ai-demos-lab",
+      "description": "TU Delft AI Lab ('AI as Deliberative Multimodal Systems') run by the faculties of Technology, Policy and Management and Industrial Design Engineering. It studies how AI can support rather than undermine democratic deliberation, with research on synthetic media and deepfakes, social-media algorithms, chatbots and voice assistants, and algorithmic systems in cities. It runs a democracy-and-AI track and surveys on large language models, and released an 'AI Anxiety Zine' in October 2025.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Anxiety Zine (2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lab of TU Delft (faculties TPM and IDE)",
+          "source": "https://tudelft.nl/ai/ai-demos-lab"
+        },
+        {
+          "partner": "TU Delft AI Initiative",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Part of the TU Delft AI Labs programme",
+          "source": "https://tudelft.nl/ai/ai-demos-lab"
+        }
+      ],
+      "chapterNote": "Based in the TPM and IDE faculties in Delft; a natural co-host for SAIN Delft sessions on deepfakes, LLMs and democracy, and a source of Project Hub supervisors on AI and disinformation.",
+      "sources": [
+        "https://tudelft.nl/ai/ai-demos-lab"
+      ]
+    },
+    {
+      "name": "TU Delft Safety & Security Institute",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_SECURITY"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://www.tudelft.nl/en/tu-delft-safety-security-institute",
+      "description": "TU Delft-wide institute that connects the university's safety and security researchers around four themes: safe & secure by design, digital vulnerabilities, security & resilience for society, and forensics & failure analysis. It awards seed funding (2026 projects include multi-agent AI for chemical hazard analysis), runs partnership programmes such as the Model-Driven Decisions Lab with the Netherlands Police, and organised 2026 events in The Hague, including an open workshop on human factors in cybersecurity.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Model-Driven Decisions Lab (MoDDL)",
+          "category": "Lab"
+        },
+        {
+          "name": "Seed funding programme",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "University-wide institute of TU Delft",
+          "source": "https://www.tudelft.nl/en/tu-delft-safety-security-institute"
+        },
+        {
+          "partner": "Netherlands Police (Politie)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partnership programme MoDDL with the Netherlands Police",
+          "source": "https://www.tudelft.nl/en/tu-delft-safety-security-institute"
+        }
+      ],
+      "chapterNote": "Runs events both on the Delft campus and in The Hague and keeps an open expert network; a route to security-minded speakers for joint SAIN The Hague & Delft sessions on AI security and societal resilience.",
+      "sources": [
+        "https://www.tudelft.nl/en/tu-delft-safety-security-institute",
+        "https://www.tudelft.nl/en/tu-delft-safety-security-institute/news"
+      ]
+    },
+    {
+      "name": "Model-Driven Decisions Lab",
+      "shortName": "MoDDL",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_AI_INTERACTION",
+        "INTERPRETABILITY",
+        "AI_ETHICS"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://mondai.tudelftcampus.nl/projecten/model-driven-decisions-lab-moddl/",
+      "description": "Joint research lab of the Netherlands Police and TU Delft on data- and model-driven decision-making for security, using machine learning, causal models and simulation. Its five PhD research lines cover AI-assisted long-term decision-making, situational awareness with sensors and edge computing, machine learning for sequential decisions and causal models for real-time intelligence, with accountability, explainability and transparency named as core values. It is run as a partnership programme of the TU Delft Safety & Security Institute.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "TU Delft lab with the Netherlands Police",
+          "source": "https://mondai.tudelftcampus.nl/projecten/model-driven-decisions-lab-moddl/"
+        },
+        {
+          "partner": "TU Delft Safety & Security Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Partnership programme of the institute",
+          "source": "https://www.tudelft.nl/en/tu-delft-safety-security-institute"
+        },
+        {
+          "partner": "Netherlands Police (Politie)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-founder and partner of the lab",
+          "source": "https://mondai.tudelftcampus.nl/projecten/model-driven-decisions-lab-moddl/"
+        },
+        {
+          "partner": "Mondai | House of AI",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed as a Mondai | House of AI project",
+          "source": "https://mondai.tudelftcampus.nl/projecten/model-driven-decisions-lab-moddl/"
+        }
+      ],
+      "chapterNote": "A concrete case of police AI with explicit accountability and explainability goals; SAIN Delft could invite the lab to a session on AI in law enforcement and ask its PhD candidates about Project Hub topics.",
+      "sources": [
+        "https://mondai.tudelftcampus.nl/projecten/model-driven-decisions-lab-moddl/",
+        "https://www.tudelft.nl/en/tu-delft-safety-security-institute"
+      ]
+    },
+    {
+      "name": "Interactive Intelligence group (TU Delft)",
+      "shortName": "II",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Alignment & Interpretability",
+      "domains": [
+        "HUMAN_AI_INTERACTION",
+        "INTERPRETABILITY",
+        "MULTI_AGENT",
+        "AI_ETHICS"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/research",
+      "description": "Research group in the Intelligent Systems department of TU Delft's EEMCS faculty that studies socially aware agents which co-adapt and co-learn with people, combining AI, cognitive engineering and behavioural science. Its themes include conversational agents and robots, interactive machine learning, decision and behaviour support, and federated socio-cognitive systems. A doctoral thesis defended in April 2026 developed transparent, explainable agents for human-agent teaming and a method for evaluating meaningful human control.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group in the EEMCS Intelligent Systems department",
+          "source": "https://tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/research"
+        }
+      ],
+      "chapterNote": "Its work on explainable agents and meaningful human control in human-agent teams suits SAIN Delft reading groups, and the group is a candidate source of Project Hub supervisors on human-AI teaming.",
+      "sources": [
+        "https://tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/interactive-intelligence/research",
+        "https://repository.tudelft.nl/record/uuid:3fff13cb-3a81-4d81-be07-7fe759435dfb"
+      ]
+    },
+    {
+      "name": "TU Delft Cybersecurity group",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "PRIVACY_DATA",
+        "INTERPRETABILITY"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://tudelft.nl/en/eemcs/the-faculty/departments/intelligent-systems/cybersecurityeemcs",
+      "description": "Cybersecurity section in the Intelligent Systems department of TU Delft's EEMCS faculty, working from cryptography to security data analytics. Its AI and Security Lab (AISyLab) designs AI and cryptographic systems that resist implementation attacks and uses machine learning for side-channel analysis, while other lines cover privacy-enhancing technologies, machine learning on encrypted data and interpretable state-machine learning. In 2026 it presented malware-evolution research at ICML and received the 2025 Dutch Cybersecurity Research Paper Award.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "AI and Security Lab (AISyLab)",
+          "category": "Lab"
+        },
+        {
+          "name": "Secure Data Sharing and Intelligence",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Section in the EEMCS Intelligent Systems department",
+          "source": "https://tudelft.nl/en/eemcs/the-faculty/departments/intelligent-systems/cybersecurityeemcs"
+        }
+      ],
+      "chapterNote": "Speakers on attacks against and with machine learning and on privacy-preserving ML for SAIN Delft AI-security sessions, and supervisors for technical Project Hub projects.",
+      "sources": [
+        "https://tudelft.nl/en/eemcs/the-faculty/departments/intelligent-systems/cybersecurityeemcs"
+      ]
+    },
+    {
+      "name": "Ethics/Philosophy of Technology section (TU Delft)",
+      "shortName": "EPT",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Delft",
+      "address": "Jaffalaan 5, 2628 BX Delft",
+      "website": "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/sections/ethics-philosophy-of-technology",
+      "description": "Section of the Values, Technology and Innovation department in TU Delft's Faculty of Technology, Policy and Management that researches the ethics and philosophy of technology and teaches ethics to all TU Delft engineering programmes. AI-relevant work includes manipulation and human autonomy in automated technology (a May 2025 research focus on the ethics of influence), designing for human autonomy in the age of autonomous technologies, and the fairness and trustworthiness of algorithms.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Section of the Faculty of Technology, Policy and Management",
+          "source": "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/sections/ethics-philosophy-of-technology/news-media-events"
+        }
+      ],
+      "chapterNote": "Home of much of TU Delft's philosophy of AI; SAIN Delft could co-host reading groups with its PhD community and find Project Hub supervisors on manipulation, autonomy and responsible AI.",
+      "sources": [
+        "https://www.tudelft.nl/en/tpm/our-faculty/departments/values-technology-and-innovation/sections/ethics-philosophy-of-technology/news-media-events"
+      ]
+    },
+    {
+      "name": "Algorithmics group (TU Delft)",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "FORMAL_VERIFICATION",
+        "ROBUSTNESS",
+        "MULTI_AGENT"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology/algorithmics",
+      "description": "Research group in the Department of Software Technology of TU Delft's EEMCS faculty that designs algorithms for intelligent decision-making in real-world applications, with themes including formal verification of machine-learning systems, planning and scheduling, reinforcement learning, constraint programming and program synthesis. In 2026 its members presented at the SAIV workshop on AI verification, worked on formal certification of probabilistic systems and safety certification of AI agents, and the group highlighted TU Delft's support for a European 'moonshot' institution on AI safety.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group in the EEMCS Department of Software Technology",
+          "source": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology/algorithmics"
+        },
+        {
+          "partner": "Nederlandse Spoorwegen (NS)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Project with the Dutch railway operator on AI to reduce train delays",
+          "source": "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology/algorithmics"
+        }
+      ],
+      "chapterNote": "Probably the TU Delft group closest to technical AI-safety research (verification and certification of AI agents); a priority contact for SAIN Delft speakers and Project Hub supervisors on safe RL and formal methods.",
+      "sources": [
+        "https://www.tudelft.nl/en/eemcs/the-faculty/departments/software-technology/algorithmics"
+      ]
+    },
+    {
+      "name": "Web Information Systems group (TU Delft)",
+      "shortName": "WIS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "HUMAN_AI_INTERACTION",
+        "INTERPRETABILITY",
+        "EVALUATIONS",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://www.wis.ewi.tudelft.nl/",
+      "description": "Research group in the Department of Software Technology of TU Delft's EEMCS faculty with three core areas: data management, human-centred AI and information access. Recent doctoral work from the group covers appropriate human reliance on AI systems (October 2025), interpretability of neural information retrieval (February 2025) and synthetic data for robust language modelling (June 2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group in the EEMCS Department of Software Technology",
+          "source": "https://www.wis.ewi.tudelft.nl/"
+        }
+      ],
+      "chapterNote": "Its human-centred AI line (appropriate reliance on and trust in AI) fits SAIN Delft sessions on human oversight and offers supervisors for Project Hub user studies.",
+      "sources": [
+        "https://www.wis.ewi.tudelft.nl/"
+      ]
+    },
+    {
+      "name": "Delft Design for Values Institute",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Delft University of Technology",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION",
+        "FAIRNESS"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://www.delftdesignforvalues.nl/",
+      "description": "TU Delft institute that works on designing technology that honours values such as justice, autonomy and sustainability, connecting academics, stakeholders and industry through research, education and outreach around an annual value theme. Artificial intelligence, ICT and robotics are among its application areas; its 2024-2025 theme on human autonomy ended with a white paper and conference, and in late 2026 it published a book on design for values and held events including a seminar at TU Delft's The Hague campus.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Institute of TU Delft",
+          "source": "https://www.delftdesignforvalues.nl/"
+        }
+      ],
+      "chapterNote": "Active in both Delft and The Hague (TU Delft The Hague campus); a possible co-host for SAIN sessions on value-sensitive design of AI and human autonomy.",
+      "sources": [
+        "https://www.delftdesignforvalues.nl/"
+      ]
+    },
+    {
+      "name": "Leiden Institute of Advanced Computer Science",
+      "shortName": "LIACS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Leiden University",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "FOUNDATION_MODELS",
+        "EVALUATIONS",
+        "HUMAN_AI_INTERACTION",
+        "INTERPRETABILITY",
+        "CYBERSECURITY"
+      ],
+      "city": "Leiden",
+      "address": "Gorlaeusgebouw, Einsteinweg 55, 2333 CC Leiden",
+      "website": "https://www.universiteitleiden.nl/en/science/computer-science",
+      "description": "Leiden University's computer science institute in the Faculty of Science, with research areas including machine learning, data science, Human AI and systems & security. Its Human AI cluster works on socially aware AI aligned with human values, robust and well-evaluated NLP, retrieval-augmented and agentic language models, and human-robot and human-agent interaction. In 2026 it reported an explainable ICU-readmission model built with Leiden University Medical Center.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Human AI cluster",
+          "category": "Research group"
+        },
+        {
+          "name": "[a]social creatures lab",
+          "category": "Lab"
+        },
+        {
+          "name": "Social Intelligence Modelling lab",
+          "category": "Lab"
+        },
+        {
+          "name": "Text Mining and Retrieval Leiden",
+          "category": "Lab"
+        },
+        {
+          "name": "Explanatory Data Analysis group",
+          "category": "Research group"
+        },
+        {
+          "name": "Cyber Security Lab",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Institute of the Faculty of Science",
+          "source": "https://www.universiteitleiden.nl/en/science/computer-science"
+        },
+        {
+          "partner": "Leiden University Medical Center (LUMC)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint explainable ICU-readmission model (2026)",
+          "source": "https://www.universiteitleiden.nl/en/news/2026/08/doctors-need-an-ai-model-they-can-understand"
+        }
+      ],
+      "chapterNote": "Leiden's main home for technical AI research; SAIN The Hague & Leiden can recruit speakers and Project Hub supervisors from its Human AI cluster (value alignment, agentic LLMs, NLP evaluation).",
+      "sources": [
+        "https://www.universiteitleiden.nl/en/science/computer-science",
+        "https://www.universiteitleiden.nl/en/science/computer-science/research/human-ai",
+        "https://www.universiteitleiden.nl/en/science/computer-science/contact",
+        "https://www.universiteitleiden.nl/en/news/2026/08/doctors-need-an-ai-model-they-can-understand"
+      ]
+    },
+    {
+      "name": "Explanatory Data Analysis group",
+      "shortName": "EDA",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Leiden University",
+      "pillar": "Alignment & Interpretability",
+      "domains": [
+        "INTERPRETABILITY",
+        "HEALTH_AI"
+      ],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://eda.liacs.leidenuniv.nl/",
+      "description": "LIACS research group that develops interpretable and explainable machine learning, causal reasoning and explainable anomaly detection aimed at trustworthy predictions and decisions, building on the minimum description length principle and probabilistic graphical models. It applies its methods with Leiden University Medical Center, including intensive care, and is affiliated with SAILS and the CAIRNE research network.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group at Leiden University",
+          "source": "https://eda.liacs.leidenuniv.nl/"
+        },
+        {
+          "partner": "Leiden Institute of Advanced Computer Science",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group within LIACS",
+          "source": "https://eda.liacs.leidenuniv.nl/"
+        },
+        {
+          "partner": "Society, Artificial Intelligence and Life Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Affiliated with the SAILS programme",
+          "source": "https://eda.liacs.leidenuniv.nl/"
+        },
+        {
+          "partner": "Confederation of Laboratories for Artificial Intelligence Research in Europe",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Affiliated with the CAIRNE network",
+          "source": "https://eda.liacs.leidenuniv.nl/"
+        }
+      ],
+      "chapterNote": "One of the few Dutch groups working squarely on interpretable machine learning; a strong candidate to co-run an interpretability reading group or supervise Project Hub work in Leiden.",
+      "sources": [
+        "https://eda.liacs.leidenuniv.nl/",
+        "https://eda.liacs.leidenuniv.nl/research/",
+        "https://www.universiteitleiden.nl/en/news/2026/08/doctors-need-an-ai-model-they-can-understand"
+      ]
+    },
+    {
+      "name": "Leiden Language Modeling Center",
+      "shortName": "LLMC",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Leiden University",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "FOUNDATION_MODELS",
+        "EVALUATIONS",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://www.universiteitleiden.nl/en/humanities/leiden-language-modeling-center",
+      "description": "Centre of expertise in Leiden University's Faculty of Humanities that applies knowledge of language and AI to the responsible, transparent and effective use of language models. It analyses how large language models behave and how people and language models communicate, and offers research, courses and commissioned assignments for external organisations. TNO is named as a partner; in November 2025 Leiden linguists and TNO announced joint work on an ethical chatbot.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Centre of the Faculty of Humanities",
+          "source": "https://www.universiteitleiden.nl/en/humanities/leiden-language-modeling-center"
+        },
+        {
+          "partner": "Netherlands Organisation for Applied Scientific Research",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the centre",
+          "source": "https://www.universiteitleiden.nl/en/humanities/leiden-language-modeling-center"
+        }
+      ],
+      "chapterNote": "Could co-host SAIN sessions on LLM behaviour and evaluation in Leiden, and its commissioned-assignment model suits Project Hub projects on evaluating language models.",
+      "sources": [
+        "https://www.universiteitleiden.nl/en/humanities/leiden-language-modeling-center",
+        "https://www.universiteitleiden.nl/en/research/themes/ai-for-humans-society-and-science",
+        "https://www.universiteitleiden.nl/en/news/2025/11/tno-hum-and-the-issc-are-jointly-developing-an-ethical-chatbot-it-is-important-that-communication-is-tailored-to-the-user"
+      ]
+    },
+    {
+      "name": "The Hague Program on International Cyber Security",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "Leiden University",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "INTERNATIONAL_GOVERNANCE",
+        "AI_GOVERNANCE",
+        "MILITARY_AI"
+      ],
+      "city": "The Hague",
+      "address": "Turfmarkt 99, 2511 DP Den Haag",
+      "website": "https://www.thehagueprogram.nl",
+      "description": "Research programme within Leiden University's Institute of Security and Global Affairs in The Hague, funded by the Dutch Ministry of Foreign Affairs, on cyber conflict below the threshold of armed conflict and the role of emerging technologies, using international law, norms, strategy and diplomacy as governance tools. It runs an annual Conference on International Cyber Security (with a 2026 call for papers), a yearly research digest and a monthly seminar series, 'The AI Matrix: Profits, Power, Politics'.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Conference on International Cyber Security",
+          "category": "Programme"
+        },
+        {
+          "name": "The AI Matrix seminar series",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Programme of Leiden University (Faculty of Governance and Global Affairs)",
+          "source": "https://universiteitleiden.nl/en/research/research-projects/governance-and-global-affairs/the-hague-program-on-international-cyber-security"
+        },
+        {
+          "partner": "Institute of Security and Global Affairs",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Programme hosted within ISGA",
+          "source": "https://www.thehagueprogram.nl"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funder of the programme",
+          "source": "https://www.thehagueprogram.nl"
+        }
+      ],
+      "chapterNote": "Based in the Wijnhaven building in The Hague; its AI Matrix seminars and annual conference are natural outings for SAIN The Hague, and it is a possible co-host for an AI-security or AI-governance evening.",
+      "sources": [
+        "https://www.thehagueprogram.nl",
+        "https://universiteitleiden.nl/en/research/research-projects/governance-and-global-affairs/the-hague-program-on-international-cyber-security",
+        "https://www.universiteitleiden.nl/en/events/2026/06/the-hague-threat-intelligence-exchange-hague-tix-2026"
+      ]
+    },
+    {
+      "name": "Hybrid Warfare Lab",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Leiden University",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "DISINFORMATION",
+        "MILITARY_AI",
+        "CYBERSECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.universiteitleiden.nl/en/news/2026/11/leiden-university-launches-hybrid-warfare-lab",
+      "description": "Lab launched by Leiden University in November 2026 and funded by the Ministry of Defence, run jointly by the Institute of Security and Global Affairs and the Leiden Institute of Advanced Computer Science. Using only open sources, it studies hybrid operations against European countries, including sabotage, cyberattacks, influence campaigns, foreign influence and economic espionage and 'shadow fleet' vessel movements, with LIACS contributing AI and data-science methods; the project runs until 2028.",
+      "aiSafetyRelevance": "low",
+      "founded": 2026,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lab of Leiden University",
+          "source": "https://www.universiteitleiden.nl/en/news/2026/11/leiden-university-launches-hybrid-warfare-lab"
+        },
+        {
+          "partner": "Institute of Security and Global Affairs",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-runs the lab",
+          "source": "https://www.universiteitleiden.nl/en/news/2026/11/leiden-university-launches-hybrid-warfare-lab"
+        },
+        {
+          "partner": "Leiden Institute of Advanced Computer Science",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Contributes AI and data-science methods",
+          "source": "https://www.universiteitleiden.nl/en/news/2026/11/leiden-university-launches-hybrid-warfare-lab"
+        },
+        {
+          "partner": "Ministry of Defence",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funder of the lab",
+          "source": "https://www.universiteitleiden.nl/en/news/2026/11/leiden-university-launches-hybrid-warfare-lab"
+        }
+      ],
+      "chapterNote": "A new Hague-based lab on influence campaigns and hybrid threats; SAIN The Hague could invite it to a session on AI-enabled disinformation and open-source intelligence.",
+      "sources": [
+        "https://www.universiteitleiden.nl/en/news/2026/11/leiden-university-launches-hybrid-warfare-lab"
+      ]
+    },
+    {
+      "name": "Erasmus Center of Law and Digitalization",
+      "shortName": "ECLD",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Erasmus University Rotterdam",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "HUMAN_RIGHTS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://www.eur.nl/en/esl/research/our-research/research-centres/erasmus-center-law-and-digitalization",
+      "description": "Research centre of Erasmus School of Law on law and digitalisation, covering the EU AI Act, the Digital Services Act, the GDPR, AI and human rights, dark patterns and algorithmic content moderation. In 2026 it held its second Law, AI and Regulation (LAIR) conference on critical perspectives on the AI Act, published a review of research on AI and human rights, and received NWO funding for the LEGIS project.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "51-250",
+      "departments": [],
+      "flagshipProjects": [
+        "Law, AI and Regulation (LAIR) conference",
+        "LEGIS (NWO)"
+      ],
+      "relationships": [
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research centre of Erasmus School of Law",
+          "source": "https://www.eur.nl/en/esl/research/our-research/research-centres/erasmus-center-law-and-digitalization"
+        },
+        {
+          "partner": "Dutch Research Council",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funds the LEGIS project (2026)",
+          "source": "https://www.eur.nl/en/esl/research/our-research/research-centres/erasmus-center-law-and-digitalization"
+        }
+      ],
+      "chapterNote": "Rotterdam's main AI-law centre; its LAIR conference and AI Act expertise make it a prime partner for SAIN governance sessions and a source of Project Hub supervisors on AI Act compliance.",
+      "sources": [
+        "https://www.eur.nl/en/esl/research/our-research/research-centres/erasmus-center-law-and-digitalization",
+        "https://www.eur.nl/en/news/when-regulation-meets-reality-does-ai-act-actually-meet-its-promises",
+        "https://www.eur.nl/en/esl/research/our-research/research-centres/erasmus-center-law-and-digitalization/our-team"
+      ]
+    },
+    {
+      "name": "Rotterdam Social AI Lab",
+      "shortName": "Sociaal AI Lab Rotterdam",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Erasmus University Rotterdam",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FAIRNESS",
+        "HUMAN_AI_INTERACTION",
+        "EDUCATION"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://ecda.eur.nl/en/rotterdam-social-ai-lab/",
+      "description": "Lab initiated by the Municipality of Rotterdam with Erasmus University Rotterdam's Erasmus Centre for Data Analytics, Rotterdam University of Applied Sciences and Techniek College Rotterdam, opened on 25 November 2025 in the Hillevliet neighbourhood of Rotterdam-Zuid. Together with residents it researches, co-develops and evaluates municipal algorithms and AI applications in welfare, care, education and the city, and works on AI literacy and a citywide Social AI Code for responsible algorithm use.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2025,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lab of Erasmus University Rotterdam",
+          "source": "https://ecda.eur.nl/en/rotterdam-social-ai-lab/"
+        },
+        {
+          "partner": "Erasmus Centre for Data Analytics",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Initiative of ECDA",
+          "source": "https://ecda.eur.nl/en/rotterdam-social-ai-lab/"
+        },
+        {
+          "partner": "Municipality of Rotterdam (Gemeente Rotterdam)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Initiator and partner of the lab",
+          "source": "https://www.eur.nl/en/news/social-ai-lab-opened-open-workshop-responsible-and-inclusive-technology"
+        },
+        {
+          "partner": "Rotterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the lab",
+          "source": "https://www.eur.nl/en/news/social-ai-lab-opened-open-workshop-responsible-and-inclusive-technology"
+        }
+      ],
+      "chapterNote": "A neighbourhood lab on municipal algorithms; SAIN Rotterdam members can join its open workshops, and it offers concrete Project Hub cases on public-sector AI.",
+      "sources": [
+        "https://ecda.eur.nl/en/rotterdam-social-ai-lab/",
+        "https://www.eur.nl/en/news/social-ai-lab-opened-open-workshop-responsible-and-inclusive-technology"
+      ]
+    },
+    {
+      "name": "Erasmus Institute for Philosophy and Technology",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Erasmus University Rotterdam",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://www.eur.nl/en/esphil/research/part-time-phd-programme/research-themes/human-conditions/erasmus-institute-philosophy-and-technology",
+      "description": "Institute of the Erasmus School of Philosophy, founded in 2025, for the philosophy of technology, with computation and automation among its four themes. Its AI work covers the philosophical history and limits of AI, language models and machine cognition; it runs the 'Dialogues on Philosophy and Technology' seminars (a June 2026 edition on large language models), is linked to the journal Technophany and holds a 2026 NWO Vici grant on AI and technodiversity.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2025,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Institute of the Erasmus School of Philosophy",
+          "source": "https://www.eur.nl/en/esphil/research/part-time-phd-programme/research-themes/human-conditions/erasmus-institute-philosophy-and-technology"
+        },
+        {
+          "partner": "Dutch Research Council",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "NWO Vici grant on AI and technodiversity (2026)",
+          "source": "https://www.eur.nl/en/esphil/research/part-time-phd-programme/research-themes/human-conditions/erasmus-institute-philosophy-and-technology"
+        }
+      ],
+      "chapterNote": "Its seminar series on LLMs and machine cognition suits joint philosophy-of-AI reading groups with SAIN in Rotterdam.",
+      "sources": [
+        "https://www.eur.nl/en/esphil/research/part-time-phd-programme/research-themes/human-conditions/erasmus-institute-philosophy-and-technology",
+        "https://www.eur.nl/en/esphil/events/dialogues-philosophy-and-technology-4-2026-06-08"
+      ]
+    },
+    {
+      "name": "Erasmus Initiative Societal Impact of AI",
+      "shortName": "AiPact",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "Erasmus University Rotterdam",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FIELD_BUILDING"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai",
+      "description": "One of Erasmus University Rotterdam's interdisciplinary Erasmus Initiatives, embedded in the Erasmus Centre for Data Analytics, doing research and education on human-centred AI and working with stakeholders and the public on what socially beneficial AI should look like. Its projects include AICON, which brings citizens, artists and scientists together around AI (AlgoSoc conference participation and a zine in 2025, a Sociaal AI Lab Rotterdam festival in November 2026), and a seed 'Spore Fund'.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AICON",
+        "Spore Fund"
+      ],
+      "relationships": [
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Erasmus Initiative of the university",
+          "source": "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai"
+        },
+        {
+          "partner": "Erasmus Centre for Data Analytics",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Embedded in ECDA",
+          "source": "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai"
+        },
+        {
+          "partner": "Public Values in the Algorithmic Society",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "AICON collaboration with the AlgoSoc consortium",
+          "source": "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai/aicon"
+        },
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Structural collaboration partner",
+          "source": "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai"
+        }
+      ],
+      "chapterNote": "EUR's umbrella for AI-and-society work; a good first contact for SAIN Rotterdam to find co-hosts, rooms and student audiences.",
+      "sources": [
+        "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai",
+        "https://www.eur.nl/en/research/research-groups-initiatives/societal-impact-ai/aicon"
+      ]
+    },
+    {
+      "name": "Convergence AI, Data & Digitalisation",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "Erasmus University Rotterdam",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "HEALTH_AI",
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "INTERPRETABILITY",
+        "FAIRNESS"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://convergence.nl/ai-data-digitalisation/",
+      "description": "AI programme of the Convergence alliance of TU Delft, Erasmus University Rotterdam and Erasmus MC, with themes including health & care and peace, justice & security. It runs centres such as the Center for Responsible AI in Health Care (trustworthiness, explainability, fairness and governance of clinical AI; it hosted a Responsible AI in Health Care conference in Rotterdam in September 2025) and the Center for Law, Design and AI, plus labs and two 'Houses of AI': Mondai in Delft and the Erasmus Data Collaboratory in Rotterdam.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Center for Responsible AI in Health Care",
+          "category": "Centre"
+        },
+        {
+          "name": "Center for Law, Design and AI",
+          "category": "Centre"
+        },
+        {
+          "name": "Erasmus Data Collaboratory",
+          "category": "Centre"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Convergence alliance partner",
+          "source": "https://www.eur.nl/en/about-university/vision-strategy-2030/aieur/collaborate-ai-eur"
+        },
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Convergence alliance partner",
+          "source": "https://convergence.nl/ai-data-digitalisation/"
+        },
+        {
+          "partner": "Mondai | House of AI",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Mondai is one of the programme's Houses of AI",
+          "source": "https://convergence.nl/ai-data-digitalisation/"
+        }
+      ],
+      "chapterNote": "Bridges Delft and Rotterdam; its Houses of AI (Mondai, Erasmus Data Collaboratory) are candidate venues, and its responsible-AI centres can supply speakers for both chapters.",
+      "sources": [
+        "https://convergence.nl/ai-data-digitalisation/",
+        "https://convergence.nl/center-for-responsible-ai-in-health-care/",
+        "https://www.eur.nl/en/events/responsible-ai-health-care-2025-09-10",
+        "https://www.eur.nl/en/about-university/vision-strategy-2030/aieur/collaborate-ai-eur"
+      ]
+    },
+    {
+      "name": "TU/e Center for Safe AI",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Eindhoven University of Technology",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "ROBUSTNESS",
+        "FAIRNESS",
+        "HUMAN_AI_INTERACTION",
+        "STANDARDS_AUDITING",
+        "ALIGNMENT"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://safeai.nl",
+      "description": "New centre at Eindhoven University of Technology, described by TU/e in June 2026 as an initiative in development, that develops best practices for safe and responsible AI and tackles technical and socio-technical challenges in developing and applying AI. Its focus areas are robustness, fairness, accountability and human-AI collaboration; in 2026 it recruited founding staff and PhD candidates, including a PhD on resilient machine learning and formal methods, and its recruitment material also names AI compliance and value alignment.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "TU/e centre (Department of Mathematics and Computer Science)",
+          "source": "https://safeai.nl"
+        }
+      ],
+      "chapterNote": "The most explicitly safety-focused academic unit in Eindhoven; SAIN Eindhoven should approach it early as co-host, speaker source and Project Hub supervisor pool.",
+      "sources": [
+        "https://safeai.nl",
+        "https://www.tue.nl/en/news-and-events/news-overview/11-06-2026-no-more-black-box-patient-sees-future-face-after-skin-surgery",
+        "https://www.academictransfer.com/en/jobs/362817/phd-in-resilient-machine-learning-and-formal-methods/"
+      ]
+    },
+    {
+      "name": "TU/e Data Mining group",
+      "shortName": "DM",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Eindhoven University of Technology",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "ROBUSTNESS",
+        "INTERPRETABILITY",
+        "STANDARDS_AUDITING",
+        "FAIRNESS"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://research.tue.nl/en/organisations/data-mining/",
+      "description": "Group in the Data & AI cluster of TU/e's Department of Mathematics and Computer Science working on predictive analytics, automated machine learning (including the OpenML platform) and learning from evolving data. It studies how to make machine learning robust, trustworthy and explainable and how to audit AI systems for regulatory compliance, privacy and fairness; the cluster names robustness, safety, fairness and trust as research foundations and reports papers at NeurIPS 2025 and ICML and NeurIPS 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the Department of Mathematics and Computer Science",
+          "source": "https://research.tue.nl/en/organisations/data-mining/"
+        }
+      ],
+      "chapterNote": "Technical ML group with AI-auditing interests; candidate Project Hub supervisors for SAIN Eindhoven work on robustness and audits.",
+      "sources": [
+        "https://research.tue.nl/en/organisations/data-mining/",
+        "https://dai.win.tue.nl/"
+      ]
+    },
+    {
+      "name": "Uncertainty in Artificial Intelligence group (TU/e)",
+      "shortName": "UAI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Eindhoven University of Technology",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "ROBUSTNESS",
+        "INTERPRETABILITY",
+        "FORMAL_VERIFICATION"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://uai.win.tue.nl",
+      "description": "Group in the Data & AI cluster of TU/e's Department of Mathematics and Computer Science on probabilistic models and on learning, reasoning and decision-making under uncertainty, including imprecise-probability models for robust AI. It aims for methods that are efficient, interpretable, robust and trustworthy, and contributes supervision to a 2026 TU/e Center for Safe AI PhD position on resilient machine learning and formal methods.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the Department of Mathematics and Computer Science",
+          "source": "https://research.tue.nl/en/organisations/uncertainty-in-artificial-intelligence"
+        },
+        {
+          "partner": "TU/e Center for Safe AI",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint PhD position on resilient ML and formal methods (2026)",
+          "source": "https://www.academictransfer.com/en/jobs/362817/phd-in-resilient-machine-learning-and-formal-methods/"
+        }
+      ],
+      "chapterNote": "Uncertainty quantification is core to robust and safe AI; a natural partner for SAIN Eindhoven technical reading groups.",
+      "sources": [
+        "https://uai.win.tue.nl",
+        "https://research.tue.nl/en/organisations/uncertainty-in-artificial-intelligence",
+        "https://dai.win.tue.nl/"
+      ]
+    },
+    {
+      "name": "Philosophy & Ethics group (TU/e)",
+      "shortName": "P&E",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Eindhoven University of Technology",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "INTERPRETABILITY",
+        "HUMAN_AI_INTERACTION",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Eindhoven",
+      "address": "Atlas, De Zaale, Eindhoven",
+      "website": "https://www.tue.nl/p-e/",
+      "description": "Group in TU/e's Department of Industrial Engineering & Innovation Sciences working on applied, normative and meta-ethics and on the philosophy of science and technology. Its AI projects include 'Opacity in AI: Analysis, Impact, Policy' and 'When Computers Join the Moral Conversation' on large language models and moral norms, and its 2026 work covers deference to AI moral advice and meaningful human control over AI in health; it is separate from the Eindhoven Center for the Philosophy of AI.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [
+        "Opacity in AI: Analysis, Impact, Policy",
+        "When Computers Join the Moral Conversation"
+      ],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the Department of Industrial Engineering & Innovation Sciences",
+          "source": "https://www.tue.nl/p-e/"
+        },
+        {
+          "partner": "Jheronimus Academy of Data Science",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed collaboration partner",
+          "source": "https://www.tue.nl/p-e/"
+        }
+      ],
+      "chapterNote": "A core partner for SAIN Eindhoven philosophy-of-AI sessions (opacity, LLM moral advice); it can co-host reading groups in the Atlas building and supply thesis supervisors.",
+      "sources": [
+        "https://www.tue.nl/p-e/",
+        "https://research.tue.nl/en/organisations/philosophy-ethics/"
+      ]
+    },
+    {
+      "name": "Human-Technology Interaction group (TU/e)",
+      "shortName": "HTI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Eindhoven University of Technology",
+      "pillar": "Alignment & Interpretability",
+      "domains": [
+        "HUMAN_AI_INTERACTION",
+        "INTERPRETABILITY"
+      ],
+      "city": "Eindhoven",
+      "address": "Atlas, De Zaale, Eindhoven",
+      "website": "https://www.tue.nl/en/research/research-groups/innovation-sciences/human-technology-interaction",
+      "description": "Psychology-based group in TU/e's Department of Industrial Engineering & Innovation Sciences covering human-computer interaction and affective computing, decision-making and human-data interaction, and persuasive technology. Its AI-related work includes transparent explanations for predictive analytics, the correctness of AI explanations, generative AI in social interaction and AI in dementia care, with news through late 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the Department of Industrial Engineering & Innovation Sciences",
+          "source": "https://www.tue.nl/en/research/research-groups/innovation-sciences/human-technology-interaction"
+        }
+      ],
+      "chapterNote": "Useful for SAIN Eindhoven sessions on human trust in and oversight of AI, and for Project Hub user studies on explanations.",
+      "sources": [
+        "https://www.tue.nl/en/research/research-groups/innovation-sciences/human-technology-interaction",
+        "https://research.tue.nl/en/organisations/human-technology-interaction/"
+      ]
+    },
+    {
+      "name": "TU/e Security group",
+      "shortName": "SEC",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Eindhoven University of Technology",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "PRIVACY_DATA"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://security1.win.tue.nl",
+      "description": "Security cluster of TU/e's Department of Mathematics and Computer Science, organised in three pillars: attack & defense operations, secure systems and future-proof security. 'Security for AI' and 'Trustworthy AI' are named topics in its future-proof security pillar alongside cryptography and systems security, and it was publishing research updates in October 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Cluster in the Department of Mathematics and Computer Science",
+          "source": "https://research.tue.nl/en/organisations/security-2/"
+        }
+      ],
+      "chapterNote": "A source of speakers and supervisors on securing ML systems for SAIN Eindhoven AI-security sessions.",
+      "sources": [
+        "https://security1.win.tue.nl",
+        "https://research.tue.nl/en/organisations/security-2/"
+      ]
+    },
+    {
+      "name": "Digital Society Institute",
+      "shortName": "DSI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Twente",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "CYBERSECURITY",
+        "ROBUSTNESS",
+        "AI_ETHICS"
+      ],
+      "city": "Enschede",
+      "address": "Citadel H400, Hallenweg 15, 7522 NH Enschede",
+      "website": "https://www.utwente.nl/en/digital-society/",
+      "description": "University of Twente research institute for digital research and innovation, with themes including data science & AI, cybersecurity (through the Twente University Centre for Cybersecurity Research, a public-private partnership), robotics and smart industry. One of its stated challenges is building reliable and robust digital technologies that society can trust.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Twente University Centre for Cybersecurity Research (TUCCR)",
+          "category": "Centre"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research institute of the University of Twente",
+          "source": "https://www.utwente.nl/en/digital-society/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.utwente.nl/en/digital-society/",
+        "https://www.utwente.nl/en/digital-society/research/"
+      ]
+    },
+    {
+      "name": "Data Management & Biometrics group (University of Twente)",
+      "shortName": "DMB",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Twente",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "ROBUSTNESS",
+        "INTERPRETABILITY",
+        "FAIRNESS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Enschede",
+      "address": "Zilverling, Hallenweg 19, 7522 NH Enschede",
+      "website": "https://www.utwente.nl/en/eemcs/dmb/",
+      "description": "Group in the University of Twente's EEMCS faculty doing machine-learning research on computer vision, biometrics and data engineering. Responsible AI is an explicit theme, covering explainability, robustness, trustworthiness, fairness, privacy and efficiency, with examples such as explainable AI for medical decisions and face recognition that resists morphing attacks.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the EEMCS faculty",
+          "source": "https://www.utwente.nl/en/eemcs/dmb/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.utwente.nl/en/eemcs/dmb/"
+      ]
+    },
+    {
+      "name": "Semantics, Cybersecurity & Services group (University of Twente)",
+      "shortName": "SCS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Twente",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "PRIVACY_DATA"
+      ],
+      "city": "Enschede",
+      "address": null,
+      "website": "https://www.utwente.nl/en/eemcs/scs/",
+      "description": "Group in the University of Twente's EEMCS faculty working on automated security analysis, threat detection, attacks and defences, and privacy-enhancing technologies. It hosts student research on the security of AI systems, such as a 2025-2026 master's project on generating adversarial prompts to exploit vulnerabilities in agentic AI systems.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the EEMCS faculty",
+          "source": "https://www.utwente.nl/en/eemcs/scs/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.utwente.nl/en/eemcs/scs/",
+        "https://www.utwente.nl/en/eemcs/scs/education/assignments/finished-assignments/master/20260319-cagellm-exploiting-security-related-vulnerabilities-in-agentic-ai-systems-through-adversarial-promt-categorization-and-generation/"
+      ]
+    },
+    {
+      "name": "Ethics and Epistemology of AI Initiative",
+      "shortName": "EthEpi of AI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Twente",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Enschede",
+      "address": null,
+      "website": "https://www.utwente.nl/en/bms/aiethicsandepistemology/",
+      "description": "Initiative of the University of Twente's Philosophy Section that brings philosophers, computer scientists and social scientists together on the ethics and epistemology of AI: whether AI outputs count as knowledge, the limits of data-driven methods, human epistemic control when tasks are delegated to machines, and values and inductive risk in machine learning, including in medicine, care and policing. It runs a monthly reading and co-writing group and liaises with the Digital Society Institute.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Initiative of the Philosophy Section (Faculty of BMS)",
+          "source": "https://www.utwente.nl/en/bms/aiethicsandepistemology/"
+        },
+        {
+          "partner": "Digital Society Institute",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Liaison with the Digital Society Institute",
+          "source": "https://www.utwente.nl/en/bms/aiethicsandepistemology/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.utwente.nl/en/bms/aiethicsandepistemology/",
+        "https://www.utwente.nl/en/bms/phil/research/"
+      ]
+    },
+    {
+      "name": "Digital Security department (Radboud University)",
+      "shortName": "DiS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Radboud University",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "PRIVACY_DATA",
+        "AI_SECURITY",
+        "AI_ACT"
+      ],
+      "city": "Nijmegen",
+      "address": "Mercator I, Toernooiveld 200-208, 6525 EC Nijmegen",
+      "website": "https://www.ru.nl/en/departments/institute-for-computing-and-information-sciences/digital-security",
+      "description": "Security, privacy and cryptography department of Radboud University's Institute for Computing and Information Sciences, with more than 100 members. Its stated topics include AI and security using machine learning and legal aspects such as the GDPR and AI regulation, alongside cryptography and hardware and software security, with regular news through 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "51-250",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Department of the Institute for Computing and Information Sciences",
+          "source": "https://www.ru.nl/en/departments/institute-for-computing-and-information-sciences/digital-security"
+        },
+        {
+          "partner": "iHub",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed partner",
+          "source": "https://www.ru.nl/en/departments/institute-for-computing-and-information-sciences/digital-security"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.ru.nl/en/departments/institute-for-computing-and-information-sciences/digital-security"
+      ]
+    },
+    {
+      "name": "Department of Advanced Computing Sciences",
+      "shortName": "DACS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Maastricht University",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "INTERPRETABILITY",
+        "MULTI_AGENT",
+        "CYBERSECURITY"
+      ],
+      "city": "Maastricht",
+      "address": null,
+      "website": "https://www.maastrichtuniversity.nl/research/department-advanced-computing-sciences",
+      "description": "Maastricht University's oldest and largest department in the Faculty of Science and Engineering, covering AI, data science, robotics and cybersecurity with more than 100 researchers and PhD candidates. It has an explainable-AI research area and a chair on making AI transparent, and works on autonomous, cooperating and competing agents (multi-agent systems) and games.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "51-250",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Maastricht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Department of the Faculty of Science and Engineering",
+          "source": "https://www.maastrichtuniversity.nl/research/department-advanced-computing-sciences"
+        }
+      ],
+      "chapterNote": "The natural academic partner for AI Safety Maastricht: speakers and supervisors on explainable AI and multi-agent systems.",
+      "sources": [
+        "https://www.maastrichtuniversity.nl/research/department-advanced-computing-sciences",
+        "https://www.maastrichtuniversity.nl/research/department-advanced-computing-sciences/research"
+      ]
+    },
+    {
+      "name": "Computer Security group (CWI)",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Centrum Wiskunde & Informatica",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "PRIVACY_DATA",
+        "CYBERSECURITY"
+      ],
+      "city": "Amsterdam",
+      "address": "Science Park 123, 1098 XG Amsterdam",
+      "website": "https://www.cwi.nl/en/research/computer-security/",
+      "description": "CWI research group on secure computing, including secure machine-learning functionality, privacy-preserving machine learning and deep learning for threat attribution. It received a 2026 ACM CCS distinguished paper award for work on the privacy limits of differentially private model training and teaches a 'Secure and Trustworthy Machine Learning' course (January 2025 and 2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Centrum Wiskunde & Informatica",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of CWI",
+          "source": "https://www.cwi.nl/en/research/computer-security/"
+        },
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed partner",
+          "source": "https://www.cwi.nl/en/research/computer-security/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.cwi.nl/en/research/computer-security/"
+      ]
+    },
+    {
+      "name": "Machine Learning group (CWI)",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Centrum Wiskunde & Informatica",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "ROBUSTNESS",
+        "EVALUATIONS"
+      ],
+      "city": "Amsterdam",
+      "address": "Science Park 123, 1098 XG Amsterdam",
+      "website": "https://www.cwi.nl/en/research/machine-learning/",
+      "description": "CWI research group on reliable statistics and uncertainty quantification (e-values and anytime-valid testing), robust learning, reinforcement learning and bandits. It runs a funded project on safety for autonomous systems acting under uncertainty and lists Radboud University, TU/e, TU Delft, the University of Amsterdam and Booking.com as partners.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Centrum Wiskunde & Informatica",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of CWI",
+          "source": "https://www.cwi.nl/en/research/machine-learning/"
+        },
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed partner",
+          "source": "https://www.cwi.nl/en/research/machine-learning/"
+        },
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed partner",
+          "source": "https://www.cwi.nl/en/research/machine-learning/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.cwi.nl/en/research/machine-learning/"
+      ]
+    },
+    {
+      "name": "Human-Centered Data Analytics group (CWI)",
+      "shortName": "HCDA",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Centrum Wiskunde & Informatica",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "FAIRNESS",
+        "DISINFORMATION",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Amsterdam",
+      "address": "Science Park 123, 1098 XG Amsterdam",
+      "website": "https://www.cwi.nl/en/groups/human-centered-data-analytics/",
+      "description": "CWI research group on human-centred, responsible AI in culture and media, including bias in recommender systems and knowledge graphs and transparent detection of misinformation and hate speech. It works with the Cultural AI Lab, the AI, Media & Democracy Lab and the Koninklijke Bibliotheek.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Centrum Wiskunde & Informatica",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of CWI",
+          "source": "https://www.cwi.nl/en/groups/human-centered-data-analytics/"
+        },
+        {
+          "partner": "AI, Media & Democracy Lab",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed partner",
+          "source": "https://www.cwi.nl/en/groups/human-centered-data-analytics/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.cwi.nl/en/groups/human-centered-data-analytics/"
+      ]
+    },
+    {
+      "name": "Research Priority Area Human(e) AI",
+      "shortName": "RPA Human(e) AI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "University of Amsterdam",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ETHICS",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.uva.nl/en/research/research-themes-overview/humane-ai",
+      "description": "Interfaculty research priority area of the University of Amsterdam (law, humanities, social and behavioural sciences, and science) that connects and stimulates research on the legal, ethical and social consequences of AI and automated decision-making. It organised a 'Research and AI' event in November 2025, and its humaneai.nl site has grown into a wider Dutch Human(e) AI Network with events into 2026-27, such as panels on digital sovereignty.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research priority area of the University of Amsterdam",
+          "source": "https://www.uva.nl/en/research/research-themes-overview/humane-ai"
+        }
+      ],
+      "chapterNote": "A hub where SAIN Amsterdam can find law, ethics and social-science speakers on AI.",
+      "sources": [
+        "https://www.uva.nl/en/research/research-themes-overview/humane-ai",
+        "https://humaneai.nl/",
+        "https://www.illc.uva.nl/NewsandEvents/Events/Upcoming-Events/newsitem/15893/11-November-2025-Research-and-AI-event-by-the-RPA-Human-e-AI-Amsterdam-NL-"
+      ]
+    },
+    {
+      "name": "Digital Methods Initiative",
+      "shortName": "DMI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Amsterdam",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "DISINFORMATION",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Amsterdam",
+      "address": "Turfdraagsterpad 9, 1012 XT Amsterdam",
+      "website": "https://wiki.digitalmethods.net/Dmi/DmiAbout",
+      "description": "Internet studies research group in the University of Amsterdam's Media Studies department that designs methods and tools (such as 4CAT) to repurpose online platforms for social and political research. Its work includes misinformation and 'fake news' studies, alt-tech network mapping and platform critique, participation in EU projects such as vera.ai on AI against disinformation, and a January 2026 Winter School on using chatbots and LLMs for internet research.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group in Media Studies, Faculty of Humanities",
+          "source": "https://wiki.digitalmethods.net/Dmi/DmiAbout"
+        }
+      ],
+      "chapterNote": "Its winter and summer schools are open training routes for SAIN Amsterdam members interested in disinformation and auditing LLM platforms.",
+      "sources": [
+        "https://wiki.digitalmethods.net/Dmi/DmiAbout",
+        "https://www.uva.nl/en/summerschool/winter-programmes/digital-methods",
+        "https://www.uva.nl/en/programmes/summer-courses/digital-methods-summer-school/digital-methods-summer-school.html"
+      ]
+    },
+    {
+      "name": "Information Retrieval Lab (University of Amsterdam)",
+      "shortName": "IRLab",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Amsterdam",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "EVALUATIONS",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Amsterdam",
+      "address": "LAB42, Science Park 900, 1098 XH Amsterdam",
+      "website": "https://irlab.science.uva.nl/",
+      "description": "University of Amsterdam research lab at the intersection of machine learning, information retrieval and large language models. It co-organises the LLM4Eval workshop series on using LLMs for evaluation and works on the faithfulness of citations in generated text and on bias in LLM rerankers, winning an ECIR 2026 best paper award on positional bias in LLM-based reranking.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lab of the University of Amsterdam",
+          "source": "https://irlab.science.uva.nl/"
+        },
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint PhD project",
+          "source": "https://irlab.science.uva.nl/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://irlab.science.uva.nl/",
+        "https://dare.uva.nl/id/7730354b-a5d1-46a5-ad11-4381f30271e3"
+      ]
+    },
+    {
+      "name": "Computational Linguistics & Text Mining Lab",
+      "shortName": "CLTL",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Vrije Universiteit Amsterdam",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "FOUNDATION_MODELS",
+        "EVALUATIONS",
+        "FAIRNESS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://home.cltl.labs.vu.nl/",
+      "description": "Lab in the Vrije Universiteit Amsterdam Faculty of Humanities researching computational models of language and communication. It builds and studies large language models, in particular their hallucination and bias and how to correct them, alongside hate-speech detection and moderation, perspectives and subjectivity, and conversational AI; it takes part in the Hybrid Intelligence Centre and was publishing code through November 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Vrije Universiteit Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lab in the Faculty of Humanities",
+          "source": "https://vu.nl/nl/over-de-vu/meer-over/computationele-lexicologie-en-cltl"
+        },
+        {
+          "partner": "Hybrid Intelligence Centre",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Participant in the NWO Gravitation Hybrid Intelligence programme",
+          "source": "https://home.cltl.labs.vu.nl/research-projs-current"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://home.cltl.labs.vu.nl/",
+        "https://vu.nl/nl/over-de-vu/meer-over/computationele-lexicologie-en-cltl",
+        "https://github.com/cltl"
+      ]
+    },
+    {
+      "name": "Responsible AI group (Utrecht University)",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Utrecht University",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "INTERPRETABILITY",
+        "MULTI_AGENT",
+        "AI_GOVERNANCE",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.uu.nl/en/research/ai-data-science/responsible-ai",
+      "description": "Utrecht University research group in the AI & Data Science focus area that designs AI techniques, tools and methods so that AI systems meet legal, ethical and social requirements. Its themes are trustworthy AI (privacy, transparency, accountability, ethics by design), explainable AI including legally required and argumentation-based explanations, AI and law (legal argumentation, legal NLP, lawful AI for policing), hybrid human-AI teams including LLM agents, and norm- and value-aware multi-agent systems.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of Utrecht University",
+          "source": "https://www.uu.nl/en/research/ai-data-science/responsible-ai"
+        },
+        {
+          "partner": "National Police Lab AI",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Hosts the Utrecht part of the lab",
+          "source": "https://www.uu.nl/en/research/ai-data-science/responsible-ai"
+        },
+        {
+          "partner": "Hybrid Intelligence Centre",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the Hybrid Intelligence programme",
+          "source": "https://www.uu.nl/en/research/ai-data-science/responsible-ai"
+        },
+        {
+          "partner": "Public Values in the Algorithmic Society",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in AlgoSoc",
+          "source": "https://www.uu.nl/en/research/ai-data-science/responsible-ai"
+        },
+        {
+          "partner": "Netherlands Forensic Institute",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Fellow partner in the NWO-funded AI4Intelligence project",
+          "source": "https://www.uu.nl/en/research/ai-data-science/responsible-ai"
+        }
+      ],
+      "chapterNote": "A strong partner for SAIN Utrecht on explainable AI, AI and law and normative multi-agent systems, and a pool of Project Hub supervisors.",
+      "sources": [
+        "https://www.uu.nl/en/research/ai-data-science/responsible-ai",
+        "https://www.uu.nl/en/research/ai-data-science/responsible-ai/people",
+        "https://rai-uu.github.io"
+      ]
+    },
+    {
+      "name": "Data School (Utrecht University)",
+      "shortName": "Utrecht Data School",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Utrecht University",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_RIGHTS",
+        "STANDARDS_AUDITING",
+        "AI_ETHICS"
+      ],
+      "city": "Utrecht",
+      "address": "Drift 10, 3512 BS Utrecht",
+      "website": "https://dataschool.nl/en/about/",
+      "description": "Utrecht University research and education platform on how data and AI affect citizenship, democracy and public administration. It developed the Fundamental Rights and Algorithms Impact Assessment (IAMA/FRAIA) for the Ministry of the Interior, whose mandatory use the Dutch parliament has called for, and the Data Ethics Decision Aid (DEDA); in 2025 it received funding to build a performance review for AI and in 2026 launched a DEDA version for media with DPG Media.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [
+        "Fundamental Rights and Algorithms Impact Assessment (IAMA/FRAIA)",
+        "Data Ethics Decision Aid (DEDA)"
+      ],
+      "relationships": [
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research platform of Utrecht University",
+          "source": "https://dataschool.nl/en/about/"
+        },
+        {
+          "partner": "Ministry of the Interior and Kingdom Relations",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Commissioned the IAMA/FRAIA impact assessment",
+          "source": "https://www.uu.nl/en/news/iama-makes-careful-decision-about-deployment-of-algorithms-possible"
+        },
+        {
+          "partner": "DPG Media",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "DEDA for Media launched together (2026)",
+          "source": "https://dataschool.nl/en/category/news/"
+        }
+      ],
+      "chapterNote": "Its FRAIA impact-assessment work is a ready-made topic for SAIN Utrecht and The Hague sessions on algorithms in government.",
+      "sources": [
+        "https://dataschool.nl/en/about/",
+        "https://dataschool.nl/en/category/news/",
+        "https://www.uu.nl/en/news/iama-makes-careful-decision-about-deployment-of-algorithms-possible"
+      ]
+    },
+    {
+      "name": "Ethics Institute (Utrecht University)",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Utrecht University",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.uu.nl/en/research/ethics-institute/research/autonomous-agency-and-technology",
+      "description": "Utrecht University's interdisciplinary ethics centre in the Faculty of Humanities. Its research line 'Autonomous agency and technology' asks how technology can enable rather than undermine autonomy, covering responsibility for automated vehicles and AI systems, trust in human-AI relations, social robots and algorithms at work, with 2025-2026 outputs including a contribution to the UN Human Development Report; the institute also produces ethical advisory reports and training for external organisations.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Autonomous agency and technology",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Institute of the Faculty of Humanities",
+          "source": "https://www.uu.nl/en/research/ethics-institute/research/autonomous-agency-and-technology"
+        },
+        {
+          "partner": "FNV",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in research on algorithms at work",
+          "source": "https://www.uu.nl/en/research/ethics-institute/research/autonomous-agency-and-technology"
+        }
+      ],
+      "chapterNote": "Source of philosophy-of-AI speakers and reading-group partners for SAIN Utrecht.",
+      "sources": [
+        "https://www.uu.nl/en/research/ethics-institute/research/autonomous-agency-and-technology"
+      ]
+    },
+    {
+      "name": "Multi-Agent Systems group (University of Groningen)",
+      "shortName": "MAS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Groningen",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "MULTI_AGENT",
+        "HUMAN_AI_INTERACTION",
+        "DISINFORMATION",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://www.rug.nl/research/bernoulli/groups/multi-agent-systems/multi-agent-systems?lang=en",
+      "description": "Group in the University of Groningen's Bernoulli Institute doing fundamental research on intelligent systems that arise from interaction between human and artificial agents. Its lines are higher-order social cognition (with applications in deception detection and the spread of fake news), argumentation and AI and law aimed at responsible hybrid systems that combine reasoning with machine learning, and group decision-making including voting, deliberation and e-democracy.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Groningen",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Group in the Bernoulli Institute",
+          "source": "https://www.rug.nl/research/bernoulli/groups/multi-agent-systems/multi-agent-systems?lang=en"
+        },
+        {
+          "partner": "Hybrid Intelligence Centre",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Participant in the NWO Gravitation project Hybrid Intelligence",
+          "source": "https://www.rug.nl/research/bernoulli/groups/multi-agent-systems/research/"
+        }
+      ],
+      "chapterNote": "Speakers and Project Hub supervisors on multi-agent systems and AI and law for SAIN Groningen.",
+      "sources": [
+        "https://www.rug.nl/research/bernoulli/groups/multi-agent-systems/multi-agent-systems?lang=en",
+        "https://www.rug.nl/research/bernoulli/groups/multi-agent-systems/research/",
+        "https://www.rug.nl/research/bernoulli/groups/multi-agent-systems/about/alumni"
+      ]
+    },
+    {
+      "name": "Security, Technology and e-Privacy Research Group",
+      "shortName": "STeP",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "University of Groningen",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "PRIVACY_DATA",
+        "CYBERSECURITY",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://www.rug.nl/rechten/onderzoek/expertisecentra/step-research-group/about-step",
+      "description": "Interdisciplinary legal research group in the University of Groningen's Faculty of Law on security, technology, data protection and privacy, covering surveillance, electronic evidence, biometrics, self-driving vehicles and cybersecurity. Its 2025 STeP Talks dealt with AI in criminal procedure, the explainability of AI-driven energy services and the law, and AI Act and GDPR questions in workplace monitoring; it coordinates Cybersecurity Noord-Nederland.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "STeP Talks",
+          "category": "Programme"
+        },
+        {
+          "name": "Cybersecurity Noord-Nederland (CSNN)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "University of Groningen",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of the Faculty of Law",
+          "source": "https://www.rug.nl/rechten/onderzoek/expertisecentra/step-research-group/about-step"
+        }
+      ],
+      "chapterNote": "Its STeP Talks are open events SAIN Groningen members can join, and the group can supply AI-law speakers.",
+      "sources": [
+        "https://www.rug.nl/rechten/onderzoek/expertisecentra/step-research-group/about-step",
+        "https://www.rug.nl/rechten/onderzoek/expertisecentra/step-research-group/step-talks/archive/2025/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1795 @@
+{
+  "agent": "government_funders",
+  "note": "Dutch government and public-sector bodies (courts, oversight and audit bodies, AI Act supervisors, defence units, municipalities, provinces, advisory councils, parliamentary units) and funders (regional development agencies, public investors, foundations, research programmes) not yet in the map; verified on live web pages, 1 December 2026.",
+  "organizations": [
+    {
+      "name": "Council of State (Raad van State)",
+      "shortName": "RvS",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.raadvanstate.nl",
+      "description": "Constitutional advisory body to government and parliament and the highest general administrative court. Its Advisory Division reviews all bills, flags digitalisation issues in its advice and has a 2021 assessment framework on digitalisation and legislation that builds on its 2018 unsolicited advice on digitalisation and the rule of law. Under the draft act implementing the EU AI Act (April 2026), the President of its Administrative Jurisdiction Division would be market surveillance authority for high-risk AI used in that court; the Division submitted a consultation response on the draft in July 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Advisory Division (Afdeling advisering)",
+          "category": "Team"
+        },
+        {
+          "name": "Administrative Jurisdiction Division (Afdeling bestuursrechtspraak)",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Consultation response on the draft Uitvoeringswet AI-verordening (July 2026)",
+        "Toetsingskader digitalisering en wetgeving (2021)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Both designated in the draft AI Act implementation act: the AP as coordinating market surveillance authority, the President of the Council of State's Administrative Jurisdiction Division for high-risk AI used in the administration of justice",
+          "source": "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+        }
+      ],
+      "chapterNote": "Its advice and consultation responses on AI bills are public, so SAIN The Hague could follow the AI Act implementation act from Council of State advice to parliamentary debate in a policy-reading group or hackathon.",
+      "sources": [
+        "https://www.raadvanstate.nl/publicaties/consultaties/wetsvoorstel-uitvoeringswet-ai/",
+        "https://www.raadvanstate.nl/jaarverslag2025/adviseur/de-raad-als-adviseur/",
+        "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+      ]
+    },
+    {
+      "name": "Council for the Judiciary (Raad voor de rechtspraak)",
+      "shortName": "Rvdr",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.rechtspraak.nl",
+      "description": "Governing body of the Dutch judiciary. Its AI strategy ('Verantwoord en innovatief: AI voor een rechtvaardige Rechtspraak', 2025) keeps AI out of high-risk judicial processes while an assessment framework on judicial independence and fundamental rights is developed; it introduced RechtspraakGPT for court staff in December 2025. On 15 July 2026 it gave a legislative advice on the draft act implementing the EU AI Act, asking for supervision that also covers other AI applications that could affect the judicial task and for clarity on how supervision within the judiciary relates to Article 74 of the AI Act.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Innovatie binnen de Rechtspraak (AI strategy)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "AI strategy of the Dutch judiciary (2025)",
+        "RechtspraakGPT (internal generative AI tool, December 2025)",
+        "Legislative advice on the Uitvoeringswet AI-verordening (15 July 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Justice and Security",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Gave the Ministry of Justice and Security a legislative advice on the draft Uitvoeringswet AI-verordening (2026)",
+          "source": "https://www.rechtspraak.nl/binaries/_rts_1784721574163/content/assets/rvdr/wa/2026/rvdr-wa-2026-uitvoeringswet-ai-verordening-jenv.pdf"
+        },
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Its AI Act advice questions the AP's proposed role supervising AI Act obligations within the judicial sphere in light of Article 74(8) AI Act",
+          "source": "https://www.rechtspraak.nl/binaries/_rts_1784721574163/content/assets/rvdr/wa/2026/rvdr-wa-2026-uitvoeringswet-ai-verordening-jenv.pdf"
+        }
+      ],
+      "chapterNote": "A strong guest for SAIN The Hague sessions on AI in the courts and judicial independence; its public AI strategy and AI Act advice could anchor a debate or case study.",
+      "sources": [
+        "https://www.rechtspraak.nl/organisatie-en-contact/innovatie-binnen-de-rechtspraak/ai-strategie",
+        "https://www.rechtspraak.nl/binaries/_rts_1784721574163/content/assets/rvdr/wa/2026/rvdr-wa-2026-uitvoeringswet-ai-verordening-jenv.pdf",
+        "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/raad-voor-de-rechtspraak/nieuws/2025/12/rechtspraak-introduceert-rechtspraakgpt-voor-eigen-medewerkers",
+        "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/raad-voor-de-rechtspraak/wetgevingsadvies/wetgevingsadviezen-2026"
+      ]
+    },
+    {
+      "name": "National Ombudsman of the Netherlands (Nationale ombudsman)",
+      "shortName": "Nationale ombudsman",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_RIGHTS",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": "Bezuidenhoutseweg 151, 2594 AG Den Haag",
+      "website": "https://www.nationaleombudsman.nl",
+      "description": "Independent ombudsman that handles complaints about government bodies. Its ombudsvisie 'Een burger is geen dataset' (2021) sets out what citizens may expect when government uses data and algorithms, including a 'stop button' in systems, room for tailored treatment and personal contact, and learning from mistakes; the cabinet responded to it in parliament. It remains active, with its annual report 2025 sent to parliament in 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Ombudsvisie 'Een burger is geen dataset' (2021)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of the Interior and Kingdom Relations",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Interior ministry responded to the ombudsvisie 'Een burger is geen dataset' in a letter to the House of Representatives (Kamerstuk 26 643, nr. 756)",
+          "source": "https://zoek.officielebekendmakingen.nl/kst-26643-756.pdf"
+        }
+      ],
+      "chapterNote": "Its complaint casework on automated government decisions is concrete case material for SAIN The Hague discussions on algorithmic harm to citizens.",
+      "sources": [
+        "https://www.nationaleombudsman.nl/",
+        "https://www.nationaleombudsman.nl/contact-en-adres",
+        "https://privacy-web.nl/wp-content/uploads/po_assets/579276.pdf",
+        "https://www.tweedekamer.nl/sites/default/files/2026-05/36929-2%20-%20Jaarverslag%20van%20de%20Nationale%20ombudsman%2C%20de%20Kinderombudsman%20en%20de%20Veteranenombudsman%20ove...%20%282%29.pdf"
+      ]
+    },
+    {
+      "name": "Central Government Audit Service (Auditdienst Rijk)",
+      "shortName": "ADR",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Finance",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/rijksoverheid/auditbeleid/rapporten-auditdienst-rijk-adr",
+      "description": "Internal audit service of the Dutch central government, part of the Ministry of Finance. After a 2022 study of how algorithms are controlled within central government it published a research framework for auditing algorithms (Onderzoekskader algoritmes ADR, July 2023). In 2026 the government's CIO office is developing an auditable standards framework for AI and algorithms in the public sector in close cooperation with the ADR and the IT-auditors' professional body NOREA.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Onderzoekskader algoritmes ADR (2023)",
+        "Government-wide auditable AI and algorithm standards framework (in development, 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of the Interior and Kingdom Relations",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The CIO Rijk is developing a government-wide auditable framework for AI and algorithms in close cooperation with the ADR (announced June 2026)",
+          "source": "https://www.dutchitchannel.nl/news/750479/rijksoverheid-komt-met-auditkader-voor-ai"
+        }
+      ],
+      "chapterNote": "Its algorithm audit framework is a practical teaching resource for SAIN The Hague workshops on auditing public-sector AI, and its auditors are possible speakers.",
+      "sources": [
+        "https://www.rijksoverheid.nl/themas/overheid-en-democratie/rijksoverheid/auditbeleid/rapporten-auditdienst-rijk-adr",
+        "https://www.dutchitchannel.nl/news/750479/rijksoverheid-komt-met-auditkader-voor-ai"
+      ]
+    },
+    {
+      "name": "Algorithm Framework of the Dutch Government (Algoritmekader)",
+      "shortName": "Algoritmekader",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "programme",
+      "parentOrganization": "Ministry of the Interior and Kingdom Relations",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_ACT",
+        "STANDARDS_AUDITING",
+        "FAIRNESS",
+        "HUMAN_RIGHTS"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/nl/algoritmekader/",
+      "description": "Central-government guidance for responsible use of algorithms and AI by public bodies, which grew out of the 2023 'Implementatiekader inzet van algoritmen' of the Interior ministry and is maintained openly on GitHub so that anyone can contribute. Now published as a section of the national algorithm register website, it brings together legal requirements (with an AI Act timeline, plain-language summary and decision aid), recommended measures and tools on non-discrimination, privacy and procurement. The linked human-rights impact assessment IAMA was updated in February 2026 to cover the AI Act's fundamental-rights impact assessment (Article 27).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Impact Assessment Mensenrechten en Algoritmes (IAMA)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Algoritmekader 2.0 (AI Act requirements and measures)",
+        "IAMA update aligned with AI Act Article 27 (February 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Algoritmekader is published as a section of the Algoritmeregister website",
+          "source": "https://algoritmes.overheid.nl/nl/algoritmekader/"
+        },
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Utrecht University updated the IAMA human-rights impact assessment on behalf of the Interior ministry (February 2026)",
+          "source": "https://www.nldigitalgovernment.nl/news/iama-updated-to-reflect-practice-and-regulations/"
+        }
+      ],
+      "chapterNote": "Because it is maintained openly on GitHub, SAIN members can propose improvements; it is also a good basis for a hands-on workshop on AI Act compliance in government.",
+      "sources": [
+        "https://algoritmes.overheid.nl/nl/algoritmekader/",
+        "https://minbzk.github.io/Algoritmekader/",
+        "https://www.nldigitalgovernment.nl/news/iama-updated-to-reflect-practice-and-regulations/",
+        "https://www.binnenlandsbestuur.nl/digitaal/kunstmatige-intelligentie/algoritmekader-2-0-helpt-overheden-met-ai-verordening"
+      ]
+    },
+    {
+      "name": "Health and Youth Care Inspectorate (Inspectie Gezondheidszorg en Jeugd)",
+      "shortName": "IGJ",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": "Ministry of Health, Welfare and Sport",
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "HEALTH_AI",
+        "AI_ACT",
+        "STANDARDS_AUDITING"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.igj.nl",
+      "description": "Supervisor of the quality and safety of healthcare, youth care and medical technology, including AI software that qualifies as a medical device under the EU MDR. In February 2025 it urged care providers to introduce generative AI carefully, and it examines generative AI in its thematic supervision of digital care using its Toetsingskader Digitale zorg. Its 2026 work plan includes questions to care institutions about AI applications and an implementation plan for the AI Act; the draft AI Act implementation act (April 2026) names it as a market surveillance authority for AI in Annex I products.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Proposed AI Act market surveillance authority for Annex I products under the coordination of the AP and the RDI",
+          "source": "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+        },
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Proposed AI Act market surveillance authority for Annex I products under the coordination of the AP and the RDI",
+          "source": "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.igj.nl/actueel/nieuws/2025/02/10/igj-roept-zorgaanbieders-op-om-zorgvuldig-om-te-gaan-met-generatieve-ai",
+        "https://www.igj.nl/site/binaries/site-content/collections/documents/2025/12/11/igj-werkplan-2026/igj-werkplan-2026.pdf",
+        "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+      ]
+    },
+    {
+      "name": "Human Environment and Transport Inspectorate (Inspectie Leefomgeving en Transport)",
+      "shortName": "ILT",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": "Ministry of Infrastructure and Water Management",
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "STANDARDS_AUDITING",
+        "PUBLIC_SECTOR_ALGORITHMS"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.ilent.nl",
+      "description": "Inspectorate of the Ministry of Infrastructure and Water Management for transport, infrastructure and the living environment. It uses machine-learning risk models to help select inland vessels, trucks and companies for inspection, with the decision always taken by an inspector and no automated profiling decisions. The draft AI Act implementation act (April 2026) proposes it as a market surveillance authority for high-risk AI in critical infrastructure and for AI in Annex I products.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Proposed AI Act market surveillance authority (critical infrastructure, Annex I products) under the coordination of the AP and the RDI",
+          "source": "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+        },
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Proposed AI Act market surveillance authority (critical infrastructure, Annex I products) under the coordination of the AP and the RDI",
+          "source": "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.ilent.nl/service/privacy/privacyverklaring-artificial-intelligence-en-machine-learning",
+        "https://www.loyensloeff.com/insights/news--events/news/dutch-implementation-of-the-ai-act-decentralised-ai-supervision/"
+      ]
+    },
+    {
+      "name": "Military Intelligence and Security Service (MIVD)",
+      "shortName": "MIVD",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Defence",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "MILITARY_AI",
+        "CYBERSECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid",
+      "description": "Defence intelligence and security service that watches threats to the Netherlands, the armed forces and allies, mostly abroad, and runs security screenings for Defence. Its public annual report 2025 (21 April 2026) frames the year around great-power rivalry for military, economic and technological dominance and state cyber campaigns. It shares joint teams with the AIVD, including the Joint Sigint Cyber Unit, and is overseen by the CTIVD and a parliamentary committee.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Joint Sigint Cyber Unit (JSCU, joint with the AIVD)",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Public annual report 2025 (April 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "General Intelligence and Security Service",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint teams with the AIVD, including the Joint Sigint Cyber Unit (JSCU)",
+          "source": "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid/over-de-mivd"
+        },
+        {
+          "partner": "Review Committee on the Intelligence and Security Services",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The CTIVD reviews the lawfulness of the MIVD's use of its powers",
+          "source": "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid/toetsing-toezicht-en-controle"
+        }
+      ],
+      "chapterNote": "Its public annual report is a useful primer for SAIN The Hague sessions on state actors, AI-enabled cyber operations and AI security.",
+      "sources": [
+        "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid/over-de-mivd",
+        "https://www.defensie.nl/site/binaries/site-content/collections/documents/2026/04/21/openbaar-jaarverslag-2025-militaire-inlichtingen--en-veiligheidsdienst/mivd-ojv2025.pdf",
+        "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid/toetsing-toezicht-en-controle"
+      ]
+    },
+    {
+      "name": "Defence Cyber Command (Defensie Cyber Commando)",
+      "shortName": "DCC",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Defence",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "MILITARY_AI",
+        "AI_SECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.defensie.nl/defensieonderdelen/bestuursstaf/cds/defensie-cyber-commando",
+      "description": "Military unit, directly under the Chief of Defence, that plans and conducts the armed forces' cyber operations, alone or with military and civilian partners. It usually works with the MIVD, the Royal Marechaussee and the Defence Cyber Security Centre, organised the CAX CyberNet 2025 exercise, houses all cyber reservists in multidisciplinary cyber teams, and includes the Cyber Warfare Training Center, with a Cyber Academy being set up under the revised Defence Cyber Strategy (October 2025).",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Cyber Warfare Training Center (CWTC)",
+          "category": "Centre"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Military Intelligence and Security Service (MIVD)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Usually conducts cyber operations together with the MIVD",
+          "source": "https://www.defensie.nl/onderwerpen/c/cyber/cyberoperaties"
+        }
+      ],
+      "chapterNote": "Relevant for SAIN The Hague discussions on offensive cyber operations and AI-enabled attacks; its cyber-reservist route connects technical members to defence work.",
+      "sources": [
+        "https://www.defensie.nl/defensieonderdelen/bestuursstaf/cds/defensie-cyber-commando",
+        "https://www.defensie.nl/onderwerpen/c/cyber/cyberoperaties",
+        "https://www.defensie.nl/nieuws/20251003-defensie-vergroot-slagkracht-in-cyberdomein",
+        "https://www.defensie.nl/nieuws/20251110-cybervaardigheden-getest-tijdens-cax-cybernet-2025"
+      ]
+    },
+    {
+      "name": "Netherlands Defence Academy (Nederlandse Defensie Academie)",
+      "shortName": "NLDA",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_institute",
+      "parentOrganization": "Ministry of Defence",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "AI_ETHICS",
+        "CYBERSECURITY",
+        "EDUCATION"
+      ],
+      "city": "Breda",
+      "address": null,
+      "website": "https://www.defensie.nl",
+      "description": "Defence university for officer education and military science research. Its Faculty of Military Sciences (FMW) researches AI and data science in military operations, including a chair on data science in military operations whose holder argues for ethically responsible use of AI, and runs a Cyberlab that studies how its own AI algorithms can improve cybersecurity, for example by analysing attacker and defender actions during the Locked Shields Partner Run exercise (March 2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Faculty of Military Sciences (FMW)",
+          "category": "Centre"
+        },
+        {
+          "name": "FMW Cyberlab",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Ministry of Defence",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Defence academy of the Ministry of Defence; its Faculty of Military Sciences runs the Cyberlab",
+          "source": "https://www.defensie.nl/magazines/defensiekrant/2026/editie-11/02_cyber"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.defensie.nl/magazines/defensiekrant/2026/editie-11/02_cyber",
+        "https://www.defensie.nl/actueel/nieuws/2024/05/30/onderzoeksdag-bij-defensie-in-teken-van-klimaatveiligheid-space-en-ai"
+      ]
+    },
+    {
+      "name": "Municipality of The Hague (Gemeente Den Haag)",
+      "shortName": "Gemeente Den Haag",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA",
+        "CYBERSECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.denhaag.nl/nl/digitaal-den-haag/",
+      "description": "City government of The Hague. It publishes 51 algorithm descriptions in the national algorithm register, including AI tools in development that were updated in November 2026 and an automated facial-comparison system classed as high-risk AI. Its data policy is set out in a Datastrategie and the i-Visie 2025–2035, and the council unanimously adopted a motion making digital independence a priority, including a city-owned AI tool. With InnovationQuarter and YES!Delft it runs a validation and acceleration programme for cybersecurity start-ups.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Publishes 51 algorithm descriptions in the national algorithm register",
+          "source": "https://algoritmes.overheid.nl/en/organisatie/gm0518"
+        },
+        {
+          "partner": "InnovationQuarter",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Runs a validation and acceleration programme for cybersecurity start-ups together with InnovationQuarter and YES!Delft",
+          "source": "https://www.denhaag.nl/cybersecurity/?p=515"
+        },
+        {
+          "partner": "AI-hub Zuid-Holland",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Founding partner of AI Hub Zuid-Holland",
+          "source": "https://www.universiteitleiden.nl/nieuws/2020/10/ai-hub-zuid-holland-van-start"
+        }
+      ],
+      "chapterNote": "As SAIN The Hague's home municipality, its digital-affairs teams and algorithm register are natural partners for a local AI-governance event, and council motions on digital independence give hooks for citizen input.",
+      "sources": [
+        "https://algoritmes.overheid.nl/en/organisatie/gm0518",
+        "https://www.denhaag.nl/nl/digitaal-den-haag/hoe-gaat-de-gemeente-om-met-algoritmes/",
+        "https://www.binnenlandsbestuur.nl/digitaal/den-haag-verklaart-digitale-onafhankelijkheid-prioriteit",
+        "https://www.denhaag.nl/cybersecurity/?p=515"
+      ]
+    },
+    {
+      "name": "Municipality of Rotterdam (Gemeente Rotterdam)",
+      "shortName": "Gemeente Rotterdam",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "FAIRNESS"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/en/organisatie/gm0599",
+      "description": "City government of Rotterdam. It lists about 30 algorithms in the national algorithm register, including generative-AI assistants and a re-integration matching service updated in 2026, and adopted the 'Rotterdams Algoritmekader 2025–2028' for responsible use of algorithms and AI in view of the AI Act (council document, October 2025), with an algorithm expert responsible for policy and the register. Its algorithm governance has been audited twice by the Rekenkamer Rotterdam ('Gekleurde technologie', 2021; 'Kleur bekennen', 2024).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Rotterdams Algoritmekader 2025–2028"
+      ],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Publishes about 30 algorithm descriptions in the national algorithm register",
+          "source": "https://algoritmes.overheid.nl/en/organisatie/gm0599"
+        },
+        {
+          "partner": "Rotterdam Court of Audit (Rekenkamer Rotterdam)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Rekenkamer Rotterdam audited the city's use of algorithms in 2021 and 2024",
+          "source": "https://www.binnenlandsbestuur.nl/digitaal/rekenkamer-rotterdam-politiek-aan-zet"
+        },
+        {
+          "partner": "AI-hub Zuid-Holland",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Founding partner of AI Hub Zuid-Holland",
+          "source": "https://www.universiteitleiden.nl/nieuws/2020/10/ai-hub-zuid-holland-van-start"
+        }
+      ],
+      "chapterNote": "Its published algorithm framework and audit history make Rotterdam a strong case for a SAIN Rotterdam session on municipal AI governance, with council or civil-service speakers.",
+      "sources": [
+        "https://algoritmes.overheid.nl/en/organisatie/gm0599",
+        "https://rotterdamraad.bestuurlijkeinformatie.nl/Document/View/e009e6d6-7b2b-46ae-9aed-586a9345ea29",
+        "https://www.binnenlandsbestuur.nl/digitaal/rekenkamer-rotterdam-politiek-aan-zet"
+      ]
+    },
+    {
+      "name": "Municipality of Amsterdam (Gemeente Amsterdam)",
+      "shortName": "Gemeente Amsterdam",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/en/organisatie/gm0363",
+      "description": "City government of Amsterdam and an early mover on algorithm transparency: its own algorithm register merged into the national register on 1 January 2025, where it lists 72 algorithms, 37 marked as impactful. It has an AI vision developed with residents (2024), runs its own generative-AI assistant ChatAmsterdam instead of commercial tools, and in August 2026 published a handbook on AI Act transparency obligations for civil servants that it shares with other municipalities, alongside a framework on the human role in AI systems ('ambtenaar in-the-loop').",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Handbook on AI Act transparency rules for municipalities (August 2026)",
+        "ChatAmsterdam",
+        "AI vision of Amsterdam (2024)"
+      ],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Amsterdam's own register merged into the national algorithm register on 1 January 2025; it lists 72 algorithms there",
+          "source": "https://algoritmes.overheid.nl/en/organisatie/gm0363"
+        }
+      ],
+      "chapterNote": "Its transparency handbook and human-in-the-loop framework are concrete material for SAIN Amsterdam sessions on AI in government.",
+      "sources": [
+        "https://algoritmes.overheid.nl/en/organisatie/gm0363",
+        "https://www.binnenlandsbestuur.nl/digitaal/amsterdam-maakt-handleiding-transparantieregels-ai",
+        "https://www.binnenlandsbestuur.nl/digitaal/eigen-ai-assistent-voor-amsterdamse-ambtenaren",
+        "https://www.nldigitalgovernment.nl/featured-stories/how-amsterdam-helped-shape-algorithm-registers-success/"
+      ]
+    },
+    {
+      "name": "Municipality of Eindhoven (Gemeente Eindhoven)",
+      "shortName": "Gemeente Eindhoven",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "PRIVACY_DATA",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/en/organisatie/gm0772",
+      "description": "City government of Eindhoven. It lists 12 algorithms in the national algorithm register, several updated in autumn 2026. After staff were found to have uploaded personal data of residents and colleagues to public AI websites (reported to the Dutch Data Protection Authority in October 2025), it blocked those sites, limited staff to Copilot within its secure environment and adopted an AI code of conduct; the Eindhoven audit office (Rekenkamer) then gave the council recommendations on how the municipality should handle AI.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Publishes 12 algorithm descriptions in the national algorithm register",
+          "source": "https://algoritmes.overheid.nl/en/organisatie/gm0772"
+        },
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Reported its October 2025 data breach via public AI websites to the AP",
+          "source": "https://www.dutchitchannel.nl/news/720844/persoonsgegevens-van-inwoners-en-medewerkers-van-gemeente-eindhoven-via-ai-websites-uitgelekt"
+        }
+      ],
+      "chapterNote": "Eindhoven's AI data-leak case and its audit office's recommendations are a concrete local starting point for a SAIN Eindhoven session on responsible AI use in government.",
+      "sources": [
+        "https://algoritmes.overheid.nl/en/organisatie/gm0772",
+        "https://www.dutchitchannel.nl/news/720844/persoonsgegevens-van-inwoners-en-medewerkers-van-gemeente-eindhoven-via-ai-websites-uitgelekt",
+        "https://www.omroepbrabant.nl/nieuws/6001041/datalek-gemeente-eindhoven-deelt-persoonsgegevens-met-openbare-ai-websites",
+        "https://www.binnenlandsbestuur.nl/digitaal/gemeente-eindhoven-blokkeert-chatgpt-na-datalek"
+      ]
+    },
+    {
+      "name": "Municipality of Delft (Gemeente Delft)",
+      "shortName": "Gemeente Delft",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/en/organisatie/gm0503",
+      "description": "City government of Delft. It publishes 10 algorithm descriptions in the national algorithm register, including object recognition in public space (updated February 2026), matching job seekers with vacancies (May 2026), scan-car parking enforcement (July 2026) and camera enforcement of zero-emission and low-traffic zones. It is one of the municipal shareholders of the regional development agency InnovationQuarter.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Publishes 10 algorithm descriptions in the national algorithm register",
+          "source": "https://algoritmes.overheid.nl/en/organisatie/gm0503"
+        },
+        {
+          "partner": "InnovationQuarter",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Municipal shareholder of InnovationQuarter",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        }
+      ],
+      "chapterNote": "Its small register is a manageable case for a SAIN Delft student exercise that reviews municipal algorithms against the Algoritmekader and the AI Act.",
+      "sources": [
+        "https://algoritmes.overheid.nl/en/organisatie/gm0503",
+        "https://www.innovationquarter.nl/en/about-us/"
+      ]
+    },
+    {
+      "name": "Municipality of Leiden (Gemeente Leiden)",
+      "shortName": "Gemeente Leiden",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/en/organisatie/gm0546",
+      "description": "City government of Leiden. It publishes 8 algorithm descriptions in the national algorithm register, including automated facial comparison (updated June 2026), text analysis, anonymisation, public-space reports and parking control. It is one of the municipal shareholders of the regional development agency InnovationQuarter.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Publishes 8 algorithm descriptions in the national algorithm register",
+          "source": "https://algoritmes.overheid.nl/en/organisatie/gm0546"
+        },
+        {
+          "partner": "InnovationQuarter",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Municipal shareholder of InnovationQuarter",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        }
+      ],
+      "chapterNote": "Leiden students (for example via eLaw or SAILS) could review its register entries, such as facial comparison, as a small SAIN project on local AI accountability.",
+      "sources": [
+        "https://algoritmes.overheid.nl/en/organisatie/gm0546",
+        "https://www.innovationquarter.nl/en/about-us/"
+      ]
+    },
+    {
+      "name": "Rotterdam Court of Audit (Rekenkamer Rotterdam)",
+      "shortName": "Rekenkamer Rotterdam",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FAIRNESS"
+      ],
+      "city": "Rotterdam",
+      "address": "Meent 94, Rotterdam",
+      "website": "https://rekenkamer.rotterdam.nl",
+      "description": "Independent audit office of the municipality of Rotterdam. Its 2021 report 'Gekleurde technologie' warned that the city's algorithms risked biased outcomes, and its 2024 follow-up 'Kleur bekennen', requested by the council, found that the city's principles for algorithm use were still often vague and called on politicians to weigh the values involved. It continues to publish audits (for example in November 2025).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Gekleurde technologie (2021)",
+        "Kleur bekennen (2024)"
+      ],
+      "relationships": [
+        {
+          "partner": "Municipality of Rotterdam (Gemeente Rotterdam)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Audits the municipality's use of algorithms ('Gekleurde technologie', 'Kleur bekennen')",
+          "source": "https://www.binnenlandsbestuur.nl/digitaal/rekenkamer-rotterdam-politiek-aan-zet"
+        }
+      ],
+      "chapterNote": "Its algorithm audits are a ready-made case study for SAIN Rotterdam, and its researchers could speak on how local audit offices assess AI.",
+      "sources": [
+        "https://rekenkamer.rotterdam.nl/",
+        "https://rekenkamer.rotterdam.nl/?p=1763",
+        "https://www.binnenlandsbestuur.nl/digitaal/rekenkamer-rotterdam-politiek-aan-zet",
+        "https://nos.nl/artikel/2376810-rekenkamer-rotterdam-risico-op-vooringenomen-uitkomsten-door-gebruik-algoritmes"
+      ]
+    },
+    {
+      "name": "Association of Netherlands Municipalities (VNG)",
+      "shortName": "VNG",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "EDUCATION"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://vng.nl/onderwerpen/ai-en-algoritmen",
+      "description": "Association of all Dutch municipalities. Its AI and algorithms work offers a governance framework ('Governancekader AI en algoritmen') for ethical, safe and transparent procurement, development and use of AI, an e-learning course on AI and data, guidance on AI transparency and procurement, an online community of practice and the position paper 'AI, algoritmen en gemeenten'. With partners it is working on collective AI infrastructure, joint procurement and standards to reduce dependence on large tech companies.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Community AI en Algoritmen",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Governancekader AI en algoritmen",
+        "Position paper 'AI, algoritmen en gemeenten'",
+        "Collectivisering AI (joint municipal AI approach)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of the Interior and Kingdom Relations",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "VNG works within the government-wide Netherlands Digital Strategy (NDS), in which AI is one of six priorities",
+          "source": "https://vng.nl/onderwerpen/ai-en-algoritmen"
+        }
+      ],
+      "chapterNote": "Through its AI community and governance framework VNG reaches civil servants in every municipality; SAIN The Hague could co-host a session on municipal AI governance or AI literacy.",
+      "sources": [
+        "https://vng.nl/onderwerpen/ai-en-algoritmen",
+        "https://vng.nl/artikelen/trendanalyse-ai-en-algoritmen",
+        "https://vng.nl/sites/default/files/2025-10/20251031-07-voorstel-collectivisering-digitalisering-1-opdracht-ai.pdf"
+      ]
+    },
+    {
+      "name": "Province of South Holland (Provincie Zuid-Holland)",
+      "shortName": "Provincie Zuid-Holland",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "CYBERSECURITY",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://zuid-holland.nl/digitalisering",
+      "description": "Provincial government of South Holland. Through its Digitale Economie programme (since 2019) it acts as coordinator and funder of digital innovation: it partners with AI Hub Zuid-Holland, funds fieldlabs and sector cyber-resilience centres, wants to speed up the development and use of AI and quantum, and says it watches that digitalisation is ethically sound. It is a shareholder of InnovationQuarter, made EUR 30 million available for regional start-up investment capital in February 2026, and HSD applied to it for 2026 funding of its Digitaal Weerbaar programme.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Programma Digitale Economie",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "AI-hub Zuid-Holland",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The province partners with AI Hub Zuid-Holland in its digital economy programme",
+          "source": "https://zuid-holland.nl/digitalisering"
+        },
+        {
+          "partner": "InnovationQuarter",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Shareholder and funding partner of InnovationQuarter",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        },
+        {
+          "partner": "Security Delta (HSD)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "HSD applied to the province for 2026 funding of its Digitaal Weerbaar programme",
+          "source": "https://www.zuid-holland.nl/publish/besluitenattachments/voortgangsbrief-digitale-economie-2025/bijlage-uitgebreide-toelichting-per-programmaonderdeel.pdf"
+        }
+      ],
+      "chapterNote": "Its digital-economy programme and fieldlab subsidies are a possible funding route for SAIN chapters in The Hague, Delft, Leiden and Rotterdam, for example for AI-safety skills activities with regional partners.",
+      "sources": [
+        "https://zuid-holland.nl/digitalisering",
+        "https://www.zuid-holland.nl/publish/besluitenattachments/voortgangsbrief-digitale-economie-2025/bijlage-uitgebreide-toelichting-per-programmaonderdeel.pdf",
+        "https://www.zuid-holland.nl/publish/besluitenattachments/voorjaarsnota-2026/bijlage-bestedingsvoorstel-versterking-regionaal-investeringskapitaal-start-upss.pdf"
+      ]
+    },
+    {
+      "name": "Province of North Brabant (Provincie Noord-Brabant)",
+      "shortName": "Provincie Noord-Brabant",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "COMPUTE_INFRA",
+        "FIELD_BUILDING"
+      ],
+      "city": "'s-Hertogenbosch",
+      "address": null,
+      "website": "https://www.brabant.nl",
+      "description": "Provincial government of North Brabant. In January 2026 it committed about EUR 4 million to the AI Supercomputing Initiative Brabant with TU/e and the regional development agency BOM, whose infrastructure went live in September 2026. It supports AI adoption by SMEs, and a 2026 policy advice to the province ('AI vraagt om Brabantse richting') frames the direction of provincial AI policy as a political choice for the Provincial Council.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funds the AI Supercomputing Initiative Brabant run with TU/e (about EUR 4 million, January 2026)",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        },
+        {
+          "partner": "Brabant Development Agency (Brabantse Ontwikkelings Maatschappij)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partners with BOM in the AI Supercomputing Initiative Brabant",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        }
+      ],
+      "chapterNote": "Provincial AI and compute funding makes it a potential partner for SAIN Eindhoven, for example to put AI safety and evaluation on the agenda of Brabant's AI programmes.",
+      "sources": [
+        "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer",
+        "https://ioplus.nl/nl/posts/supercomputing-brabant-is-live-boost-voor-lokaal-ai-ecosysteem",
+        "https://www.brabant.nl/publish/pages/20247/briefadvies-ai-vraagt-om-brabantse-richting.pdf"
+      ]
+    },
+    {
+      "name": "AI Supercomputing Initiative Brabant (AI Supercomputing Initiatief Brabant)",
+      "shortName": "AI Supercomputing Brabant",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "COMPUTE_INFRA",
+        "FIELD_BUILDING"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer",
+      "description": "Initiative funded by the Province of North Brabant (about EUR 4 million, January 2026) to help companies and organisations in Brabant move from ordinary computing to AI supercomputing. It gives access to SPIKE-A, an extension of TU/e's SPIKE-1 system; the TU/e Supercomputing Center trains staff who are based in the Neuron building alongside EAISI, and BOM is a partner. The infrastructure went live in September 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": 2026,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Runs the SPIKE-A system through its Supercomputing Center",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        },
+        {
+          "partner": "Eindhoven Artificial Intelligence Systems Institute",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Initiative staff are based in Neuron alongside EAISI",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        },
+        {
+          "partner": "Province of North Brabant (Provincie Noord-Brabant)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funded by the province (about EUR 4 million)",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        },
+        {
+          "partner": "Brabant Development Agency (Brabantse Ontwikkelings Maatschappij)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "BOM is a partner in the initiative",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        }
+      ],
+      "chapterNote": "A possible compute source and venue for SAIN Eindhoven projects, such as small interpretability or evaluation hackathons that need GPU access.",
+      "sources": [
+        "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer",
+        "https://ioplus.nl/nl/posts/supercomputing-brabant-is-live-boost-voor-lokaal-ai-ecosysteem"
+      ]
+    },
+    {
+      "name": "Cyber Security Council (Cyber Security Raad)",
+      "shortName": "CSR",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_SECURITY",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.cybersecurityraad.nl",
+      "description": "Independent national advisory body of senior public, private and academic representatives that advises the cabinet on cybersecurity strategy. In March 2026 it warned that the Netherlands is unprepared for cyberattacks that use AI as a weapon, citing autonomous-AI and AI-driven malware campaigns, and advised the cabinet to build AI expertise faster and back a Grand Challenge with science and industry; it had earlier written to government on generative AI and cybersecurity (2023). Recent advice covers internet safety for citizens (November 2026) and telecom continuity (July 2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Advice on AI as a cyber weapon (March 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "National Coordinator for Security and Counterterrorism",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Published a response to the Cybersecuritybeeld Nederland 2026, the national cyber threat assessment",
+          "source": "https://www.cybersecurityraad.nl/"
+        }
+      ],
+      "chapterNote": "Its AI-as-a-weapon advice is a strong topic for SAIN The Hague events on AI security, with council members from industry and academia as possible speakers.",
+      "sources": [
+        "https://www.cybersecurityraad.nl/",
+        "https://www.emerce.nl/nieuws/cyber-security-raad-ai-wapen-bedreigt-digitale-veiligheid",
+        "https://Cybersecurityraad.nl/binaries/cybersecurityraad/documenten/brieven/2023/12/22/informerende-brief-aan-de-staatssecretaris-van-bzk-over-generatieve-ai-en-cybersecurity/Informerende+brief+aan+de+staatssecretaris+van+BZK+over+%28generatieve%29+AI+en+cybersecurity+DEF.pdf"
+      ]
+    },
+    {
+      "name": "Council for Culture (Raad voor Cultuur)",
+      "shortName": "Raad voor Cultuur",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ETHICS",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.raadvoorcultuur.nl",
+      "description": "Statutory advisory council to government and parliament on culture and media. In June 2026 it issued an unsolicited advice on generative AI ('Kunstzinnig boven kunstmatig'), recommending a government commissioner for AI to make AI policy coherent across ministries, a statutory content levy on generative-AI providers active in the Netherlands, a monitor of data used in AI training sets, a societal task force on AI and culture, and a stimulus programme for public alternatives to existing AI technology.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Advice 'Kunstzinnig boven kunstmatig' on generative AI (June 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Education, Culture and Science",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Advises government on culture and media policy; its AI advice was sent to the Senate committee for education, culture and science",
+          "source": "https://www.eerstekamer.nl/brief_in/20260630/advies_raad_voor_cultuur_over_ai/document3/f=/vmyvc78eczw8.pdf"
+        }
+      ],
+      "chapterNote": "Its call for a government AI commissioner and training-data transparency is a good debate topic for SAIN The Hague, with council members as possible panellists.",
+      "sources": [
+        "https://www.raadvoorcultuur.nl/",
+        "https://www.dutchitchannel.nl/news/754521/raad-voor-cultuur-voer-contentheffing-in-voor-ai-bedrijven",
+        "https://nos.nl/nieuwsuur/artikel/2620752-raad-voor-cultuur-wil-compensatie-voor-kunstenaars-van-ai-bedrijven",
+        "https://www.eerstekamer.nl/brief_in/20260630/advies_raad_voor_cultuur_over_ai/document3/f=/vmyvc78eczw8.pdf"
+      ]
+    },
+    {
+      "name": "State Commission against Discrimination and Racism (Staatscommissie tegen Discriminatie en Racisme)",
+      "shortName": "SDR",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FAIRNESS",
+        "HUMAN_RIGHTS"
+      ],
+      "city": null,
+      "address": null,
+      "website": null,
+      "description": "Independent state commission investigating discrimination and racism, including by government. Its progress report 'Principes voor profilering' (7 May 2026) concluded that data-driven profiling by government to detect fraud and crime is incompatible with the basic values of the democratic rule of law, called for stopping current and planned uses until they are shown to be effective and free of discriminatory effects, and found the algorithm register inadequate for telling people how they are profiled. Its final report 'Discriminatie doorbreken' (8 June 2026) sets out an action agenda; the cabinet announced a response.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Principes voor profilering (May 2026)",
+        "Discriminatie doorbreken (final report, June 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Its profiling report judges the algorithm register inadequate for informing people about profiling",
+          "source": "https://nos.nl/l/2613460"
+        }
+      ],
+      "chapterNote": "Its profiling report is a strong, citable basis for SAIN sessions on algorithmic fairness in government in any chapter city.",
+      "sources": [
+        "https://nos.nl/l/2613460",
+        "https://www.njb.nl/nieuws/staatscommissie-stop-datagedreven-profilering-door-overheid-vanwege-discriminatie/",
+        "https://www.binnenlandsbestuur.nl/digitaal/staatscommissie-wil-stop-op-dataprofilering",
+        "https://www.tweedekamer.nl/downloads/document?id=2026D34868"
+      ]
+    },
+    {
+      "name": "Standing Committee on Digitalisation, Senate (Eerste Kamer commissie Digitalisering)",
+      "shortName": "DIGI",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "parliament",
+      "parentOrganization": "Senate of the Netherlands (Eerste Kamer)",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.eerstekamer.nl/eu/nieuws/20260303/eerste_kamer_benoemt_rapporteurs",
+      "description": "Senate committee on digital affairs. On 24 February 2026 the Senate placed a parliamentary scrutiny reservation on the EU Digital Omnibus on AI and the Digital Omnibus; the committee appointed two rapporteurs (3 March 2026) to report within nine months, held an oral consultation with the state secretaries for Digital Economy and for Justice and Security (17 March 2026) on fundamental-rights concerns, and in June 2026 discussed the proposed Cloud and AI Development Act.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Parliamentary scrutiny reservation and rapporteurship on the Omnibus AI (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Oral consultation with the State Secretary for Digital Economy and Sovereignty on the Omnibus AI (17 March 2026)",
+          "source": "https://www.eerstekamer.nl/nieuws/20260319/mondeling_overleg_over_eu"
+        },
+        {
+          "partner": "Ministry of Justice and Security",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Oral consultation with the State Secretary for Justice and Security on the Omnibus AI (17 March 2026)",
+          "source": "https://www.eerstekamer.nl/nieuws/20260319/mondeling_overleg_over_eu"
+        }
+      ],
+      "chapterNote": "Its Omnibus AI rapporteurship and public meeting reports give SAIN The Hague an entry point for written input on the revision of the AI Act.",
+      "sources": [
+        "https://www.eerstekamer.nl/eu/nieuws/20260303/eerste_kamer_benoemt_rapporteurs",
+        "https://www.eerstekamer.nl/nieuws/20260319/mondeling_overleg_over_eu",
+        "https://www.eerstekamer.nl/eu/commissievergadering/20260630_digi_2"
+      ]
+    },
+    {
+      "name": "Analysis and Research Department, House of Representatives (Dienst Analyse en Onderzoek)",
+      "shortName": "DAO",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "parliament",
+      "parentOrganization": "House of Representatives of the Netherlands (Tweede Kamer)",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "FIELD_BUILDING"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://tweedekamer.nl/kamerleden-en-commissies/kennis-en-onderzoek-de-kamer",
+      "description": "Knowledge and research service of the House of Representatives. It gives committees and MPs analyses, briefings and legislative and budget advice, supports committee knowledge agendas through knowledge coordinators, and brings in outside expertise through the Parlement en Wetenschap partnership and a science fellowship that places young academics in the department. The Digital Affairs committee's knowledge agenda includes a research proposal to broaden the House's knowledge of AI and data.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Kenniscoördinatoren",
+          "category": "Team"
+        },
+        {
+          "name": "Data-analyse en informatieontwerp",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Standing Committee on Digital Affairs, House of Representatives",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Supports committee knowledge agendas; the Digital Affairs agenda includes a research proposal on AI and data knowledge in the House",
+          "source": "https://www.tweedekamer.nl/kamerleden-en-commissies/commissies/digitale-zaken/kennisagenda"
+        }
+      ],
+      "chapterNote": "The Parlement en Wetenschap partnership and science fellowship are routes for SAIN researchers to bring AI-safety expertise to MPs; offering a briefing through the DAO is a realistic chapter activity.",
+      "sources": [
+        "https://tweedekamer.nl/kamerleden-en-commissies/kennis-en-onderzoek-de-kamer",
+        "https://www.tweedekamer.nl/kamerleden-en-commissies/commissies/digitale-zaken/kennisagenda"
+      ]
+    },
+    {
+      "name": "Kennisnet",
+      "shortName": "Kennisnet",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "AI_ETHICS",
+        "AI_ACT"
+      ],
+      "city": "Zoetermeer",
+      "address": null,
+      "website": "https://www.kennisnet.nl",
+      "description": "Public organisation that helps Dutch primary and secondary schools use digital technology for education quality, safety and autonomy. Its 2026–2029 strategy makes responsible and promising use of AI one of four themes; it publishes guidance on AI in education and school AI policy, principles for generative AI, and an AI-literacy framework for primary and secondary education (September 2026) that helps schools meet the AI Act's AI-literacy obligation.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Raamwerk AI-geletterdheid (September 2026)",
+        "Handreiking AI in het onderwijs"
+      ],
+      "relationships": [],
+      "chapterNote": "Its AI-literacy framework is a ready resource for SAIN outreach to secondary schools in the The Hague region.",
+      "sources": [
+        "https://www.kennisnet.nl/nieuws/kennisnet-presenteert-meerjarenkoers-2026-2029-toekomst-in-eigen-hand/",
+        "https://www.kennisnet.nl/artificial-intelligence/handreiking-ai-in-het-onderwijs/",
+        "https://www.kennisnet.nl/app/uploads/AI-geletterdheid-Raamwerk-compleet.pdf"
+      ]
+    },
+    {
+      "name": "InnovationQuarter",
+      "shortName": "IQ",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "CYBERSECURITY",
+        "FIELD_BUILDING"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.innovationquarter.nl",
+      "description": "Non-profit regional development agency for South Holland, owned by the province, the Ministry of Economic Affairs, six municipalities, the Metropoolregio Rotterdam Den Haag and regional universities. It finances and supports innovative companies (including through its IQ Capital funds), is a partner of AI Hub Zuid-Holland, helps cybersecurity firms scale in a region that hosts over 30% of Dutch cybersecurity companies, and runs a cybersecurity start-up programme with the municipality of The Hague and YES!Delft. In February 2026 the province made EUR 30 million extra available for regional start-up capital, with InnovationQuarter among the implementing parties.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "IQ Capital",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Province of South Holland (Provincie Zuid-Holland)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Shareholder and funding partner",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        },
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Shareholder and funding partner",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        },
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Knowledge-institution shareholder",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        },
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Knowledge-institution shareholder",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        },
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Knowledge-institution shareholder",
+          "source": "https://www.innovationquarter.nl/en/about-us/"
+        },
+        {
+          "partner": "AI-hub Zuid-Holland",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Founding partner of AI Hub Zuid-Holland",
+          "source": "https://eur.nl/en/news/new-ai-hub-zuid-holland"
+        },
+        {
+          "partner": "Invest-NL",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Invest-NL invested EUR 15 million in IQ Capital Fund V",
+          "source": "https://invest-nl.nl/en/news/invest-nl-strengthens-dutch-deep-tech-with-15-million-investment-in-iq-capital-fund-v"
+        }
+      ],
+      "chapterNote": "Its cybersecurity and AI start-up support in The Hague, Delft and Rotterdam connects SAIN to founders working on AI security; a joint session on building AI-assurance or AI-security start-ups would fit.",
+      "sources": [
+        "https://www.innovationquarter.nl/en/about-us/",
+        "https://www.innovationquarter.nl/en/how-we-help/expand-to-south-holland/scale-your-cybersecurity-business/",
+        "https://www.zuid-holland.nl/publish/besluitenattachments/voorjaarsnota-2026/bijlage-bestedingsvoorstel-versterking-regionaal-investeringskapitaal-start-upss.pdf",
+        "https://eur.nl/en/news/new-ai-hub-zuid-holland"
+      ]
+    },
+    {
+      "name": "Brabant Development Agency (Brabantse Ontwikkelings Maatschappij)",
+      "shortName": "BOM",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "AI_SECURITY",
+        "COMPUTE_INFRA"
+      ],
+      "city": "Tilburg",
+      "address": null,
+      "website": "https://www.bom.nl",
+      "description": "Regional development agency of North Brabant that invests in and supports deep-tech and AI companies; it reports having invested nearly EUR 70 million in AI-driven companies in recent years. In August 2026 it co-led a EUR 1 million pre-seed round in Kyvvu, a 's-Hertogenbosch start-up whose runtime security kernel checks each AI-agent action against the task history and blocks unsafe sequences. In April 2026 it partnered with the AI Innovation Center at High Tech Campus Eindhoven to scale AI companies, and it is a partner in the AI Supercomputing Initiative Brabant.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Investment in Kyvvu (AI-agent security, 2026)",
+        "Partnership with the AI Innovation Center at High Tech Campus Eindhoven (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Strategic partnership with the AI Innovation Center on the campus to scale AI companies (April 2026)",
+          "source": "https://www.bom.nl/en/articles/bom-en-ai-innovation-center-bundelen-krachten-voor-volgende-generatie-ai-bedrijven"
+        },
+        {
+          "partner": "AI Supercomputing Initiative Brabant (AI Supercomputing Initiatief Brabant)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the initiative",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        },
+        {
+          "partner": "Province of North Brabant (Provincie Noord-Brabant)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the province in the AI Supercomputing Initiative Brabant",
+          "source": "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+        }
+      ],
+      "chapterNote": "As an investor in AI-agent security, BOM is a useful contact for SAIN Eindhoven events on AI-safety entrepreneurship, and the Brabanthack AI hackathons it co-runs could carry an AI-safety challenge.",
+      "sources": [
+        "https://www.bom.nl/en/articles/bom-en-ai-innovation-center-bundelen-krachten-voor-volgende-generatie-ai-bedrijven",
+        "https://www.emerce.nl/wire/kyvvu-haalt-1-miljoen-om-aiagents-veilig-inzetbaar-maken-gereguleerde-sectoren",
+        "https://www.bom.nl/upload/pdf/BOM-Meerjarenstrategie2025-2028.pdf",
+        "https://www.cursor.tue.nl/en/news/2026/januari/week-4/tu-e-to-help-companies-in-brabant-with-ai-supercomputer"
+      ]
+    },
+    {
+      "name": "Invest-NL",
+      "shortName": "Invest-NL",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "SEMICONDUCTORS",
+        "COMPUTE_INFRA"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://invest-nl.nl",
+      "description": "National promotional investment institution of the Dutch state. With the Ministry of Economic Affairs it runs the Deep Tech Fund, expanded to EUR 610 million in June 2026, which invests in chip technology, photonics, quantum, nanotechnology and AI companies; in 2026 it invested EUR 20 million in AI-chip maker Axelera AI and invested in CuspAI (AI-driven materials design). It also invests in regional venture funds such as IQ Capital Fund V.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Deep Tech Fund",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Co-funds and co-launched the Deep Tech Fund (each party EUR 305 million after the June 2026 top-up)",
+          "source": "https://invest-nl.nl/en/news/deep-tech-fund-grows-to-610-million-for-dutch-key-technology-companies"
+        },
+        {
+          "partner": "Axelera AI",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Deep Tech Fund invested EUR 20 million in Axelera AI's 2026 funding round",
+          "source": "https://invest-nl.nl/en/news/large-funding-round-for-ai-semiconductor-company-axelera-ai"
+        },
+        {
+          "partner": "InnovationQuarter",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Invested EUR 15 million in IQ Capital Fund V",
+          "source": "https://invest-nl.nl/en/news/invest-nl-strengthens-dutch-deep-tech-with-15-million-investment-in-iq-capital-fund-v"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://invest-nl.nl/en/news/deep-tech-fund-grows-to-610-million-for-dutch-key-technology-companies",
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/11/ministerie-van-ezk-en-investnl-versterken-deep-tech-fonds-met-euro360-miljoen",
+        "https://invest-nl.nl/en/news/large-funding-round-for-ai-semiconductor-company-axelera-ai",
+        "https://invest-nl.nl/en/news/invest-nl-is-investing-in-cuspai-to-stimulate-ai-driven-development-of-new-materials"
+      ]
+    },
+    {
+      "name": "NATO Innovation Fund",
+      "shortName": "NIF",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "MILITARY_AI",
+        "AI_SECURITY"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.nif.fund",
+      "description": "Multi-sovereign venture capital fund backed by 24 NATO Allies, with offices in Amsterdam, London and Warsaw, that invests in deep tech for defence, security and resilience, with AI and autonomy among its technology categories. In February 2026 it published, with Dealroom, figures showing record venture funding for European defence, security and resilience start-ups in 2025; Allies discussed its role in November 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "North Atlantic Treaty Organization (NATO)",
+          "partnerCountry": "BE",
+          "type": "curated_organisation_relation",
+          "description": "Backed by 24 NATO Allies",
+          "source": "https://www.nato.int/en/news-and-events/articles/news/2026/11/04/allies-discuss-the-importance-of-the-nato-innovation-fund"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.nif.fund/contact/",
+        "https://www.nif.fund/news/dealroom-and-nato-innovation-fund-european-defence-security-resilience-startups-smash-record-with-8-7b-raised-in-2025/",
+        "https://www.nato.int/en/news-and-events/articles/news/2026/11/04/allies-discuss-the-importance-of-the-nato-innovation-fund"
+      ]
+    },
+    {
+      "name": "SIDN Fund (SIDN fonds)",
+      "shortName": "SIDN fonds",
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "AI_ETHICS",
+        "DISINFORMATION",
+        "CYBERSECURITY",
+        "PRIVACY_DATA"
+      ],
+      "city": "Arnhem",
+      "address": "Meander 501, 6825 MD Arnhem",
+      "website": "https://www.sidnfonds.nl",
+      "description": "Independent Dutch fund for 'a strong internet for everyone' that funds projects strengthening internet users, an open, free and secure internet, and public values online. It runs theme calls (for example on the transition to digital autonomy and on disinformation) and theme pages including 'Responsible AI in de praktijk', has funded generative-AI and LLM projects, and accepts pioneer applications year-round; its 2026 focus is a strong, open and secure internet.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Responsible AI in de praktijk (theme)",
+          "category": "Programme"
+        },
+        {
+          "name": "Pioneer grants",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": "Its responsible-AI theme and year-round pioneer grants are a realistic small-grant source for SAIN projects such as public AI-literacy or evaluation tools.",
+      "sources": [
+        "https://www.sidnfonds.nl/"
+      ]
+    },
+    {
+      "name": "NLnet Foundation (Stichting NLnet)",
+      "shortName": "NLnet",
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "CYBERSECURITY",
+        "PRIVACY_DATA"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://nlnet.nl",
+      "description": "Amsterdam foundation, with roots going back to 1982, that funds open internet technology through microgrants and publishes all results as free and open source. It distributes funds such as NGI Zero Core and the NGI Zero Commons Fund, and in 2026 runs the open calls Restack (a healthy open internet stack) and CodeSupply (cybersecurity, software supply chain and licence compliance), with the next deadline on 3 January 2027. It has no AI-specific programme but is relevant for open, secure digital infrastructure.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://nlnet.nl/",
+        "https://nlnet.nl/foundation/"
+      ]
+    },
+    {
+      "name": "Limelight Foundation",
+      "shortName": null,
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "DISINFORMATION",
+        "AI_GOVERNANCE",
+        "HUMAN_RIGHTS"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.limelight.foundation",
+      "description": "Dutch foundation (ANBI) that funds independent public-interest journalism and the organisations that hold tech platforms to account, reporting about EUR 6.5 million a year for 55+ organisations with multi-year support. Grantees include AI Forensics, the European AI Fund, Bits of Freedom, Access Now and Lighthouse Reports.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Bits of Freedom",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Grantee",
+          "source": "https://www.limelight.foundation/"
+        },
+        {
+          "partner": "AI Forensics",
+          "partnerCountry": "FR",
+          "type": "curated_organisation_relation",
+          "description": "Grantee",
+          "source": "https://www.limelight.foundation/"
+        },
+        {
+          "partner": "European AI Fund",
+          "partnerCountry": "DE",
+          "type": "curated_organisation_relation",
+          "description": "Grantee",
+          "source": "https://www.limelight.foundation/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.limelight.foundation/",
+        "https://www.limelight.foundation/about"
+      ]
+    },
+    {
+      "name": "Adessium Foundation",
+      "shortName": null,
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "DISINFORMATION",
+        "HUMAN_RIGHTS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Reeuwijk",
+      "address": null,
+      "website": "https://www.adessium.org",
+      "description": "Independent Dutch philanthropic foundation (active since 2005) that supports civil-society organisations working for an open, sustainable and just society. Its programmes include 'Geïnformeerde Samenleving' (Informed Society), and featured grantees include Bits of Freedom. In 2025 it donated EUR 18.7 million to 95 organisations, about half of them in the Netherlands and mostly as multi-year support.",
+      "aiSafetyRelevance": "low",
+      "founded": 2005,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Geïnformeerde Samenleving (Informed Society)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Bits of Freedom",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Featured supported organisation",
+          "source": "https://www.adessium.org/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.adessium.org/"
+      ]
+    },
+    {
+      "name": "Democracy & Media Foundation (Stichting Democratie en Media)",
+      "shortName": "SDM",
+      "actorGroup": "Finance",
+      "type": "ngo",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "DISINFORMATION",
+        "AI_GOVERNANCE",
+        "FUNDING",
+        "ADVOCACY"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.stdem.org",
+      "description": "Dutch foundation that has funded journalism and democracy initiatives (about EUR 2.5 million a year). In July 2026 it made countering Big Tech dominance and the influence of AI on public information its main priority for 2026–2030, scaling back broad grant-making in favour of driving public and political debate, including nationwide citizen conversations on AI and source reliability with NUjij and De Argumentenfabriek and a meeting of media leaders with the education and digital-economy members of the cabinet.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Ministry of Education, Culture and Science",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Hosted a meeting of media leaders with the Minister of OCW on dependence on tech firms (2026)",
+          "source": "https://www.binnenlandsbestuur.nl/digitaal/sdm-verlegt-koers-naar-strijd-tegen-big-tech"
+        },
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The State Secretary for Digital Economy and Sovereignty joined its 2026 meeting with media leaders",
+          "source": "https://www.binnenlandsbestuur.nl/digitaal/sdm-verlegt-koers-naar-strijd-tegen-big-tech"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.binnenlandsbestuur.nl/digitaal/sdm-verlegt-koers-naar-strijd-tegen-big-tech"
+      ]
+    },
+    {
+      "name": "National Education Lab AI (Nationaal Onderwijslab AI)",
+      "shortName": "NOLAI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "Radboud University",
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "HUMAN_AI_INTERACTION",
+        "AI_ETHICS"
+      ],
+      "city": "Nijmegen",
+      "address": null,
+      "website": "https://www.ru.nl/nolai/",
+      "description": "National Growth Fund-financed lab hosted by Radboud University that develops and studies AI built specifically to improve learning and teaching in primary, secondary and special education, in co-creation with schools. Its projects started in 2025–2026 include AI feedback for maths, AI-supported study choice and monitoring handwriting development, and it takes part in a European collaboration on schools' digital autonomy.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Hosted by Radboud University in Nijmegen",
+          "source": "https://www.ru.nl/nolai/"
+        },
+        {
+          "partner": "National Growth Fund",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Financed by the National Growth Fund",
+          "source": "https://www.ru.nl/nolai/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.ru.nl/nolai/",
+        "https://www.ru.nl/en/research/research-projects/national-education-lab-ai-nolai"
+      ]
+    },
+    {
+      "name": "Dutch Research Agenda (Nationale Wetenschapsagenda)",
+      "shortName": "NWA",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "programme",
+      "parentOrganization": "Dutch Research Council",
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "DISINFORMATION",
+        "FOUNDATION_MODELS",
+        "AI_GOVERNANCE"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.nwo.nl/en",
+      "description": "NWO-run programme that funds interdisciplinary research along the routes of the Dutch Research Agenda. Its annual NWA-ORC call ('Research along Routes by Consortia') funds consortia of knowledge institutions and societal partners; the 2026 round, with consortium-building workshops in February–March 2026, included the theme 'Fact and Fiction in the era of Generative AI' alongside 'Locally embedded digital resilience', and an earlier round chose a route on responsible AI and big data.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "NWA-ORC (Research along Routes by Consortia)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Dutch Research Council",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "NWO runs the NWA-ORC calls",
+          "source": "https://www.rug.nl/jantina-tammes-school/news/2026/new-nwa-orc-call-research-along-routes-by-consortia-2026?lang=en"
+        }
+      ],
+      "chapterNote": "NWA-ORC consortia must include societal partners, so SAIN chapters could join university-led AI consortia as a field-building or outreach partner.",
+      "sources": [
+        "https://www.rug.nl/jantina-tammes-school/news/2026/new-nwa-orc-call-research-along-routes-by-consortia-2026?lang=en",
+        "https://www.utwente.nl/en/digital-society/nwa-orc-consortium-ai/vision/"
+      ]
+    }
+  ]
+}

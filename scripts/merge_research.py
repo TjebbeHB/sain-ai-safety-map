@@ -79,6 +79,11 @@ EXTRA_ALIASES = {
     "effective altruism netherlands": ["ea netherlands", "ea nl", "effectief altruisme nederland"],
     "royal netherlands standardization institute": ["nen", "nederlands normalisatie instituut", "stichting koninklijk nederlands normalisatie instituut"],
     "global commission on responsible artificial intelligence in the military domain": ["gc reaim", "global commission on reaim"],
+    "ministry of economic affairs and climate policy": ["ministry of economic affairs", "ministerie van economische zaken", "ministerie van economische zaken en klimaat"],
+    "sidn fonds": ["sidn fund", "sidnfonds"],
+    "province of north brabant": ["province of noord brabant", "noord brabant"],
+    "platform praktijkgericht ict onderzoek": ["prio lectorenplatform"],
+    "nato diana accelerator gate brainport": ["the gate", "the gate brainport", "diana the gate", "gate"],
 }
 
 

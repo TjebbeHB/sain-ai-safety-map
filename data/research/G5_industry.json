@@ -1,0 +1,1539 @@
+{
+  "agent": "industry_extra",
+  "note": "Additional Dutch companies, startups and industry connectors relevant to AI safety (AI security, assurance and certification, AI-law firms, compute and chips, Eindhoven and The Hague/Delft/Rotterdam/Leiden ecosystems); checked against live web pages on 1 December 2026; excludes organisations already in the map.",
+  "organizations": [
+    {
+      "name": "Eye Security",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "AI_ACT"
+      ],
+      "city": "The Hague",
+      "address": "Saturnusstraat 60-54, 2516 AH Den Haag",
+      "website": "https://www.eye.security/",
+      "description": "Hague-based European cybersecurity company for mid-sized businesses that combines managed detection and response, a 24/7 European SOC, incident response and cyber insurance, and says it protects more than 1,000 organisations. Its AI Security line targets shadow AI and attacks on AI systems: AI Leak Block stops sensitive data being pasted into unmanaged GenAI tools, 'Prompt Injection for Good' embeds defensive prompts in corporate documents, and prompt-level guardrails map AI risk to GDPR, NIS2, DORA and the EU AI Act. In 2026 it also published on autonomous AI-driven attack chains and runs AI-assisted incident-response agents.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Security offering (AI Leak Block, Prompt Injection for Good)",
+        "Active IR Agents for AI-assisted incident response",
+        "Agentic SOC webinar series (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "Headquartered in The Hague, so a natural SAIN The Hague partner: its AI-security engineers could speak on prompt injection, shadow AI and agentic attacks, mentor a red-teaming hackathon, or host a meetup at its Saturnusstraat office.",
+      "sources": [
+        "https://www.eye.security/",
+        "https://www.eye.security/contact",
+        "https://www.eye.security/ai-security"
+      ]
+    },
+    {
+      "name": "Hadrian",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "EVALUATIONS"
+      ],
+      "city": "Amsterdam",
+      "address": "Leidseplein 1, 1017 PR Amsterdam",
+      "website": "https://hadrian.io/",
+      "description": "Amsterdam-founded (2021) offensive-security company whose platform uses autonomous AI agents to map organisations' internet-facing attack surface and attempt intrusions the way an attacker would (Atlas for continuous exposure management, Nova for on-demand agentic pentesting). It raised a USD 40m Series B, is listed in Gartner's 2026 Market Guide for Adversarial Exposure Validation, and in late 2026 published analysis of the 'ARTEX' attack chain run by AI attacker agents. A live example of dual-use agentic AI capability in cyber offence and defence.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2021,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Nova agentic pentesting",
+        "Atlas exposure management",
+        "ARTEX AI-attacker-agent analysis (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "Useful for SAIN Amsterdam as a speaker source on what autonomous hacking agents can already do, which feeds directly into discussions on dangerous-capability evaluations and AI misuse.",
+      "sources": [
+        "https://hadrian.io/about",
+        "https://www.hadrian.io/contact"
+      ]
+    },
+    {
+      "name": "Innatera Nanosystems",
+      "shortName": "Innatera",
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "SEMICONDUCTORS",
+        "COMPUTE_INFRA"
+      ],
+      "city": "Rijswijk",
+      "address": "Lange Kleiweg 40, 2288 GK Rijswijk",
+      "website": "https://innatera.com/",
+      "description": "TU Delft spin-off (founded 2018) that designs neuromorphic, brain-inspired processors for ultra-low-power AI at the sensor edge. Its Pulsar spiking neural processor combines a spiking compute fabric, a RISC-V CPU and a CNN accelerator, won Best-in-Show at COMPUTEX 2025 and was shown at CES 2026. Its Series A investors include Invest-NL, the EIC and the EIB. Relevance to AI safety is indirect, through edge-AI hardware and European compute sovereignty.",
+      "aiSafetyRelevance": "low",
+      "founded": 2018,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Pulsar neuromorphic microcontroller",
+        "Talamo SDK"
+      ],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "Innatera was spun out of TU Delft; the university reported its EUR 5m seed round.",
+          "source": "https://www.tudelft.nl/en/2020/valorisatie/innatera-nanosystems-raises-eur5m-to-bring-neuromorphic-intelligence-to-the-sensor-edge/"
+        },
+        {
+          "partner": "Invest-NL",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Invest-NL participated in Innatera's USD 21m Series A (2024).",
+          "source": "https://datacenterdynamics.com/en/news/neuromorphic-processor-startup-innatera-raises-21m"
+        }
+      ],
+      "chapterNote": "Sits between The Hague and Delft; a SAIN The Hague or Delft event could invite its engineers to talk about energy-efficient AI hardware and what edge AI means for compute governance, and it is a likely internship destination for TU Delft electrical-engineering students.",
+      "sources": [
+        "https://innatera.com/",
+        "https://www.tudelft.nl/en/2020/valorisatie/innatera-nanosystems-raises-eur5m-to-bring-neuromorphic-intelligence-to-the-sensor-edge/",
+        "https://datacenterdynamics.com/en/news/neuromorphic-processor-startup-innatera-raises-21m"
+      ]
+    },
+    {
+      "name": "DuckDuckGoose",
+      "shortName": "DuckDuckGoose AI",
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "DISINFORMATION",
+        "AI_SECURITY",
+        "INTERPRETABILITY"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://www.duckduckgoose.ai/",
+      "description": "Delft deepfake-detection startup founded in 2020 by TU Delft students and supported by the YES!Delft incubator. It sells explainable detection of AI-manipulated or AI-generated images, video and voice (DeepDetector, Waver, Phocus), mainly for identity verification and KYC, media forensics and insurance claims, and it explains why its neural network flags a file. Clients listed on its site include the Netherlands Forensic Institute and the Dutch House of Representatives, and in 2026 it published a European Deepfake Threat Report and new labelled deepfake datasets.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2020,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "DeepDetector (image/video deepfake detection)",
+        "Waver (voice deepfake detection)",
+        "European Deepfake Threat Report (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Netherlands Forensic Institute",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The NFI is listed as a client and partner of DuckDuckGoose's deepfake-detection technology.",
+          "source": "https://www.duckduckgoose.ai/"
+        },
+        {
+          "partner": "YES!Delft",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Startup supported by the YES!Delft incubator.",
+          "source": "https://yesdelft.com/startups/duckduckgoose/"
+        },
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Founded by a group of TU Delft students who began working on deepfake detection in 2019.",
+          "source": "https://yesdelft.com/startups/duckduckgoose/"
+        }
+      ],
+      "chapterNote": "A Delft success story on synthetic-media risk: a SAIN Delft chapter could invite it to speak on deepfakes, explainable detection and identity fraud, or co-host a detection challenge with TU Delft students.",
+      "sources": [
+        "https://www.duckduckgoose.ai/",
+        "https://www.duckduckgoose.ai/contact",
+        "https://yesdelft.com/startups/duckduckgoose/"
+      ]
+    },
+    {
+      "name": "UbiOps",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "COMPUTE_INFRA",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": "Wilhelmina van Pruisenweg 104, 2595 AN Den Haag",
+      "website": "https://ubiops.com/",
+      "description": "Hague-based AI deployment and orchestration platform for running and scaling models, including private and sovereign AI on local, hybrid or multi-cloud infrastructure with on-demand GPUs and NVIDIA AI Enterprise integration. It focuses on the public sector, healthcare and critical infrastructure, has a second office at LAB42 on Amsterdam Science Park, and lists the National Cyber Security Centre among its customer cases.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "UbiOps AI serving and orchestration platform",
+        "Sovereign-hybrid cloud offering with Nebul"
+      ],
+      "relationships": [
+        {
+          "partner": "National Cyber Security Centre",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Customer case: 'Innovating with AI towards a digitally secure Netherlands'.",
+          "source": "https://ubiops.com/about-us/"
+        },
+        {
+          "partner": "Nebul",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Strategic collaboration (2024): UbiOps is included in Nebul's starter packs and its core sovereign-hybrid cloud offering.",
+          "source": "https://ubiops.com/tag/nebul/"
+        }
+      ],
+      "chapterNote": "A Hague AI-infrastructure company working for government security clients; SAIN The Hague could ask it for a talk on secure, sovereign deployment of AI models in the public sector, or for internships for TU Delft and Leiden students.",
+      "sources": [
+        "https://ubiops.com/about-us/",
+        "https://ubiops.com/tag/nebul/"
+      ]
+    },
+    {
+      "name": "DEFION Security",
+      "shortName": "DEFION (formerly Computest Security)",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_SECURITY"
+      ],
+      "city": "Zoetermeer",
+      "address": null,
+      "website": "https://defion.security/",
+      "description": "Independent cybersecurity company founded in 2005 as Computest Security, operating as DEFION Security since September 2025 together with the Spanish firm Incide, with offices in Zoetermeer and Barcelona. In July 2026 it launched the DEFION Pentest Agent, an AI agent that does about 80% of an application pentest under validation by a human ethical hacker, running on models from several providers with data processed in Europe. Its AI angle is AI-for-security rather than security of AI systems.",
+      "aiSafetyRelevance": "low",
+      "founded": 2005,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "DEFION Pentest Agent (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Incide",
+          "partnerCountry": "ES",
+          "type": "curated_organisation_relation",
+          "description": "Dutch Computest Security and Spanish Incide have operated together under the DEFION Security name since September 2025.",
+          "source": "https://defion.security/en/news/defion-pentest-agent-leiderschapswissel-2026/"
+        }
+      ],
+      "chapterNote": "Zoetermeer is next to The Hague: its ethical hackers could mentor a SAIN The Hague red-teaming or capture-the-flag event and speak on keeping humans in the loop for AI-driven pentesting.",
+      "sources": [
+        "https://defion.security/en/news/defion-pentest-agent-leiderschapswissel-2026/"
+      ]
+    },
+    {
+      "name": "BSI Group The Netherlands",
+      "shortName": "BSI",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "BSI Group",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_GOVERNANCE",
+        "AI_ACT"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.bsigroup.com/en-NL/",
+      "description": "Dutch arm of the British standards and certification body BSI. In December 2024 the Dutch Accreditation Council (RvA) accredited BSI as a certification body for ISO/IEC 42001, the AI management-system standard, and in November 2025 it became the first body accredited for ISO/IEC 42001 by both UKAS and the RvA. In the Netherlands it offers ISO/IEC 42001 gap assessments, pre-certification audits, certification and internal-auditor training.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "ISO/IEC 42001 AI management system certification (RvA-accredited)",
+        "ISO/IEC 42001 training via BSI Academy"
+      ],
+      "relationships": [
+        {
+          "partner": "Raad voor Accreditatie",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Accredited by the Dutch Accreditation Council (RvA) as an ISO/IEC 42001 certification body (December 2024).",
+          "source": "https://www.bsigroup.com/en-NL/insights-and-media/media-centre/press-releases/2024/december/bsi-announced-as-an-accredited-ai-management-system-certification-body/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.bsigroup.com/en-NL/insights-and-media/media-centre/press-releases/2024/december/bsi-announced-as-an-accredited-ai-management-system-certification-body/",
+        "https://www.bsigroup.com/en-NL/insights-and-media/media-centre/press-releases/2025/november/bsi-becomes-the-first-certification-body-accredited-by-ukas-and-rva-to-deliver-certification-for-isoiec-42001/",
+        "https://www.bsigroup.com/nl-NL/products-and-services/standards/iso-42001-ai-management-system/"
+      ]
+    },
+    {
+      "name": "DNV Netherlands",
+      "shortName": "DNV",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "DNV Group",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_GOVERNANCE",
+        "AI_ACT"
+      ],
+      "city": "Barendrecht",
+      "address": "Zwolseweg 1, 2994 LB Barendrecht",
+      "website": "https://www.dnv.nl/",
+      "description": "Dutch arm of the Norwegian assurance and certification group DNV, with offices in Barendrecht (Rotterdam), Arnhem, Amsterdam and Groningen. It is one of the bodies accredited by the Dutch Accreditation Council to audit against ISO/IEC 42001, and in July 2025 it issued the first ISO/IEC 42001 AI management-system certificate in the Netherlands (to the consultancy Metyis). It offers AI-governance training, self-assessments, gap analyses and certification.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "First ISO/IEC 42001 certificate in the Netherlands (2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Metyis",
+          "partnerCountry": "CH",
+          "type": "curated_organisation_relation",
+          "description": "DNV issued Metyis, a firm with Amsterdam roots, the first ISO/IEC 42001 certificate in the Netherlands (July 2025).",
+          "source": "https://www.dnv.com/news/2025/dnv-certifies-metyis-iso-iec-42001-netherlands/"
+        },
+        {
+          "partner": "Raad voor Accreditatie",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Accredited by the Dutch Accreditation Council to audit against ISO/IEC 42001 in the Netherlands.",
+          "source": "https://www.dnv.com/news/2025/dnv-certifies-metyis-iso-iec-42001-netherlands/"
+        }
+      ],
+      "chapterNote": "Its Rotterdam-region office (Barendrecht) puts AI-certification auditors within reach of a SAIN Rotterdam or Delft event on what AI management-system certification does and does not show about safety.",
+      "sources": [
+        "https://www.dnv.com/news/2025/dnv-certifies-metyis-iso-iec-42001-netherlands/",
+        "https://www.dnv.nl/"
+      ]
+    },
+    {
+      "name": "Awesome Compliance Technology",
+      "shortName": "Awesome",
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.awesomecompliance.com/",
+      "description": "Dutch legal-tech startup from Flevoland building a collaborative compliance platform where domain-trained AI agents, reviewed by privacy experts, draft records of processing, DPIAs, AI registers and EU AI Act risk assessments. It raised a EUR 1.2m pre-seed round led by Horizon Flevoland in December 2025; the platform is built in the Netherlands and hosted in Amsterdam.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI-agent compliance workspace for GDPR and the EU AI Act (AI registers, AI Act risk assessments)"
+      ],
+      "relationships": [
+        {
+          "partner": "Horizon Flevoland",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Led the EUR 1.2m pre-seed round (December 2025).",
+          "source": "https://www.artificiallawyer.com/2025/12/16/awesome-raises-e1-2m-for-collaborative-compliance-ai-platform/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.awesomecompliance.com/",
+        "https://www.artificiallawyer.com/2025/12/16/awesome-raises-e1-2m-for-collaborative-compliance-ai-platform/"
+      ]
+    },
+    {
+      "name": "Sensity",
+      "shortName": "Sensity AI",
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "DISINFORMATION",
+        "AI_SECURITY"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://sensity.ai/",
+      "description": "Amsterdam-headquartered deepfake-detection company (founded 2018) offering forensic-grade multilayer analysis of video, image and audio (pixel, voice and file forensics), with audit trails and confidence scores for courts and investigators. It serves law enforcement, government, media and fraud teams in more than 30 countries, is listed in the NIST Computer Forensics Tools & Techniques Catalog, and in 2026 was selected for European Innovation Council funding for forensics-focused deepfake detection models.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2018,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Forensic deepfake detection platform (video, image, audio)",
+        "EIC-funded forensic deepfake detection models (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "European Innovation Council",
+          "partnerCountry": "EU",
+          "type": "subsidy_consortium",
+          "description": "Selected for EIC funding (including an equity-free grant) to develop forensics-focused deepfake detection models.",
+          "source": "https://www.biometricupdate.com/202607/sensity-ai-gets-eic-funding-for-forensics-focused-deepfake-detection-models"
+        }
+      ],
+      "chapterNote": "Speaker source for SAIN Amsterdam on AI-enabled disinformation, AI-generated abuse material and forensic detection.",
+      "sources": [
+        "https://sensity.ai/",
+        "https://www.iamsterdam.com/en/business/key-sectors-for-business/artificial-intelligence/stories/sensity",
+        "https://www.biometricupdate.com/202607/sensity-ai-gets-eic-funding-for-forensics-focused-deepfake-detection-models"
+      ]
+    },
+    {
+      "name": "Considerati",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA"
+      ],
+      "city": "Amsterdam",
+      "address": "De Boelelaan 7, 1083 HJ Amsterdam",
+      "website": "https://www.considerati.com/",
+      "description": "Amsterdam legal and policy consultancy for responsible technology. Its AI Compliance & AI Governance service helps organisations use AI 'safely and compliantly' under the EU AI Act alongside the GDPR, through AI risk assessments, DPIAs and governance set-up. It publishes regularly on EU digital regulation, including the Digital Omnibus.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Compliance & AI Governance advisory"
+      ],
+      "relationships": [],
+      "chapterNote": "Practitioners who could brief SAIN Amsterdam members on how companies are actually putting AI Act obligations into practice.",
+      "sources": [
+        "https://www.considerati.com/"
+      ]
+    },
+    {
+      "name": "ICTRecht",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA",
+        "EDUCATION"
+      ],
+      "city": "Amsterdam",
+      "address": "Jollemanhof 12, 1019 GW Amsterdam",
+      "website": "https://www.ictrecht.nl/en/ai-act",
+      "description": "Dutch IT-law firm with offices in Amsterdam, Eindhoven, Enschede, Groningen and Maastricht and a dedicated AI and AI Act practice. It offers AI legal advice, an 'AI Pro Pack', in-house courses and the Certified AI Compliance Officer (CAICO) course, and publishes AI Act cheat sheets, roadmaps and 2026 analyses of transparency duties and the prEN 18286 AI quality-management standard.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "ICTRecht Academy (Certified AI Compliance Officer course)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Certified AI Compliance Officer (CAICO) course",
+        "AI Act cheat sheet and roadmap"
+      ],
+      "relationships": [],
+      "chapterNote": "Its Eindhoven office (Lichttoren 32) makes it a local source of AI Act speakers for SAIN Eindhoven, for example a session on what the high-risk obligations mean for Brainport hardware and software firms.",
+      "sources": [
+        "https://www.ictrecht.nl/en/ai-act",
+        "https://www.ictrecht.nl/en/contact"
+      ]
+    },
+    {
+      "name": "Keysight Device Security (formerly Riscure)",
+      "shortName": "Riscure",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "Keysight Technologies",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "SEMICONDUCTORS",
+        "CYBERSECURITY",
+        "STANDARDS_AUDITING"
+      ],
+      "city": "Delft",
+      "address": "Delftechpark 49, 2628 XJ Delft",
+      "website": "https://www.keysight.com/us/en/cmp/2025/semiconductor-security.html",
+      "description": "Delft hardware-security lab, founded as Riscure and acquired by Keysight Technologies in 2024, now run as Keysight Device Security. It builds side-channel and fault-injection test tools and evaluates chips and devices; in October 2025 its Delft lab was accredited to evaluate products under the EU cybersecurity certification scheme. Keysight has documented how its side-channel tools were used to extract AI models from edge accelerators (the TPUXtract study) and recommends side-channel resistance testing for AI hardware, a direct link to model-weight security.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Device Security Lab (EU cybersecurity scheme evaluations)",
+        "Side-channel testing of AI accelerators (TPUXtract case study)"
+      ],
+      "relationships": [
+        {
+          "partner": "Keysight Technologies",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Riscure was acquired by Keysight in 2024 and now operates as Keysight Technologies Netherlands Riscure B.V. in Delft.",
+          "source": "https://globalplatform.org/wp-content/uploads/2023/06/GP_AL_026_Recognized-Lab_Riscure.pdf"
+        },
+        {
+          "partner": "North Carolina State University",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Keysight side-channel tools were used by an NC State team to extract AI models from an edge TPU (TPUXtract).",
+          "source": "https://keysight.com/blogs/en/tech/nwvs/2025/03/19/case-study-how-tpuxtract-leveraged-keysight-tools-for-ai-model-extraction"
+        }
+      ],
+      "chapterNote": "A Delft lab with a direct line to model-weight security: SAIN Delft could ask for a talk or lab visit on side-channel extraction of AI models and hardware security for AI accelerators, and connect TU Delft cybersecurity students to it.",
+      "sources": [
+        "https://keysight.com/blogs/en/tech/nwvs/2025/03/19/case-study-how-tpuxtract-leveraged-keysight-tools-for-ai-model-extraction",
+        "https://www.keysight.com/us/en/cmp/2025/semiconductor-security.html",
+        "https://globalplatform.org/wp-content/uploads/2023/06/GP_AL_026_Recognized-Lab_Riscure.pdf",
+        "https://www.keysight.com.cn/cn/zh/about/newsroom/featured/2025/1022-keysight-device-security-lab-accredited-to-evaluate-products-under-eu-cybersecurity-scheme.html"
+      ]
+    },
+    {
+      "name": "AI Innovation Center",
+      "shortName": "AIIC",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": "High Tech Campus Eindhoven",
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "SEMICONDUCTORS",
+        "COMPUTE_INFRA"
+      ],
+      "city": "Eindhoven",
+      "address": "High Tech Campus 5, 5656 AE Eindhoven",
+      "website": "https://hightechcampus.com/companies/ai-innovationcenter",
+      "description": "AI hub at the centre of High Tech Campus Eindhoven, founded in 2021 as an initiative of the campus and co-founded by Philips, Signify, NXP and ASML. It hosts more than 40 AI companies, among them Axelera AI's headquarters and the EUREKA software cluster ITEA, and is described as the Netherlands' largest physical AI cluster. It runs community events, education and shared infrastructure for AI startups.",
+      "aiSafetyRelevance": "low",
+      "founded": 2021,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Initiative of High Tech Campus Eindhoven, located at High Tech Campus 5.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        },
+        {
+          "partner": "ASML Holding N.V.",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        },
+        {
+          "partner": "NXP Semiconductors N.V.",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        },
+        {
+          "partner": "Royal Philips",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        },
+        {
+          "partner": "Signify",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        },
+        {
+          "partner": "Axelera AI",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Axelera AI is headquartered at the AI Innovation Center.",
+          "source": "https://ioplus.nl/en/posts/the-foundation-for-european-ai-sovereignty-lies-in-eindhoven"
+        }
+      ],
+      "chapterNote": "The most obvious venue and partner for SAIN Eindhoven: its event spaces and 40+ resident AI companies could host talks or hackathons on the safety of physical and edge AI, and it gives direct access to engineers at Axelera, NXP and ASML.",
+      "sources": [
+        "https://hightechcampus.com/companies/ai-innovationcenter",
+        "https://ioplus.nl/en/posts/the-foundation-for-european-ai-sovereignty-lies-in-eindhoven"
+      ]
+    },
+    {
+      "name": "YES!Delft",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING"
+      ],
+      "city": "Delft",
+      "address": null,
+      "website": "https://yesdelft.com/",
+      "description": "Delft deep-tech incubator and accelerator that runs validation, acceleration and sector deep-dive programmes; it says it has supported more than 600 startups, 82% of which are still in business or acquired, with over EUR 1bn raised by alumni. Partners include TNO, EY, Rabobank and the municipalities of Delft, Rotterdam and The Hague. Its alumni include AI-security-relevant startups such as the deepfake detector DuckDuckGoose.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Validation Program",
+          "category": "Programme"
+        },
+        {
+          "name": "Accelerator Program",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Netherlands Organisation for Applied Scientific Research",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed partner of YES!Delft.",
+          "source": "https://yesdelft.com/"
+        },
+        {
+          "partner": "EY Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed partner of YES!Delft.",
+          "source": "https://yesdelft.com/"
+        },
+        {
+          "partner": "DuckDuckGoose",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Deepfake-detection startup supported by YES!Delft.",
+          "source": "https://yesdelft.com/startups/duckduckgoose/"
+        }
+      ],
+      "chapterNote": "Gateway to the Delft–Rotterdam–The Hague startup scene: SAIN Delft could run a 'safety for AI founders' session with YES!Delft, recruit founder speakers, or use its space for a red-teaming hackathon.",
+      "sources": [
+        "https://yesdelft.com/",
+        "https://yesdelft.com/startups/duckduckgoose/"
+      ]
+    },
+    {
+      "name": "Leafcloud",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "COMPUTE_INFRA",
+        "PRIVACY_DATA"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.leaf.cloud/",
+      "description": "Amsterdam sovereign cloud provider that places servers in residential buildings so their heat warms homes and hot water. It offers NVIDIA A30, A100, H100 and Blackwell GPUs (including RTX PRO 6000 Blackwell in Amsterdam) on an OpenStack and managed-Kubernetes platform, keeps data in EU jurisdiction and says it is not subject to the US CLOUD Act. In late 2025 it announced a five-fold increase in AI capacity for 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Heat-reuse GPU cloud ('Leaf sites')",
+        "RTX PRO 6000 Blackwell GPU capacity in Amsterdam"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.leaf.cloud/",
+        "https://www.emerce.nl/wire/leafcloud-vervijfvoudigt-aicapaciteit-levert-daarmee-warmte-2000-huishoudens"
+      ]
+    },
+    {
+      "name": "Dutch Data Center Association",
+      "shortName": "DDA",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "COMPUTE_INFRA",
+        "COMPUTE_GOVERNANCE"
+      ],
+      "city": "Amsterdam",
+      "address": "Herengracht 342, 1016 CG Amsterdam",
+      "website": "https://www.dutchdatacenters.nl/en/",
+      "description": "Trade association of data-centre operators in the Netherlands, with members including Equinix, Google, Digital Realty, NorthC, CyrusOne and NTT. It represents the sector to government on energy and sustainability, education and the digital economy, publishes the annual 'State of the Dutch Data Centers' report (2026 edition) and pushes heat reuse ('datathermics'). It is the main industry voice in Dutch debates on grid capacity and siting for AI data centres.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "State of the Dutch Data Centers 2026",
+        "Datathermics guide (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Equinix",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Participant (member) of the association.",
+          "source": "https://www.dutchdatacenters.nl/en/"
+        },
+        {
+          "partner": "Google",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Participant (member) of the association.",
+          "source": "https://www.dutchdatacenters.nl/en/"
+        },
+        {
+          "partner": "NorthC",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Participant (member) of the association.",
+          "source": "https://www.dutchdatacenters.nl/en/"
+        }
+      ],
+      "chapterNote": "A source of data on Dutch compute capacity and energy use for SAIN compute-governance discussions; its reports could anchor a session on where Dutch AI compute lives.",
+      "sources": [
+        "https://www.dutchdatacenters.nl/en/"
+      ]
+    },
+    {
+      "name": "Nebul",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "COMPUTE_INFRA",
+        "FOUNDATION_MODELS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Leiden",
+      "address": "Sylviusweg 74, 2333 BE Leiden",
+      "website": "https://nebul.com/",
+      "description": "Leiden-based sovereign AI cloud ('neocloud') and NVIDIA cloud partner offering GPU clusters, Kubernetes and storage plus an 'AI Factory' platform for private AI with fine-tuning, model serving, observability and guardrails, aimed at government and enterprise. In October 2026 it announced more than 1,000 NVIDIA Blackwell Ultra GPUs (GB300 NVL72) in Belgium, alongside storage partnerships with NetApp, DDN and VAST Data.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Factory private-AI platform with guardrails",
+        "Blackwell Ultra SuperCluster (announced October 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "NVIDIA",
+          "partnerCountry": "US",
+          "type": "collaboration",
+          "description": "NVIDIA cloud and solution partner; 2026 expansion with GB300 NVL72 systems.",
+          "source": "https://nebul.com/contact"
+        },
+        {
+          "partner": "UbiOps",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "UbiOps is included in Nebul's starter packs and its core sovereign-hybrid cloud offering.",
+          "source": "https://ubiops.com/tag/nebul/"
+        }
+      ],
+      "chapterNote": "Large GPU capacity in Leiden: a SAIN The Hague/Leiden event could ask it for a talk on sovereign compute, know-your-customer duties for GPU clouds and what guardrails it ships to government users.",
+      "sources": [
+        "https://nebul.com/contact",
+        "https://www.techzine.eu/news/infrastructure/145360/nebul-to-deploy-over-1000-blackwell-ultra-gpus-in-belgium/"
+      ]
+    },
+    {
+      "name": "BDO Netherlands",
+      "shortName": "BDO",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_ACT",
+        "AI_GOVERNANCE"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.bdo.nl/",
+      "description": "Dutch member firm of the BDO accounting network. Its Technology Risk Assurance team provides assurance over organisations' AI processes, reported in SOC 2(+) reports with controls structured around ISO/IEC 42001 and tied to EU AI Act requirements, and says it has already issued assurance reports covering AI-related processes (February 2026). BDO also publishes a legal guide to the AI Act.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Technology Risk Assurance",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "AI process assurance in SOC 2(+) reports (ISO/IEC 42001-based)"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.bdo.nl/en-gb/insights/obtaining-assurance-regarding-your-ai-processes-how-it-works-intsco-assu"
+      ]
+    },
+    {
+      "name": "Loyens & Loeff",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA"
+      ],
+      "city": "Rotterdam",
+      "address": "Blaak 31, 3011 GA Rotterdam",
+      "website": "https://www.loyensloeff.com/about/artificial-intelligence/",
+      "description": "Benelux law and tax firm with a major Rotterdam office. It helps clients design AI governance frameworks covering accountability, regulatory exposure, data use and human oversight, and publishes client updates on each phase of the EU AI Act (for example the August 2025 GPAI obligations and Code of Practice). Internally it runs an AI Strategy Track on AI governance, risk and compliance.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "AI Strategy Track",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": "One of the few top-tier firms with a big Rotterdam base: SAIN Rotterdam could invite its tech and data lawyers to explain the AI Act's GPAI and systemic-risk rules to students.",
+      "sources": [
+        "https://www.loyensloeff.com/about/artificial-intelligence/",
+        "https://www.loyensloeff.com/insights/news--events/news/the-second-wave-of-ai-act-provisions-enters-into-force/",
+        "https://www.loyensloeff.com/contact/"
+      ]
+    },
+    {
+      "name": "Bird & Bird Netherlands",
+      "shortName": "Bird & Bird",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "Bird & Bird LLP",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": "Zuid-Hollandplein 22, 2596 AW Den Haag",
+      "website": "https://www.twobirds.com/en/trending-topics/artificial-intelligence",
+      "description": "Hague office of the international tech-focused law firm Bird & Bird, whose regulatory team advised on the EU AI Act while it was being negotiated (position papers and voting recommendations) and publishes a widely used EU AI Act guide. The Dutch team presents on the final AI Act and in 2026 analysed the Dutch government's draft AI Act implementing legislation, whose consultation ran to 1 June 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "EU AI Act guide",
+        "Analysis of Dutch AI Act implementing legislation (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "A Hague-based tech-regulation team: SAIN The Hague could invite its lawyers to explain how the Netherlands is implementing and supervising the AI Act.",
+      "sources": [
+        "https://www.twobirds.com/en/trending-topics/artificial-intelligence",
+        "https://www.legal500.com/firms/342/16513",
+        "https://conventuslaw.com/report/netherlands-dutch-government-publishes-draft-ai-act-implementing-legislation/"
+      ]
+    },
+    {
+      "name": "Stibbe",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "DISINFORMATION",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.stibbe.com/tags/artificial-intelligence-ai",
+      "description": "Benelux law firm (offices in Amsterdam, Brussels and Luxembourg) with an active AI publication stream: a 2026 multi-part series on the AI Act's transparency obligations (chatbot disclosure, watermarking, emotion recognition, deepfake labelling), analysis of the May 2026 provisional agreement amending the AI Act, and Dutch-language pieces on algorithmic government and AI in court proceedings.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "AI & Transparency series on Article 50 AI Act (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.stibbe.com/tags/artificial-intelligence-ai"
+      ]
+    },
+    {
+      "name": "Wolters Kluwer",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ETHICS",
+        "HEALTH_AI"
+      ],
+      "city": "Alphen aan den Rijn",
+      "address": null,
+      "website": "https://wolterskluwer.com/en/about-us/artificial-intelligence-principles",
+      "description": "Global information and software company headquartered in Alphen aan den Rijn whose legal, tax, compliance and clinical products increasingly use generative AI. It has published responsible AI principles (fairness, transparency and explainability, privacy and security, governance and accountability, human focus) and runs an AI Assurance Framework covering the AI lifecycle from ideation to maintenance, with domain experts in the loop for design, testing and validation.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Assurance Framework",
+        "Responsible AI principles"
+      ],
+      "relationships": [],
+      "chapterNote": "Headquartered between Leiden and The Hague: a possible speaker for SAIN The Hague/Leiden on 'expert-in-the-loop' evaluation of generative AI in high-stakes legal and clinical products.",
+      "sources": [
+        "https://wolterskluwer.com/en/about-us/artificial-intelligence-principles",
+        "https://www.wolterskluwer.com/en/expert-insights/wolters-kluwers-approach-and-innovation-in-artificial-intelligence",
+        "https://wolterskluwer.com/en/expert-insights/responsible-and-reliable-ai-in-legal-wolters-kluwers-principles"
+      ]
+    },
+    {
+      "name": "Elsevier",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "RELX",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "AI_ETHICS",
+        "FAIRNESS",
+        "AI_GOVERNANCE",
+        "STANDARDS_AUDITING"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.elsevier.com/about/policies/responsible-ai-principles",
+      "description": "Amsterdam-headquartered scientific publisher and analytics company (part of RELX) that builds generative-AI research tools. It applies five responsible AI principles (real-world impact, preventing unfair bias, transparency, human accountability, privacy and data governance) and its AI policy says compliance is managed through an AI management system aligned with ISO/IEC 42001 and designed to meet the EU AI Act.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Responsible AI Principles",
+        "AI management system aligned with ISO/IEC 42001"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.elsevier.com/about/policies/responsible-ai-principles",
+        "https://www.elsevier.com/about/policies-and-standards/ai-policy"
+      ]
+    },
+    {
+      "name": "Kyvvu",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "ROBUSTNESS",
+        "AI_ACT"
+      ],
+      "city": "Nijmegen",
+      "address": null,
+      "website": "https://kyvvu.com/",
+      "description": "Dutch startup building the Agent Security Kernel (ASK), a runtime control layer that sits inside an AI agent's process and checks every planned action (reading data, calling a tool, sending a message) against version-controlled policies and the agent's earlier steps in the task, then allows, warns or blocks it. The design deliberately avoids using a second language model as referee and produces an audit trail mapped to AI Act Articles 9, 12, 14 and 15. It grew out of research at the Jheronimus Academy of Data Science, raised a EUR 1m pre-seed round in August 2026 and took second prize at the Brabant AI Pitch Competition in November 2026.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Agent Security Kernel (ASK)"
+      ],
+      "relationships": [
+        {
+          "partner": "Jheronimus Academy of Data Science",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "Kyvvu grew out of research at JADS in Den Bosch.",
+          "source": "https://ioplus.nl/en/posts/keeping-ai-agents-in-check-kyvvu-raises-1-million"
+        },
+        {
+          "partner": "Brabant Development Agency",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-investor in Kyvvu's EUR 1m pre-seed round (2026).",
+          "source": "https://ioplus.nl/en/posts/keeping-ai-agents-in-check-kyvvu-raises-1-million"
+        },
+        {
+          "partner": "Volta Ventures",
+          "partnerCountry": "BE",
+          "type": "curated_organisation_relation",
+          "description": "Co-led Kyvvu's EUR 1m pre-seed round (2026).",
+          "source": "https://ioplus.nl/en/posts/keeping-ai-agents-in-check-kyvvu-raises-1-million"
+        }
+      ],
+      "chapterNote": "One of the few Dutch companies working directly on controlling AI agents: SAIN Eindhoven could invite it to talk about agent control, or to set a challenge in which participants try to get an agent past its policy kernel.",
+      "sources": [
+        "https://kyvvu.com/",
+        "https://ioplus.nl/en/posts/keeping-ai-agents-in-check-kyvvu-raises-1-million",
+        "https://ioplus.nl/en/posts/offensys-wins-50000-at-brabants-ai-pitch-competition"
+      ]
+    },
+    {
+      "name": "EUCLYD",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "SEMICONDUCTORS",
+        "COMPUTE_INFRA",
+        "COMPUTE_GOVERNANCE"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://euclyd.ai/",
+      "description": "Eindhoven AI-chip company founded in 2024 on High Tech Campus Eindhoven that designs 'agentic AI silicon' (craftwerk) and a low-power exascale AI-inference system (CWS) to cut the energy and memory cost of running large foundation models. In September 2026 it raised a Series A of more than EUR 200m co-led by Samsung, Somerset Capital Partners, EQT's Scaleup Europe Fund and Innovation Industries, with former ASML leadership chairing its board. A new Dutch player in frontier inference compute and European compute sovereignty.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2024,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "craftwerk agentic AI silicon",
+        "CWS exascale AI factory"
+      ],
+      "relationships": [
+        {
+          "partner": "Brabant Development Agency",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Participant in EUCLYD's Series A (2026).",
+          "source": "https://euclyd.ai/"
+        },
+        {
+          "partner": "Innovation Industries",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-lead investor in EUCLYD's Series A (2026).",
+          "source": "https://euclyd.ai/"
+        },
+        {
+          "partner": "Samsung Electronics",
+          "partnerCountry": "KR",
+          "type": "curated_organisation_relation",
+          "description": "Co-lead investor in EUCLYD's Series A (2026).",
+          "source": "https://euclyd.ai/"
+        },
+        {
+          "partner": "Ferroelectric Memory Company",
+          "partnerCountry": "DE",
+          "type": "collaboration",
+          "description": "Strategic collaboration announced in September 2026 on memory for European AI sovereignty.",
+          "source": "https://euclyd.ai/"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "AI company located on High Tech Campus Eindhoven.",
+          "source": "https://ioplus.nl/en/posts/the-foundation-for-european-ai-sovereignty-lies-in-eindhoven"
+        }
+      ],
+      "chapterNote": "A fast-growing Eindhoven chip company that hires TU/e talent: SAIN Eindhoven could invite it to a compute-governance session on inference hardware, energy efficiency and who controls frontier AI compute.",
+      "sources": [
+        "https://euclyd.ai/",
+        "https://www.dutchnews.nl/2026/09/eindhoven-chip-firm-euclyd-raises-e200m/",
+        "https://ioplus.nl/en/posts/the-foundation-for-european-ai-sovereignty-lies-in-eindhoven"
+      ]
+    },
+    {
+      "name": "Brabant Development Agency",
+      "shortName": "BOM",
+      "actorGroup": "Finance",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "SEMICONDUCTORS",
+        "MILITARY_AI"
+      ],
+      "city": "Tilburg",
+      "address": "Goirleseweg 15, 5026 PB Tilburg",
+      "website": "https://www.bom.nl/en",
+      "description": "Regional development agency and investor for North Brabant (Brabantse Ontwikkelings Maatschappij), with nearly EUR 1bn in fund assets and AI Tech and Deep Tech among its focus areas. In 2026 it co-invested in the AI-agent security startup Kyvvu and the Eindhoven AI-chip company EUCLYD, co-organised the Brabant AI Pitch Competition, and with TU/e runs the NATO DIANA Accelerator at The Gate Brainport for dual-use technologies.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "NATO DIANA Accelerator The Gate Brainport (with TU/e)",
+        "Brabant AI Pitch Competition (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Kyvvu",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-investor in Kyvvu's pre-seed round (2026).",
+          "source": "https://ioplus.nl/en/posts/keeping-ai-agents-in-check-kyvvu-raises-1-million"
+        },
+        {
+          "partner": "EUCLYD",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Participant in EUCLYD's Series A (2026).",
+          "source": "https://euclyd.ai/"
+        },
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Runs the NATO DIANA Accelerator The Gate Brainport together with TU/e.",
+          "source": "https://brainporteindhoven.com/the-gate/en/news/kick-off-of-new-international-cohort-at-nato-diana-accelerator-brainport"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partners with the campus to connect startups with investors.",
+          "source": "https://ioplus.nl/en/posts/the-foundation-for-european-ai-sovereignty-lies-in-eindhoven"
+        }
+      ],
+      "chapterNote": "The Brabant region's main startup investor: SAIN Eindhoven could approach it for event sponsorship or pitch slots for safety-focused startups, and for introductions across its AI and deep-tech portfolio.",
+      "sources": [
+        "https://www.bom.nl/en",
+        "https://www.bom.nl/en/contact",
+        "https://ioplus.nl/en/posts/offensys-wins-50000-at-brabants-ai-pitch-competition"
+      ]
+    },
+    {
+      "name": "Cyberveilig Nederland",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_SECURITY"
+      ],
+      "city": "Noordwijk",
+      "address": "Kapteynstraat 1, SBIC – Building suite 220, 2201 BB Noordwijk",
+      "website": "https://www.cyberveilignederland.nl/",
+      "description": "Trade association of Dutch cybersecurity service providers, founded in June 2018, which aims to strengthen national digital resilience and raise quality and transparency in the sector. AI is one of its named focus areas: in September 2026 it issued a joint statement, 'AI versnelt en vergroot de dreiging', urging executives to act on AI-accelerated cyber threats, and it regularly comments on AI and the security labour market.",
+      "aiSafetyRelevance": "low",
+      "founded": 2018,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Joint statement on AI-accelerated cyber threats (September 2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "Based near Leiden; through its member companies it can point SAIN The Hague/Leiden to security practitioners for AI-security talks and hackathon mentors.",
+      "sources": [
+        "https://www.cyberveilignederland.nl/",
+        "https://www.cyberveilignederland.nl/over-ons"
+      ]
+    },
+    {
+      "name": "DEKRA Netherlands",
+      "shortName": "DEKRA",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "DEKRA SE",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_ACT",
+        "HEALTH_AI"
+      ],
+      "city": "Arnhem",
+      "address": "Meander 1051, 6825 MJ Arnhem",
+      "website": "https://www.dekra.nl/en/ai-testing-and-certification/",
+      "description": "Dutch arm of the German testing, inspection and certification group DEKRA, with certification and test laboratories in Arnhem. DEKRA Netherlands offers AI training, an end-to-end AI testing framework and AI certification, including EU AI Act compliance, ISO/IEC 42001, ISO/PAS 8800 (AI in road vehicles) and AI certification for medical devices.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Testing & Certification services (ISO/IEC 42001, ISO/PAS 8800, AI Act)"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.dekra.nl/en/ai-testing-and-certification/",
+        "https://www.dekra.nl/en/dekra-arnhem/"
+      ]
+    },
+    {
+      "name": "Sogeti Nederland",
+      "shortName": "Sogeti",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "Capgemini",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "EVALUATIONS",
+        "STANDARDS_AUDITING",
+        "ROBUSTNESS"
+      ],
+      "city": "Vianen",
+      "address": null,
+      "website": "https://www.sogeti.nl/",
+      "description": "Dutch arm of Capgemini's Sogeti, the company behind the TMAP software-testing method. Its AI Trust & Assurance offering runs risk-first AI quality assessments and testing for hallucination, bias, drift and silent failure, using the Evaluate.AI methodology and the EvalOrch platform with a catalogue of about 64 AI-specific risks, ending in a go/no-go quality verdict before deployment.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Trust & Assurance (Evaluate.AI, EvalOrch)",
+        "TMAP-based AI quality framework"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.sogeti.com/make-way-for-ai-in-action/ai-trust-and-assurance/",
+        "https://www.sogeti.nl/maak-ruimte-voor-innovatie/maak-ruimte-voor-ai-in-actie/"
+      ]
+    },
+    {
+      "name": "PhotonDelta",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": [
+        "SEMICONDUCTORS",
+        "COMPUTE_INFRA",
+        "FUNDING"
+      ],
+      "city": "Eindhoven",
+      "address": "High Tech Campus 32, 5656 AE Eindhoven",
+      "website": "https://www.photondelta.com/",
+      "description": "Eindhoven-based ecosystem organisation for integrated photonic chips that distributes subsidies, provides growth capital to early-stage startups and coordinates National Growth Fund–backed projects across research, design, manufacturing and application. Photonic chips for AI data centres and next-generation computing are a central theme of its 2026 programme, including the PIC Summit Europe 2026 in Eindhoven.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "PIC Summit Europe 2026",
+        "National Growth Fund photonics programme"
+      ],
+      "relationships": [
+        {
+          "partner": "National Growth Fund",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "PhotonDelta supports National Growth Fund–sponsored photonics projects.",
+          "source": "https://www.photondelta.com/"
+        },
+        {
+          "partner": "Netherlands Organisation for Applied Scientific Research",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed ecosystem partner.",
+          "source": "https://www.photondelta.com/"
+        },
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed ecosystem partner.",
+          "source": "https://www.photondelta.com/"
+        },
+        {
+          "partner": "Netherlands Enterprise Agency",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed partner (innovation missions and calls).",
+          "source": "https://www.photondelta.com/"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Based at High Tech Campus 32.",
+          "source": "https://www.photondelta.com/"
+        }
+      ],
+      "chapterNote": "For SAIN Eindhoven, a link into the photonics part of the AI-hardware supply chain and a possible co-host for a session on chips, export controls and compute governance.",
+      "sources": [
+        "https://www.photondelta.com/"
+      ]
+    },
+    {
+      "name": "NATO DIANA Accelerator The Gate Brainport",
+      "shortName": "DIANA Brainport",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": "The Gate Brainport",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "FIELD_BUILDING"
+      ],
+      "city": "Eindhoven",
+      "address": "High Tech Campus 27, 5656 AE Eindhoven",
+      "website": "https://brainporteindhoven.com/the-gate/en/news/kick-off-of-new-international-cohort-at-nato-diana-accelerator-brainport",
+      "description": "One of NATO's sixteen DIANA accelerators, hosted by The Gate Brainport in Eindhoven and run by the Brabant Development Agency and TU/e under the Brainport Innovation & Technology for Security (BITS) collaboration. Its six-month programme gives start-ups and SMEs working on dual-use technologies, AI and robotics among them, access to defence partners and test centres; its second cohort of twelve companies started in January 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Brabant Development Agency",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-runs the accelerator.",
+          "source": "https://brainporteindhoven.com/the-gate/en/news/kick-off-of-new-international-cohort-at-nato-diana-accelerator-brainport"
+        },
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-runs the accelerator.",
+          "source": "https://brainporteindhoven.com/the-gate/en/news/kick-off-of-new-international-cohort-at-nato-diana-accelerator-brainport"
+        },
+        {
+          "partner": "Brainport Development",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Runs under the banner of The Gate and Brainport Development.",
+          "source": "https://brainporteindhoven.com/the-gate/en/news/kick-off-of-new-international-cohort-at-nato-diana-accelerator-brainport"
+        }
+      ],
+      "chapterNote": "Brings military and dual-use AI into the Eindhoven ecosystem: SAIN Eindhoven could ask for a panel on responsible military AI and meaningful human control with DIANA participants and TU/e researchers.",
+      "sources": [
+        "https://brainporteindhoven.com/the-gate/en/news/kick-off-of-new-international-cohort-at-nato-diana-accelerator-brainport"
+      ]
+    },
+    {
+      "name": "BG.legal",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_ACT",
+        "AI_GOVERNANCE",
+        "AI_ETHICS"
+      ],
+      "city": "'s-Hertogenbosch",
+      "address": null,
+      "website": "https://www.bg.legal/",
+      "description": "Law firm based in Den Bosch with a presence at Brainport Industries Campus in Eindhoven, serving Brainport technology companies. It founded Legal AIR, a knowledge platform on the legal and ethical aspects of AI started with a Brainport grant and endorsed by the Dutch AI Coalition, developed an AI Act compliance check with a Brainport consortium, and runs AI Act update sessions for the regional tech sector, including on High Tech Campus Eindhoven.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [
+        "Legal AIR knowledge platform on AI law and ethics",
+        "AI Act compliance check"
+      ],
+      "relationships": [
+        {
+          "partner": "AI Coalitie voor Nederland",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Dutch AI Coalition endorsed BG.legal's Legal AIR platform.",
+          "source": "https://ioplus.nl/archive/en/bg-legal-in-bic-confidentiality-in-the-glass-house/"
+        }
+      ],
+      "chapterNote": "Brainport's home-grown AI-law firm: SAIN Eindhoven could co-host an AI Act session with it for local startups and TU/e students, possibly at Brainport Industries Campus.",
+      "sources": [
+        "https://www.bg.legal/",
+        "https://ioplus.nl/archive/en/bg-legal-in-bic-confidentiality-in-the-glass-house/"
+      ]
+    },
+    {
+      "name": "KickstartAI",
+      "shortName": "Kickstart AI",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "EDUCATION",
+        "PUBLIC_SECTOR_ALGORITHMS"
+      ],
+      "city": "Delft",
+      "address": "NEXT Delft, Molengraafsingel 8, 2629 JD Delft",
+      "website": "http://kickstart.ai/",
+      "description": "Dutch AI initiative founded by Ahold Delhaize, ING, KLM and NS to speed up practical AI adoption in the Netherlands. It works with partners on applied use cases (for example a fraud-detection assistant with ING and an AI assistant for environmental-crime investigations with the Dutch police), shares lessons with a community of more than 7,500 AI professionals, and convenes business leaders and policymakers on national AI capability. Responsible AI is not an explicit focus.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Apply",
+          "category": "Programme"
+        },
+        {
+          "name": "Amplify",
+          "category": "Programme"
+        },
+        {
+          "name": "Activate",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "KickstartAI TechDays",
+        "AI assistant for environmental-crime investigations (with the Dutch police)"
+      ],
+      "relationships": [
+        {
+          "partner": "ING",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Founding partner; joint fraud-detection assistant project.",
+          "source": "http://kickstart.ai/"
+        },
+        {
+          "partner": "Ahold Delhaize",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Founding partner.",
+          "source": "http://kickstart.ai/"
+        },
+        {
+          "partner": "KLM",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Founding partner.",
+          "source": "http://kickstart.ai/"
+        },
+        {
+          "partner": "NS (Nederlandse Spoorwegen)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Founding partner.",
+          "source": "http://kickstart.ai/"
+        }
+      ],
+      "chapterNote": "Based at NEXT Delft with a 7,500-strong practitioner community: SAIN Delft could co-host a meetup on safety and reliability in deployed corporate AI, or use its network to recruit industry speakers.",
+      "sources": [
+        "http://kickstart.ai/"
+      ]
+    },
+    {
+      "name": "Northwave",
+      "shortName": "Northwave Cyber Security",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_SECURITY",
+        "EVALUATIONS"
+      ],
+      "city": "Utrecht",
+      "address": "Van Deventerlaan 31-51, 3528 AG Utrecht",
+      "website": "https://northwave-cybersecurity.com/",
+      "description": "Utrecht-based cybersecurity firm offering pentesting, red teaming, managed detection and response and incident response. In November 2025 it published a controlled experiment in which a Blue Team analyst framed requests as defensive research and got a public LLM past its guardrails to produce working, increasingly stealthy malware in about 90 minutes, as evidence of how AI lowers the skill and time needed for attacks.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Controlled LLM malware experiment (2025)"
+      ],
+      "relationships": [],
+      "chapterNote": "Its LLM-misuse experiment is a ready-made talk for SAIN Utrecht or Amsterdam on jailbreaks and dual-use capability.",
+      "sources": [
+        "https://northwave-cybersecurity.com/articles/what-a-controlled-llm-malware-experiment-reveals-about-ai-driven-threats"
+      ]
+    }
+  ]
+}

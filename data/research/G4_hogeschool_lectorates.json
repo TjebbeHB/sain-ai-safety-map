@@ -1,0 +1,2108 @@
+{
+  "agent": "hogeschool_lectorates",
+  "note": "Lectorates, centres, AI labs and networks at Dutch universities of applied sciences working on responsible AI, AI ethics and law, AI/cyber security, digital resilience and AI in education; each checked on a live web page on 1 December 2026.",
+  "organizations": [
+    {
+      "name": "Lectorate Legal Aspects of Cyber Security",
+      "shortName": "LACS (THUAS)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "The Hague University of Applied Sciences",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "HUMAN_RIGHTS",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/legal-aspects-cyber-security",
+      "description": "THUAS lectorate founded in January 2026 within the Centre of Expertise Cyber Security that studies the legal and ethical questions raised by digital technologies and online environments. It works on three linked themes: cyber resilience, regulation and autonomy; responsible AI and emerging technologies (AI governance across the development and supply chain, AI in criminal justice and legal practice, and quantum technology and law); and digital society, fundamental rights and platform governance, including predictive technologies, large-scale data use and the governance of Big Tech.",
+      "aiSafetyRelevance": "high",
+      "founded": 2026,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Theme Responsible AI and emerging technologies",
+          "category": "Research group"
+        },
+        {
+          "name": "Theme Cyber resilience, regulation and autonomy",
+          "category": "Research group"
+        },
+        {
+          "name": "Theme Digital society, fundamental rights and platform governance",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "Research on AI governance across the AI development and supply chain",
+        "Research on AI in criminal justice and legal practice",
+        "Research on fundamental rights and predictive technologies"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of THUAS, founded January 2026.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/legal-aspects-cyber-security"
+        },
+        {
+          "partner": "Centre of Expertise Cyber Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates of THUAS's Centre of Expertise Cyber Security.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/legal-aspects-cyber-security"
+        }
+      ],
+      "chapterNote": "Natural first contact in The Hague for AI-law and AI-governance sessions: the lectorate can supply speakers and thesis topics on AI supply-chain governance and AI in criminal justice, and a SAIN The Hague + Delft chapter could co-host a seminar or student reading group with it at THUAS.",
+      "sources": [
+        "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/legal-aspects-cyber-security",
+        "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten"
+      ]
+    },
+    {
+      "name": "Lectorate Data Science (THUAS)",
+      "shortName": "Data Science (THUAS)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "The Hague University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HEALTH_AI",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/data-science",
+      "description": "Interdisciplinary, human- and practice-oriented data science and AI lectorate at THUAS's Faculty IT & Design, part of the Centre of Expertise Health Innovation. It uses data and AI to support decision-making, governance and policy in the energy transition, smart mobility, citizen participation, pandemic decision-making and patient engagement, and is home to the UNESCO Chair in Artificial Intelligence and Data Science for Society (awarded January 2022). In late 2025 the lectorate was represented in a WHO/Europe advisory group on transparent, rights-respecting and responsible AI for health and presented work on ethical AI and digital twins at the Smart City Expo World Congress.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "UNESCO Chair in Artificial Intelligence and Data Science for Society",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Smart Teddy: sensor-based health monitoring supporting independent living of older people",
+        "DATALESs: Netherlands–China project on data-driven small measures for the energy transition",
+        "Machine-learning support for amputation decisions in diabetic foot ulcers"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of THUAS's Faculty IT & Design.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/data-science"
+        }
+      ],
+      "chapterNote": "Can provide speakers on responsible AI for health and the UNESCO Chair's AI-for-society agenda; its student projects at the Faculty IT & Design are a recruitment pool for SAIN The Hague + Delft and potential co-organisers of a responsible-AI hackathon.",
+      "sources": [
+        "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/data-science"
+      ]
+    },
+    {
+      "name": "Lectorate Learning Technology & Analytics",
+      "shortName": "LT&A (THUAS)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "The Hague University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "EDUCATION",
+        "FAIRNESS",
+        "AI_ETHICS",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/learning-technology-analytics",
+      "description": "THUAS lectorate in the Centre of Expertise Global and Inclusive Learning that studies how technology, students and teachers interact, including the impact of AI, gaming and VR/AR on education, and analyses study data with explicit attention to bias, fairness and equal opportunities for under-represented students (learning, student, institutional and inclusion analytics). Its AI work includes the CHAI project on AI honour codes, AI literacy and academic integrity, a pilot on how generative AI affects education, research and support, and, since July 2026, a research line on how AI is changing work and students ('AI-agility').",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Research line Learning Analytics",
+          "category": "Research group"
+        },
+        {
+          "name": "Research line Learning Technology",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "CHAI – Contextual Honor Codes for AI literacy and Academic Integrity",
+        "Pilot GenAI on the effects of generative AI on education, research and support",
+        "Evidence-informed Evaluation of EdTech (3E) framework developed for Npuls"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of THUAS's Centre of Expertise Global and Inclusive Learning.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/learning-technology-analytics"
+        },
+        {
+          "partner": "Npuls",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Developed the Evidence-informed Evaluation of EdTech (3E) framework for Npuls.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/learning-technology-analytics"
+        }
+      ],
+      "chapterNote": "A good partner for AI-literacy and responsible-GenAI-in-education sessions at THUAS: the CHAI and GenAI pilot teams could co-host workshops with SAIN The Hague + Delft, and students in its projects are a natural audience.",
+      "sources": [
+        "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/learning-technology-analytics"
+      ]
+    },
+    {
+      "name": "Lectorate Cyber Security and Safety",
+      "shortName": "CS&S (THUAS)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "The Hague University of Applied Sciences",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "ROBUSTNESS",
+        "EDUCATION"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/cyber-security-and-safety",
+      "description": "Lectorate in THUAS's Centre of Expertise Cyber Security doing applied research on cybersecurity for people and for organisations that are poorly equipped against, or underestimate, cyber threats. Besides lines on security awareness, cybersecurity governance in municipalities, water boards and hospitals, and the qualification of cybersecurity professionals, it runs a research line on AI in cybersecurity that covers both the risks of generative AI (bias, new attack routes such as training-data poisoning, faster attacks) and its use to strengthen defences, aimed at organisations that use or plan to use AI. In 2025–2026 it studied, and published tools for, the digital resilience of municipal infrastructure.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Research line AI in cybersecurity",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "Research line on risks and opportunities of generative AI for cybersecurity",
+        "Digital resilience of municipal infrastructure (started July 2025; practical tools published November 2026)",
+        "Regional platform measuring and strengthening the cyber resilience of organisations in The Hague"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of THUAS.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/cyber-security-and-safety"
+        },
+        {
+          "partner": "Centre of Expertise Cyber Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates of THUAS's Centre of Expertise Cyber Security.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/cyber-security-and-safety"
+        }
+      ],
+      "chapterNote": "Speakers and student projects on AI security and data poisoning for SAIN The Hague + Delft; its regional cyber-resilience platform gives access to municipal and SME audiences that a chapter could reach with an AI-security evening.",
+      "sources": [
+        "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/cyber-security-and-safety"
+      ]
+    },
+    {
+      "name": "Lectorate Risk Management & Cyber Security",
+      "shortName": "RM&CS (THUAS)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "The Hague University of Applied Sciences",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_SECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/risk-management-cyber-security",
+      "description": "Lectorate in THUAS's Centre of Expertise Cyber Security that studies how organisations make cyber-risk decisions, organise cybersecurity governance and limit damage from attacks, and the role of government and public–private cooperation in digital resilience. It develops AI-driven models, tools and methods for risk assessment, opened a Cybersecurity Living Lab in January 2025, runs a cybersecurity simulation lab in which students and researchers build AI models of everyday cyber scenarios, and is linked to THUAS's lead role in the national CYRCLE learning-community programme (about EUR 1 million, 2026).",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Cybersecurity Living Lab",
+          "category": "Lab"
+        },
+        {
+          "name": "Cyber Security simulation lab",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [
+        "LIAT – Learning Communities for Safety",
+        "CYRCLE – Cyber Security Learning Communities"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of THUAS.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/risk-management-cyber-security"
+        },
+        {
+          "partner": "Centre of Expertise Cyber Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates of THUAS's Centre of Expertise Cyber Security.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/risk-management-cyber-security"
+        },
+        {
+          "partner": "CYRCLE – Cyber Security Learning Communities",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Involved in the national CYRCLE programme that THUAS leads with four other universities of applied sciences.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/risk-management-cyber-security"
+        }
+      ],
+      "chapterNote": "The Living Lab and simulation lab could host a hands-on AI-incident or cyber-risk exercise for SAIN The Hague + Delft members, co-organised with the lectorate's students.",
+      "sources": [
+        "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/risk-management-cyber-security"
+      ]
+    },
+    {
+      "name": "Public Relations & AI: ethically responsible use of generative AI by municipalities",
+      "shortName": "PuReAI",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "The Hague University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FOUNDATION_MODELS",
+        "AI_ETHICS",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities",
+      "description": "RAAK-publiek research project (September 2026 – August 2028) led by THUAS's research groups Philosophy and Professional Practice, Change Management and Civic Technology that helps municipalities use generative AI while keeping citizen trust and public relations central. With the municipalities of The Hague, Leiden, Delft, Rijswijk and Oegstgeest it documents the opportunities and dilemmas civil servants meet when experimenting with generative AI, co-develops and tests a toolkit of frameworks, guidelines, checklists and ethical tools through research-through-design, and will produce a practical guide for socially responsible generative AI in public services.",
+      "aiSafetyRelevance": "high",
+      "founded": 2026,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Research group Philosophy and Professional Practice (THUAS)",
+          "category": "Research group"
+        },
+        {
+          "name": "Research group Change Management (THUAS)",
+          "category": "Research group"
+        },
+        {
+          "name": "Lectorate Civic Technology (THUAS)",
+          "category": "Lectorate"
+        }
+      ],
+      "flagshipProjects": [
+        "Toolkit of frameworks, guidelines, checklists and ethical tools for generative AI in municipalities",
+        "Municipal case studies in The Hague, Leiden, Delft, Rijswijk and Oegstgeest"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lead institution of the project.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        },
+        {
+          "partner": "Hanze University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Research partner in the PuReAI consortium.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        },
+        {
+          "partner": "Amsterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Research partner (Responsible AI) in the PuReAI consortium.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        },
+        {
+          "partner": "Rotterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Research partner in the PuReAI consortium.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        },
+        {
+          "partner": "Responsible Applied Artificial InTelligence",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "The SPRONG network RAAIT is a consortium partner.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        },
+        {
+          "partner": "Rathenau Instituut",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Knowledge and dissemination partner.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        },
+        {
+          "partner": "Taskforce for Applied Research SIA",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funded through the RAAK-publiek scheme.",
+          "source": "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+        }
+      ],
+      "chapterNote": "Runs case studies with the municipalities of The Hague, Leiden and Delft: SAIN The Hague + Delft could invite the team for a session on generative AI in local government, or link students and civil servants to its toolkit tests.",
+      "sources": [
+        "https://www.amsterdamuas.com/projects/2026/6/public-relations-ai-ethically-responsible-use-generative-ai-municipalities"
+      ]
+    },
+    {
+      "name": "Research group Digital Forensics & E-Discovery",
+      "shortName": "DF&ED (Hogeschool Leiden)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Leiden University of Applied Sciences",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "DISINFORMATION",
+        "CYBERSECURITY",
+        "HUMAN_AI_INTERACTION",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Leiden",
+      "address": "Zernikedreef 11, 2333 CK Leiden",
+      "website": "https://www.hsleiden.nl/onderzoek/lectoraten?filter%5B0%5D=research_group_research%3AOnderzoeksgroep%20Digital%20Forensics%20%26%20E-Discovery",
+      "description": "Hogeschool Leiden research group within the Leiden Centre for Applied Bioscience that tackles the shortage of digital experts in criminal investigations, where digital traces appear in almost every case. Its current work centres on AI: AI co-pilots for forensic analysts (a KIEM project, September 2026 – September 2028), large language models and agentic AI for finding digital evidence (publications in October 2025 and February 2026), and the DEEPTRUST project on deepfake detection that meets forensic and legal standards. It is a partner in AI4Intelligence on turning multimodal data into trustworthy evidence for court, and has run a research lab on the Hague Security Delta campus since 2016.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Digital Forensics research lab (HSD Campus, The Hague)",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [
+        "AI co-pilot for digital forensic investigation (KIEM, 2026–2028)",
+        "DEEPTRUST – deepfake detection meeting forensic reliability standards",
+        "AI4Intelligence: from Multimodal Data to Trustworthy Evidence in Court",
+        "CYRCLE – cyber resilience for SMEs"
+      ],
+      "relationships": [
+        {
+          "partner": "Leiden University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of Hogeschool Leiden's Leiden Centre for Applied Bioscience.",
+          "source": "https://www.hsleiden.nl/onderzoek/lectoraten?filter%5B0%5D=research_group_research%3AOnderzoeksgroep%20Digital%20Forensics%20%26%20E-Discovery"
+        },
+        {
+          "partner": "Security Delta (HSD)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The research group opened a Digital Forensics research lab on the HSD Campus in The Hague.",
+          "source": "https://securitydelta.nl/nl/partners/partneroverzicht/hogeschool-leiden"
+        },
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partners in the AI4Intelligence project, led from the UvA's Informatics Institute.",
+          "source": "https://www.hsleiden.nl/onderzoeken/project/ai4intelligence"
+        },
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Fellow partner in the AI4Intelligence project.",
+          "source": "https://www.hsleiden.nl/onderzoeken/project/ai4intelligence"
+        },
+        {
+          "partner": "Netherlands Forensic Institute",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-funder of the AI4Intelligence project in which the research group takes part.",
+          "source": "https://www.hsleiden.nl/onderzoeken/project/ai4intelligence"
+        },
+        {
+          "partner": "CYRCLE – Cyber Security Learning Communities",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Partner in the CYRCLE national cyber-resilience consortium.",
+          "source": "https://www.hsleiden.nl/onderzoek/lectoraten?filter%5B0%5D=research_group_research%3AOnderzoeksgroep%20Digital%20Forensics%20%26%20E-Discovery"
+        }
+      ],
+      "chapterNote": "Its lab on the HSD Campus in The Hague and its AI-forensics projects make it a source of speakers and thesis topics on deepfakes, LLM-assisted investigations and trustworthy AI evidence for SAIN The Hague + Delft and a Leiden audience.",
+      "sources": [
+        "https://www.hsleiden.nl/onderzoek/lectoraten?filter%5B0%5D=research_group_research%3AOnderzoeksgroep%20Digital%20Forensics%20%26%20E-Discovery",
+        "https://www.hsleiden.nl/onderzoeken/project/ai4intelligence",
+        "https://securitydelta.nl/nl/partners/partneroverzicht/hogeschool-leiden"
+      ]
+    },
+    {
+      "name": "Research Centre Creating 010",
+      "shortName": "Creating 010",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Rotterdam University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FAIRNESS",
+        "HUMAN_AI_INTERACTION",
+        "EDUCATION"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/",
+      "description": "Rotterdam University of Applied Sciences research centre for practice-based research on the responsible use of digital technology and its social impact, including risks such as exclusion, inequality and lack of transparency, with Rotterdam as testing ground and governments, businesses, students and residents as partners. Its lectorates include Artificial Intelligence & Society, Civic Prototyping, Cybersocial Design, Future Information & Communication Technology, Industrial Internet of Things, Future of Working and Communication in the Networked Society. It is a knowledge partner of the Rotterdam Sociaal AI Lab (opened November 2025), runs the annual Smart & Social Fest on the digital transition, and has been involved in the RAAIT programme on responsible applied AI.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Lectorate Artificial Intelligence & Society",
+          "category": "Lectorate"
+        },
+        {
+          "name": "Lectorate Civic Prototyping",
+          "category": "Lectorate"
+        },
+        {
+          "name": "Lectorate Cybersocial Design",
+          "category": "Lectorate"
+        },
+        {
+          "name": "Lectorate Future Information & Communication Technology",
+          "category": "Lectorate"
+        },
+        {
+          "name": "Lectorate Industrial Internet of Things",
+          "category": "Lectorate"
+        },
+        {
+          "name": "Lectorate Future of Working",
+          "category": "Lectorate"
+        },
+        {
+          "name": "Lectorate Communication in the Networked Society",
+          "category": "Lectorate"
+        }
+      ],
+      "flagshipProjects": [
+        "Rotterdam Sociaal AI Lab (knowledge partner)",
+        "Smart & Social Fest on the digital transition (2026 edition: about 350 participants)",
+        "Digitaal Meedoen Bloemhof pilot on internet access for 250 households (from February 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Rotterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research centre (kenniscentrum) of Rotterdam University of Applied Sciences.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/"
+        },
+        {
+          "partner": "Rotterdam Sociaal AI Lab",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Rotterdam University of Applied Sciences is a knowledge partner of the Sociaal AI Lab, opened 25 November 2025.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/"
+        },
+        {
+          "partner": "KPN",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partners with the municipality and a housing corporation in the Digitaal Meedoen Bloemhof pilot.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/"
+        },
+        {
+          "partner": "Responsible Applied Artificial InTelligence",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Rotterdam University of Applied Sciences is one of the three universities of applied sciences behind RAAIT.",
+          "source": "https://www.hu.nl/onderzoek/artificial-intelligence"
+        }
+      ],
+      "chapterNote": "Creating 010 and its Smart & Social Fest are the obvious Rotterdam entry point: a SAIN chapter could propose a responsible-AI session at the festival, recruit communication, media and IT students, and co-host events with the Sociaal AI Lab.",
+      "sources": [
+        "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/",
+        "https://www.hu.nl/onderzoek/artificial-intelligence"
+      ]
+    },
+    {
+      "name": "Lectorate Artificial Intelligence & Society",
+      "shortName": "AI & Society (HR)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Rotterdam University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/",
+      "description": "Lectorate in Rotterdam University of Applied Sciences' research centre Creating 010 that researches how intelligent applications can be designed so that they benefit users and society, with a focus on putting AI ethics into practice. Its recent work includes case studies of Dutch media organisations implementing ethical tools for responsible AI (October 2025), which found that tools must be selected or adapted to the context and depend on organisational AI-ethics awareness, knowledge of mitigation strategies and supportive governance.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Responsible AI in media organisations: four case studies implementing ethical tools in practice (2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Rotterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Rotterdam University of Applied Sciences.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/"
+        },
+        {
+          "partner": "Research Centre Creating 010",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates of Creating 010.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/"
+        }
+      ],
+      "chapterNote": "Speakers and student projects on responsible-AI design and AI-ethics tooling for the Rotterdam side of a South-Holland SAIN chapter; a joint session on how organisations actually adopt AI-ethics tools would fit its research.",
+      "sources": [
+        "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/",
+        "https://www.rotterdamuas.com/research/projects-and-publications/pub/responsible-ai-in-media-organizations-four-ca/c6cc356a-05bb-42bd-9d77-1150bf2c44be/"
+      ]
+    },
+    {
+      "name": "Rotterdam Social AI Lab",
+      "shortName": "Sociaal AI Lab",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "FAIRNESS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "EDUCATION"
+      ],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://sociaalailab.nl",
+      "description": "Open workshop in Rotterdam where residents, researchers, designers, students and policymakers work on accessible, inclusive and socially responsible AI, officially opened on 25 November 2025. Erasmus University Rotterdam, Rotterdam University of Applied Sciences and Techniek College Rotterdam combine efforts in a programme to develop the lab further; in November 2026 the lab received a national award for its contribution and presented at the Smart City Expo World Congress in Barcelona.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2025,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "National award for the lab's contribution (November 2026)",
+        "Presentation at Smart City Expo World Congress, Barcelona (November 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Rotterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Knowledge partner; its research centre Creating 010 takes part in the lab programme.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/projecten-en-publicaties/creating-010/sociaal_ai_lab/resultaten/"
+        },
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the programme developing the Sociaal AI Lab.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/projecten-en-publicaties/creating-010/sociaal_ai_lab/resultaten/"
+        },
+        {
+          "partner": "Techniek College Rotterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the programme developing the Sociaal AI Lab.",
+          "source": "https://www.hogeschoolrotterdam.nl/onderzoek/projecten-en-publicaties/creating-010/sociaal_ai_lab/resultaten/"
+        }
+      ],
+      "chapterNote": "As an open workshop aimed at residents and students, the lab is a natural co-host for a public SAIN event in Rotterdam on AI risks and AI literacy.",
+      "sources": [
+        "https://www.hogeschoolrotterdam.nl/onderzoek/projecten-en-publicaties/creating-010/sociaal_ai_lab/resultaten/",
+        "https://www.hogeschoolrotterdam.nl/onderzoek/kenniscentra/creating-010/"
+      ]
+    },
+    {
+      "name": "Lectorate Data Driven Smart Society",
+      "shortName": "DDSS (Inholland)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Inholland University of Applied Sciences",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "INTERPRETABILITY",
+        "PRIVACY_DATA",
+        "HUMAN_AI_INTERACTION",
+        "AI_ETHICS"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.inholland.nl/onderzoek/lectoraten/data-driven-smart-society/",
+      "description": "Inholland lectorate in the Research and Innovation Centre Technology, Design and Informatics (RIC-TOI) doing practice-oriented research on data analysis and AI, especially neural networks. It focuses on careful storage and handling of (personal) data and on making AI usable in practice through transparency about how a system reaches a decision and how users can give feedback, with applications in sustainable agriculture, preventive healthcare and energy-smart cities and attention to a digitally responsible society. It hosts Inholland's Digital Rights Research Team; recent work includes AI-supported dike inspection (2026) and a research data platform that passed 150 applications (March 2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Digital Rights Research Team",
+          "category": "Research group"
+        },
+        {
+          "name": "Research minor Data Driven Smart Society",
+          "category": "Course"
+        }
+      ],
+      "flagshipProjects": [
+        "AI-supported dike inspection (2026)",
+        "Research Drive research-data platform"
+      ],
+      "relationships": [
+        {
+          "partner": "Inholland University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Inholland's RIC-TOI.",
+          "source": "https://www.inholland.nl/onderzoek/lectoraten/data-driven-smart-society/"
+        },
+        {
+          "partner": "Platform Praktijkgericht ICT-onderzoek",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Works with the multidisciplinary ICT lectorate platform PRIO.",
+          "source": "https://www.inholland.nl/onderzoek/lectoraten/data-driven-smart-society/"
+        }
+      ],
+      "chapterNote": "Its research minor and AI-transparency projects can supply student participants and thesis topics on explainable AI for SAIN chapters near Inholland's South-Holland campuses (The Hague, Delft, Rotterdam).",
+      "sources": [
+        "https://www.inholland.nl/onderzoek/lectoraten/data-driven-smart-society/",
+        "https://www.inholland.nl/inhollandcom/about-inholland/digital-rights-research-team/"
+      ]
+    },
+    {
+      "name": "Lectorate Media, Technology & Society",
+      "shortName": "MTS (Inholland)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Inholland University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "HUMAN_RIGHTS",
+        "PRIVACY_DATA",
+        "AI_ETHICS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.inholland.nl/onderzoek/lectoraten/media-technology-society/",
+      "description": "Inholland lectorate in the Applied Research x Creativity research centre that studies how technology affects society, with a focus on digital media, human rights and online platforms. Its themes are embedding human rights in digital technologies, making technology ecosystems more sustainable and rethinking the role of technology in society; it runs the Sustainable Media Lab with partners such as the Municipality of The Hague, Den Haag FM and Hivos, takes part in the cross-faculty Digital Rights Research Team, and in 2025 published and appeared in the media on technology, dating and romance scams.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Sustainable Media Lab",
+          "category": "Lab"
+        },
+        {
+          "name": "Digital Rights Research Team",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "MediaNumeric (Erasmus+ data-driven journalism learning materials)",
+        "Digital Rights Week"
+      ],
+      "relationships": [
+        {
+          "partner": "Inholland University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Inholland's Applied Research x Creativity centre.",
+          "source": "https://www.inholland.nl/onderzoek/lectoraten/media-technology-society/"
+        },
+        {
+          "partner": "Lectorate Data Driven Smart Society",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Both lectorates take part in Inholland's Digital Rights Research Team.",
+          "source": "https://www.inholland.nl/inhollandcom/about-inholland/digital-rights-research-team/"
+        }
+      ],
+      "chapterNote": "Its Sustainable Media Lab in The Hague works with local partners and student teams, a fit for a SAIN The Hague + Delft session on platforms, digital rights and AI.",
+      "sources": [
+        "https://www.inholland.nl/onderzoek/lectoraten/media-technology-society/",
+        "https://www.inholland.nl/inhollandcom/about-inholland/digital-rights-research-team/"
+      ]
+    },
+    {
+      "name": "Lectorate Moral Design Strategy",
+      "shortName": "MDS (Fontys)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Fontys University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "HUMAN_AI_INTERACTION"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.fontys.nl/Onderzoek/Moral-design-strategy.htm",
+      "description": "Fontys lectorate (since 2021) on the ethics of smart technology that asks how technologies such as AI and algorithms with ethical consequences for citizens, consumers and organisations should be designed and governed, using people's moral views as design input. Its methods include a Dutch values dictionary, Futures Literacy Labs and mobile 'moral labs'; its Moral Data City Hunts gauge residents' moral expectations of technology such as drones, cameras and robots and ran in 2025–2026 in Eindhoven, Breda, The Hague, Amsterdam and Enschede, and its Moral Smart Cities project studies ethics committees and decision-making on smart-city developments in seven municipalities. It is one of the lectorates involved in the Centre of Expertise AI for Society.",
+      "aiSafetyRelevance": "high",
+      "founded": 2021,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Moral Data City Hunt",
+        "Moral Smart Cities (ethics committees in seven municipalities)",
+        "Moral Lab: collecting moral data as input for ethical programming",
+        "Moral Design game",
+        "QISS – impact of quantum computing on cryptography"
+      ],
+      "relationships": [
+        {
+          "partner": "Fontys University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Fontys.",
+          "source": "https://www.fontys.nl/Onderzoek/Moral-design-strategy.htm"
+        },
+        {
+          "partner": "Centre of Expertise AI for Society",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates involved in Fontys's Centre of Expertise AI for Society.",
+          "source": "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+        },
+        {
+          "partner": "Saxion University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint Moral Data City Hunt studies in Enschede (2025–2026).",
+          "source": "https://www.fontys.nl/Onderzoek/Moral-design-strategy.htm"
+        },
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Collaboration with THUAS's ethics minor; hunts in The Hague.",
+          "source": "https://www.fontys.nl/Onderzoek/Moral-design-strategy.htm"
+        },
+        {
+          "partner": "Avans University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Collaboration with Avans in 's-Hertogenbosch.",
+          "source": "https://www.fontys.nl/Onderzoek/Moral-design-strategy.htm"
+        }
+      ],
+      "chapterNote": "A Moral Data City Hunt run with SAIN Eindhoven (or a drone or robotics hunt in The Hague, where the lectorate already works) would be a ready-made public event; it can also supply speakers on ethics committees and value-based design of algorithms.",
+      "sources": [
+        "https://www.fontys.nl/Onderzoek/Moral-design-strategy.htm",
+        "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+      ]
+    },
+    {
+      "name": "Lectorate AI & Big Data (Fontys ICT)",
+      "shortName": "AI & Big Data (Fontys)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Fontys University of Applied Sciences",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "INTERPRETABILITY",
+        "AI_ETHICS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.fontys.nl/Onderzoek/Creatieve-economie-1/AI-en-big-data.htm",
+      "description": "Fontys ICT lectorate that works on 'making AI mature', with focus areas AI for People & Planet and AI Engineering, the latter aiming to turn trial-and-error AI development into a sound engineering process with structured data handling, retraining and performance monitoring. It follows next-generation directions such as explainable AI and AI that needs less data and finds causal links, addresses privacy and transparency, and runs ongoing projects including the SPRONG toolkit DEMAND for data-driven digitalisation, WildlifeNL, AI for biodiversity measurement and wearables for stress detection in care; it is one of the lectorates involved in the Centre of Expertise AI for Society.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "DEMAND – SPRONG toolkit for data-driven digitalisation in professional practice",
+        "WildlifeNL",
+        "Value-Based Personalized Knee Care",
+        "Van Sensoren naar Zorg (wearables for stress detection)"
+      ],
+      "relationships": [
+        {
+          "partner": "Fontys University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Fontys ICT.",
+          "source": "https://www.fontys.nl/Onderzoek/Creatieve-economie-1/AI-en-big-data.htm"
+        },
+        {
+          "partner": "Centre of Expertise AI for Society",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates involved in Fontys's Centre of Expertise AI for Society.",
+          "source": "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+        }
+      ],
+      "chapterNote": "Fontys ICT students and the lectorate's AI-engineering and explainability work are a recruitment and speaker pool for SAIN Eindhoven, for example for a hackathon on transparent, well-monitored AI systems.",
+      "sources": [
+        "https://www.fontys.nl/Onderzoek/Creatieve-economie-1/AI-en-big-data.htm",
+        "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+      ]
+    },
+    {
+      "name": "Lectorate Interaction Design (Fontys ICT)",
+      "shortName": "Interaction Design (Fontys)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Fontys University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "HUMAN_AI_INTERACTION",
+        "AI_ETHICS",
+        "HEALTH_AI",
+        "EDUCATION"
+      ],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.fontys.nl/Onderzoek/Interaction-design.htm",
+      "description": "Fontys ICT lectorate whose central question is how people will cooperate and coexist with AI, with attention to ethical, moral and human aspects. Its three themes are sensitive virtual humans (AI-driven characters that recognise emotions, with humans remaining responsible for interpreting signals and acting ethically), hybrid intelligent communities (AI, sensors and data that support rather than replace people in care and education) and immersive interactions in VR and mixed reality; it is one of the lectorates involved in the Centre of Expertise AI for Society.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Fontys University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Fontys ICT.",
+          "source": "https://www.fontys.nl/Onderzoek/Interaction-design.htm"
+        },
+        {
+          "partner": "Centre of Expertise AI for Society",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates involved in Fontys's Centre of Expertise AI for Society.",
+          "source": "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+        }
+      ],
+      "chapterNote": "Its human-AI interaction and virtual-human work suits a SAIN Eindhoven session on human oversight and emotion-recognising AI, with Fontys ICT students as participants.",
+      "sources": [
+        "https://www.fontys.nl/Onderzoek/Interaction-design.htm",
+        "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm",
+        "https://www.fontys.nl/en/Research/Interaction-design.htm"
+      ]
+    },
+    {
+      "name": "Lectorate Law & Digital Technology (Recht en Digitale Technologie)",
+      "shortName": "Recht & Digitale Technologie (JHS)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Juridische Hogeschool Avans-Fontys",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PRIVACY_DATA",
+        "AI_GOVERNANCE"
+      ],
+      "city": "Tilburg",
+      "address": null,
+      "website": "https://www.jhs.nl/Lectoraat/Recht-en-Digitale-technologie.htm",
+      "description": "Lectorate of the joint Avans-Fontys law school (Juridische Hogeschool) that studies legal questions raised by the still-developing digital world, such as privacy, liability and ownership, and supports organisations in the region at the intersection of law and technology; it runs a podcast on law and digital technology and is one of the lectorates involved in Fontys's Centre of Expertise AI for Society.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Juridische Hogeschool Avans-Fontys",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of the Juridische Hogeschool Avans-Fontys.",
+          "source": "https://www.jhs.nl/Lectoraat/Recht-en-Digitale-technologie.htm"
+        },
+        {
+          "partner": "Centre of Expertise AI for Society",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "One of the lectorates involved in Fontys's Centre of Expertise AI for Society.",
+          "source": "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+        }
+      ],
+      "chapterNote": "Law students and the lectorate's podcast offer a route to AI-and-law sessions (AI Act basics, liability for AI) for SAIN Eindhoven events in Tilburg and 's-Hertogenbosch.",
+      "sources": [
+        "https://www.jhs.nl/Lectoraat/Recht-en-Digitale-technologie.htm",
+        "https://www.fontys.nl/Onderzoek/Enabling-technologies/Centre-of-Expertise-AI-for-Society/Organisatie-en-contact/Organisatie.htm"
+      ]
+    },
+    {
+      "name": "Lectorate Applied Responsible Artificial Intelligence",
+      "shortName": "ARAI (Avans)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Avans University of Applied Sciences",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "AI_ETHICS",
+        "FAIRNESS",
+        "PRIVACY_DATA",
+        "HEALTH_AI"
+      ],
+      "city": "Breda",
+      "address": "Lovensdijkstraat 61-63, 4818 AJ Breda",
+      "website": "https://www.avans.nl/onderzoek/perspectief-in-gezondheid/applied-responsible-artificial-intelligence",
+      "description": "Avans lectorate in the Centre of Expertise Perspectief in Gezondheid that treats AI as part of data science: data quality comes first, 'applied' means studying how people actually work with and experience AI, and 'responsible' means careful, fair and ethical handling of data at every step of an AI project. Most of its projects concern AI applications in healthcare, such as human-centred technology and insight into and prevention of disease, and it contributes to projects of other Avans centres of expertise.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Applied responsible AI projects in healthcare"
+      ],
+      "relationships": [
+        {
+          "partner": "Avans University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Avans's Centre of Expertise Perspectief in Gezondheid.",
+          "source": "https://www.avans.nl/onderzoek/perspectief-in-gezondheid/applied-responsible-artificial-intelligence"
+        }
+      ],
+      "chapterNote": "Speakers and student projects on responsible AI in healthcare for events in Breda and 's-Hertogenbosch; SAIN Eindhoven could reach Avans students through the lectorate and Avans's Responsible AI Innovation master.",
+      "sources": [
+        "https://www.avans.nl/onderzoek/perspectief-in-gezondheid/applied-responsible-artificial-intelligence",
+        "https://www.avans.nl/over-avans/nieuws/groen-licht-ministerie-voor-2-nieuwe-masteropleidingen"
+      ]
+    },
+    {
+      "name": "Professorship Applied Data Science and Artificial Intelligence",
+      "shortName": "ADS&AI professorship (BUas)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Breda University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION",
+        "EDUCATION"
+      ],
+      "city": "Breda",
+      "address": null,
+      "website": "https://www.buas.nl/en/research/professorships/applied-data-science-and-artificial-intelligence",
+      "description": "Transversal professorship of Breda University of Applied Sciences, launched in September 2024, that aims at a balanced approach to AI adoption with an emphasis on understanding the technology and its ethical and responsible use. It does evidence-based research into AI's societal and individual impacts, supports BUas domains from AI awareness to advanced applications and works with academy staff to modernise teaching; featured projects include VIBE (virtual humans for the Brabant economy) and the MSP Challenge maritime spatial-planning simulation platform. BUas's wider AI work in 2026 includes an AI Strategy Compass presented at UNESCO Digital Learning Week and research on whether conversations with AI help students think more deeply.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2024,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "VIBE – Virtual Humans in the Brabant Economy",
+        "MSP Challenge Simulation Platform",
+        "AVENUE",
+        "Virtual Production Studio Network (VPSN)"
+      ],
+      "relationships": [
+        {
+          "partner": "Breda University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Transversal professorship of BUas.",
+          "source": "https://www.buas.nl/en/research/professorships/applied-data-science-and-artificial-intelligence"
+        }
+      ],
+      "chapterNote": "The professorship and BUas's AI ethics policy make BUas in Breda a candidate co-host for SAIN Eindhoven events in West Brabant, for example a talk on virtual humans and human-AI interaction with Applied Data Science & AI students.",
+      "sources": [
+        "https://www.buas.nl/en/research/professorships/applied-data-science-and-artificial-intelligence",
+        "https://www.buas.nl/en/research/research-themes/artificial-intelligence",
+        "https://www.buas.nl/en/about-us/artificial-intelligence"
+      ]
+    },
+    {
+      "name": "Lectorate Responsible IT",
+      "shortName": "Responsible IT (HvA)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Amsterdam University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "FAIRNESS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HUMAN_AI_INTERACTION",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.amsterdamuas.com/research/research-groups/responsible-it/about-the-research-group",
+      "description": "Amsterdam University of Applied Sciences research group that critically examines digital technology and builds guidelines and tools grounded in values such as autonomy, inclusion, non-discrimination and sustainability, in a long-term partnership with the Municipality of Amsterdam. It leads the HvA Responsible AI Lab, one of the seven AI labs of the Centre of Expertise Applied AI, works on demystifying generative AI through lectures, courses and public installations, and runs projects such as SAISMO (open-source AI for public media guided by public values), Duidelijke TAAL (responsible AI-based simplification of government information) and a 2026 project on how AI changes design work.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Responsible AI Lab",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [
+        "SAISMO – more control of AI in public media",
+        "Duidelijke TAAL – responsible AI simplification of government texts",
+        "From dictation to curation: designing with AI (2026)",
+        "RAAIT (SPRONG)"
+      ],
+      "relationships": [
+        {
+          "partner": "Amsterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group (lectorate) of Amsterdam University of Applied Sciences.",
+          "source": "https://www.amsterdamuas.com/research/research-groups/responsible-it/about-the-research-group"
+        },
+        {
+          "partner": "Centre of Expertise Applied Artificial Intelligence",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Leads the Responsible AI Lab, one of the centre's seven AI labs.",
+          "source": "https://www.amsterdamuas.com/research/centres-of-expertise/applied-ai/collaboration"
+        },
+        {
+          "partner": "Responsible Applied Artificial InTelligence",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Takes part in the RAAIT responsible applied AI programme.",
+          "source": "https://www.hva.nl/samenwerken/labs/responsible-ai-lab"
+        },
+        {
+          "partner": "AI, Media & Democracy Lab",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Linked to the AI, Media & Democracy Lab through the Responsible AI Lab.",
+          "source": "https://www.hva.nl/samenwerken/labs/responsible-ai-lab"
+        }
+      ],
+      "chapterNote": "Speakers and lab partners for SAIN Amsterdam on responsible generative AI in government and media.",
+      "sources": [
+        "https://www.amsterdamuas.com/research/research-groups/responsible-it/about-the-research-group",
+        "https://www.amsterdamuas.com/research/research-groups/responsible-it",
+        "https://www.hva.nl/samenwerken/labs/responsible-ai-lab",
+        "https://www.amsterdamuas.com/research/centres-of-expertise/applied-ai/collaboration"
+      ]
+    },
+    {
+      "name": "Lectorate Artificial Intelligence (HU)",
+      "shortName": "AI lectorate (HU)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "HU University of Applied Sciences Utrecht",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "INTERPRETABILITY",
+        "HUMAN_AI_INTERACTION",
+        "FAIRNESS",
+        "AI_ETHICS"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.hu.nl/onderzoek/artificial-intelligence",
+      "description": "HU lectorate in the Knowledge Centre Digital Business & Media that studies AI applications and data-driven innovation with attention to transparency, trust, creativity and autonomy, through three research lines: explainable AI (tools that make AI transparent), cooperative AI (methods for human-centred collaboration with AI) and future machine learning. It works with supervisors and banks on explainability in finance, media organisations on responsible AI, hospitals on responsible implementation and government bodies on ethical and legal frameworks; recent output includes a checklist for evaluating AI explanations (2025) and 2026 papers on fairness trade-offs in hiring and AI emotion recognition, and it is a core partner of RAAIT.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Research line Explainable AI",
+          "category": "Research group"
+        },
+        {
+          "name": "Research line Cooperative AI",
+          "category": "Research group"
+        },
+        {
+          "name": "Research line Future Machine Learning",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "RAAIT – Responsible Applied AI (core partner)",
+        "Checklist for evaluating AI explanations for internal users (2025)",
+        "Innovatiewerkplaats Imaging",
+        "AI voor Moraalridders podcast"
+      ],
+      "relationships": [
+        {
+          "partner": "HU University of Applied Sciences Utrecht",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of HU's Knowledge Centre Digital Business & Media.",
+          "source": "https://www.hu.nl/onderzoek/artificial-intelligence"
+        },
+        {
+          "partner": "Responsible Applied Artificial InTelligence",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Core partner of the RAAIT programme with Amsterdam and Rotterdam universities of applied sciences.",
+          "source": "https://www.hu.nl/onderzoek/artificial-intelligence"
+        }
+      ],
+      "chapterNote": "Speakers on explainable and cooperative AI for SAIN Utrecht, with HU ICT and Human-Centred AI master students as a recruitment pool.",
+      "sources": [
+        "https://www.hu.nl/onderzoek/artificial-intelligence",
+        "https://www.hu.nl/-/media/hu/documenten/onderzoek/projecten/visiedocument_lectoraat_ai_2022_2025.pdf"
+      ]
+    },
+    {
+      "name": "Lectorate Cyber Security (HU)",
+      "shortName": "Cyber Security (HU)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "HU University of Applied Sciences Utrecht",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "AI_SECURITY",
+        "PRIVACY_DATA"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.hu.nl/onderzoek/cyber-security",
+      "description": "HU lectorate in the Knowledge Centre Digital Business & Media that studies how organisations become digitally safer through organisational design, interventions, technology, processes, culture and behaviour, with research lines on safe digital culture, safely applied digital innovation and digital safety in supply chains and networks. It co-coordinates the AI Lab for Cybersecurity launched with Utrecht University in 2026, contributes to the public debate on organisational AI use, and works with partners in health, IT, mobility, finance and public safety.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Lab for Cybersecurity (with Utrecht University, 2026)",
+        "Risk-based Cyber Security Chain",
+        "Behaviour change for digital safety among Defence reservists",
+        "Kenniswerkplaats Zorgvuldig Data Delen"
+      ],
+      "relationships": [
+        {
+          "partner": "HU University of Applied Sciences Utrecht",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of HU's Knowledge Centre Digital Business & Media.",
+          "source": "https://www.hu.nl/onderzoek/cyber-security"
+        },
+        {
+          "partner": "AI Lab for Cybersecurity",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-coordinates the lab with Utrecht University.",
+          "source": "https://www.hu.nl/onderzoek/cyber-security"
+        },
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the joint AI Lab for Cybersecurity.",
+          "source": "https://www.uu.nl/en/research/ai-labs/ai-lab-cybersecurity"
+        },
+        {
+          "partner": "Netherlands Organisation for Applied Scientific Research",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed regional partner (mobility domain).",
+          "source": "https://www.hu.nl/onderzoek/cyber-security"
+        },
+        {
+          "partner": "Ministry of Defence",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in research on digital-safety behaviour of Defence reservists.",
+          "source": "https://www.hu.nl/onderzoek/cyber-security"
+        }
+      ],
+      "chapterNote": "Speakers on AI and organisational cybersecurity for SAIN Utrecht; the new AI Lab for Cybersecurity is a possible host for an AI-security session.",
+      "sources": [
+        "https://www.hu.nl/onderzoek/cyber-security",
+        "https://www.uu.nl/en/research/ai-labs/ai-lab-cybersecurity"
+      ]
+    },
+    {
+      "name": "Lectorate Betekenisvol Digitaal Innoveren (Meaningful Digital Innovation)",
+      "shortName": "BDI (HU)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "HU University of Applied Sciences Utrecht",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "EDUCATION",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HEALTH_AI"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.hu.nl/onderzoek/betekenisvol-digitaal-innoveren",
+      "description": "HU lectorate on how professionals can design and use digital innovations in an ethically responsible way by weighing stakeholders' values explicitly, with research lines on education, public organisations and care and welfare. AI recurs through projects such as CARE (tools, training and lesson interventions for critical AI literacy), Honest Mirror (AI-supported presentation feedback) and data-supported nursing decisions; in 2026 it published on inclusive AI in education and its KRITIKOS project won a national prize (November 2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Digital Twins Lab",
+          "category": "Lab"
+        },
+        {
+          "name": "Digital Education Lab",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [
+        "CARE – critical AI literacy",
+        "Honest Mirror",
+        "KRITIKOS (prize-winning project, 2026)",
+        "Data-supported nursing decisions"
+      ],
+      "relationships": [
+        {
+          "partner": "HU University of Applied Sciences Utrecht",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of HU.",
+          "source": "https://www.hu.nl/onderzoek/betekenisvol-digitaal-innoveren"
+        },
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed collaboration partner.",
+          "source": "https://www.hu.nl/onderzoek/betekenisvol-digitaal-innoveren"
+        }
+      ],
+      "chapterNote": "Its critical-AI-literacy tools could anchor a SAIN Utrecht workshop for students and teachers.",
+      "sources": [
+        "https://www.hu.nl/onderzoek/betekenisvol-digitaal-innoveren"
+      ]
+    },
+    {
+      "name": "AI Lab for Cybersecurity",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Utrecht University",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "PRIVACY_DATA",
+        "STANDARDS_AUDITING"
+      ],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://www.uu.nl/en/research/ai-labs/ai-lab-cybersecurity",
+      "description": "Joint AI lab of Utrecht University and HU University of Applied Sciences Utrecht, launched in 2026, whose mission is to create digital systems that are transparent, reliable and sovereign. It works on cybersecurity of the software and technology supply chain and on digital sovereignty, building resilient, auditable and privacy-friendly systems with government, business and societal partners; its projects include digital identity fraud and cybercrime, decision support for decentralised software systems and securing software ecosystems through repository mining.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2026,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Digital identity fraud and cybercrime",
+        "Securing software ecosystems through repository mining",
+        "Decision support for decentralised software systems"
+      ],
+      "relationships": [
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "AI lab of Utrecht University.",
+          "source": "https://www.uu.nl/en/research/ai-labs/ai-lab-cybersecurity"
+        },
+        {
+          "partner": "HU University of Applied Sciences Utrecht",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-runs the lab; HU's Cyber Security lectorate co-coordinates it.",
+          "source": "https://www.uu.nl/en/research/ai-labs/ai-lab-cybersecurity"
+        }
+      ],
+      "chapterNote": "A Utrecht venue and speaker source for SAIN Utrecht sessions on AI and software supply-chain security.",
+      "sources": [
+        "https://www.uu.nl/en/research/ai-labs/ai-lab-cybersecurity",
+        "https://www.hu.nl/onderzoek/cyber-security"
+      ]
+    },
+    {
+      "name": "Lectorate Applied Data Science & AI (HAN)",
+      "shortName": "ADS&AI (HAN)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "HAN University of Applied Sciences",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": [
+        "PRIVACY_DATA",
+        "EDUCATION"
+      ],
+      "city": "Arnhem",
+      "address": null,
+      "website": "https://www.han.nl/onderzoek/lectoraten/lectoraat-applied-data-science-and-ai/",
+      "description": "HAN lectorate in the Academy IT & Media Design that acts as driver, connector and knowledge holder for data science and AI in the region, with expertise in data science, knowledge graphs, AI applications and FAIR data, including data sharing, data federation and data spaces for energy, healthcare and industry. Recent work includes an AI trajectory with the Kadaster (2025), PhD research on adding domain knowledge to AI, a DemoLab for research prototypes and a 2026 contribution on what AI asks of higher education; HAN is an education partner of AI-hub Oost-Nederland.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "DemoLab",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [
+        "AI trajectory with the Kadaster (2025)",
+        "IXperium Smart Industry",
+        "RoadSense"
+      ],
+      "relationships": [
+        {
+          "partner": "HAN University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of HAN's Academy IT & Media Design.",
+          "source": "https://www.han.nl/onderzoek/lectoraten/lectoraat-applied-data-science-and-ai/"
+        },
+        {
+          "partner": "AI-hub Oost-Nederland",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "HAN is a partner of the regional AI hub.",
+          "source": "https://www.aihub-oost.nl/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.han.nl/onderzoek/lectoraten/lectoraat-applied-data-science-and-ai/",
+        "https://www.aihub-oost.nl/"
+      ]
+    },
+    {
+      "name": "Research group Online Resilience",
+      "shortName": "Online Resilience (Saxion)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Saxion University of Applied Sciences",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "DISINFORMATION"
+      ],
+      "city": "Apeldoorn",
+      "address": null,
+      "website": "https://www.saxion.edu/research/research-groups/online-resilience",
+      "description": "Saxion research group at the Centre for Security and Digitalisation in Apeldoorn that develops practical, evidence-based products to strengthen the online resilience of citizens (including children, young people, seniors and people with a learning disability), organisations and society. Its digital-society line addresses harmful online behaviour that threatens public values and the democratic rule of law, such as disinformation, conspiracy theories, online discrimination and threats against public officials; it runs the Cyber Resilience LAB for combined behavioural measurements and, with NHL Stenden, forms the core of the SPRONG expertise network Cyberweerbaar NL.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Cyber Resilience LAB",
+          "category": "Lab"
+        }
+      ],
+      "flagshipProjects": [
+        "Grip Online – research programme on online behaviour that harms the democratic rule of law",
+        "Cyberweerbaar NL (SPRONG, 2023–2031)"
+      ],
+      "relationships": [
+        {
+          "partner": "Saxion University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Research group of Saxion.",
+          "source": "https://www.saxion.edu/research/research-groups/online-resilience"
+        },
+        {
+          "partner": "Cyberweerbaar NL",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "One of the three coordinating research groups of the SPRONG network.",
+          "source": "https://www.saxion.edu/research/research-groups/online-resilience"
+        },
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Listed partner of the research group.",
+          "source": "https://www.saxion.edu/research/research-groups/online-resilience"
+        },
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the digital-society research line.",
+          "source": "https://www.saxion.edu/research/research-groups/online-resilience/focus-areas/focus-area-3"
+        },
+        {
+          "partner": "Ministry of Justice and Security",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner in the digital-society research line.",
+          "source": "https://www.saxion.edu/research/research-groups/online-resilience/focus-areas/focus-area-3"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.saxion.edu/research/research-groups/online-resilience",
+        "https://www.saxion.edu/research/research-groups/online-resilience/focus-areas/focus-area-3",
+        "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl"
+      ]
+    },
+    {
+      "name": "Lectorate Digital Business & Society",
+      "shortName": "DB&S (Windesheim)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Windesheim University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "FAIRNESS",
+        "AI_ETHICS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "PRIVACY_DATA"
+      ],
+      "city": "Zwolle",
+      "address": null,
+      "website": "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society",
+      "description": "Windesheim lectorate in Zwolle on coherent, practical digitalisation, with research lines on industrial automation and robotics, digitalisation of SMEs, and digital society; the last covers the social and ethical side of data and AI (fairness, transparency, privacy and bias) and how public organisations can learn from data and audits. Projects include a PhD on detecting sexism in data sources, 'Van inzicht naar verandering' on using audit insights in public organisations, PARADAIM on AI-supported machine development (from October 2025) and CYRCLE; the lectorate initiated the ELSA AI Lab Oost-Nederland and takes part in lectorate platforms such as PRIO.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Research line Digitale Samenleving (digital society)",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "Van inzicht naar verandering (audit insights in public organisations)",
+        "PhD on detecting sexism in data sources",
+        "PARADAIM (AI-supported machine development, from 2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Windesheim University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Windesheim.",
+          "source": "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society"
+        },
+        {
+          "partner": "ELSA AI Lab Oost-Nederland",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The lectorate initiated ELSALON.",
+          "source": "https://windesheim.ai/"
+        },
+        {
+          "partner": "CYRCLE – Cyber Security Learning Communities",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Takes part in the CYRCLE cyber-resilience programme for SMEs.",
+          "source": "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society"
+        },
+        {
+          "partner": "Platform Praktijkgericht ICT-onderzoek",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Member of the PRIO lectorate platform.",
+          "source": "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society",
+        "https://windesheim.ai/"
+      ]
+    },
+    {
+      "name": "ELSA AI Lab Oost-Nederland",
+      "shortName": "ELSALON",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Windesheim University of Applied Sciences",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "AI_GOVERNANCE",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "HEALTH_AI",
+        "EDUCATION",
+        "STANDARDS_AUDITING"
+      ],
+      "city": "Zwolle",
+      "address": null,
+      "website": "https://windesheim.ai/",
+      "description": "ELSA lab initiated by Windesheim's Digital Business & Society lectorate that studies, with residents, businesses, knowledge institutions and government, how AI can responsibly help shape society, using the ethical, legal and societal aspects (ELSA) approach with technology as its base. It carries the Dutch AI Coalition's ELSA Lab recognition within the AiNed programme, has research lines in the public sector, care and welfare, and education linked to several Windesheim lectorates, and is affiliated with the Z-Inspection® initiative for assessing trustworthy AI; through the lab's site Windesheim also offers an AI maturity model and an AI-literacy test.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Research line Public sector (government and education)",
+          "category": "Research group"
+        },
+        {
+          "name": "Research line Care and welfare",
+          "category": "Research group"
+        },
+        {
+          "name": "Research line Industry 4.0",
+          "category": "Research group"
+        }
+      ],
+      "flagshipProjects": [
+        "AI Maturity Scan and AI Maturity Model",
+        "AI-startbekwaamtest (AI literacy test)"
+      ],
+      "relationships": [
+        {
+          "partner": "Windesheim University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "ELSA lab initiated by Windesheim.",
+          "source": "https://windesheim.ai/"
+        },
+        {
+          "partner": "Lectorate Digital Business & Society",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Initiating lectorate.",
+          "source": "https://windesheim.ai/"
+        },
+        {
+          "partner": "AI Coalitie voor Nederland",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Recognised as an ELSA Lab by the Dutch AI Coalition.",
+          "source": "https://windesheim.ai/"
+        },
+        {
+          "partner": "AiNed",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Part of the ELSA Labs of the AiNed programme.",
+          "source": "https://windesheim.ai/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://windesheim.ai/",
+        "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society"
+      ]
+    },
+    {
+      "name": "Lectorate Digital Transformation (Hanze)",
+      "shortName": "Digitale Transformatie (Hanze)",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_centre",
+      "parentOrganization": "Hanze University of Applied Sciences",
+      "pillar": "Field-building & Education",
+      "domains": [
+        "HUMAN_AI_INTERACTION",
+        "EDUCATION",
+        "HEALTH_AI"
+      ],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/lectoraten/digitale-transformatie",
+      "description": "Hanze lectorate in the Centre of Expertise Ondernemen (Entrepreneurship) on the growing role of ICT in society and business in the Northern Netherlands, with strands on new business and ICT, digital health, human-centred technology and connected systems, and attention to digital literacy and inclusiveness. It leads Hanze's role in AI-hub Noord-Nederland and runs projects on AI in education, AI for SMEs, AI-supported diagnostics and social robots in elderly care; in 2025–2026 it published on AI literacy for businesses and on AI in medical research.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI-hub Noord-Nederland",
+        "Study on AI in education",
+        "BiCoNet (AI for SMEs)"
+      ],
+      "relationships": [
+        {
+          "partner": "Hanze University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lectorate of Hanze's Centre of Expertise Ondernemen.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/lectoraten/digitale-transformatie"
+        },
+        {
+          "partner": "AI-hub Noord-Nederland",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Hanze takes a leading role in the hub through this lectorate.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/lectoraten/digitale-transformatie",
+        "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+      ]
+    },
+    {
+      "name": "Cyberweerbaar NL",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "CYBERSECURITY",
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.cyberweerbaarnl.nl",
+      "description": "SPRONG expertise network of The Hague University of Applied Sciences (lead, through its Centre of Expertise Cyber Security), Saxion and NHL Stenden, funded by Regieorgaan SIA as an eight-year programme (2023–2031), that strengthens cyber resilience in the Netherlands with a focus on human behaviour and attitudes. With students, lecturers, cyber professionals, researchers and partners it works on a research agenda for digital resilience, evaluations of local cybercrime-resilience projects and action research with police units, and offers workshops, an annual event, a professional network and a summer school.",
+      "aiSafetyRelevance": "low",
+      "founded": 2023,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Research Agenda for Digital Resilience",
+        "Evidence-based Cyber Resilience (City Deal Local Cybercrime Resilience)",
+        "Expedition Local Digital (with police units)",
+        "Summer school on cyber resilience"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lead institution of the consortium.",
+          "source": "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl"
+        },
+        {
+          "partner": "Centre of Expertise Cyber Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Represents THUAS in the consortium.",
+          "source": "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl"
+        },
+        {
+          "partner": "Saxion University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner.",
+          "source": "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl"
+        },
+        {
+          "partner": "NHL Stenden University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner.",
+          "source": "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl"
+        },
+        {
+          "partner": "Taskforce for Applied Research SIA",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funded under Regieorgaan SIA's SPRONG scheme (2023–2031).",
+          "source": "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl"
+        }
+      ],
+      "chapterNote": "Its annual event and summer school, coordinated from The Hague, are openings for SAIN The Hague + Delft to add an AI-security or AI-misuse session for cyber professionals and students.",
+      "sources": [
+        "https://www.thuas.com/research/centre-expertise/cyberweerbaar-nl",
+        "https://www.cyberweerbaarnl.nl/",
+        "https://www.saxion.edu/research/research-groups/online-resilience"
+      ]
+    },
+    {
+      "name": "Platform Praktijkgericht ICT-onderzoek",
+      "shortName": "PRIO",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "AI_ETHICS",
+        "CYBERSECURITY",
+        "EDUCATION",
+        "HEALTH_AI"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://platformprio.nl/",
+      "description": "National lectorate platform for applied ICT research at Dutch universities of applied sciences that brings ICT lectors and researchers together with education, companies and social organisations around five themes: responsible application of data and AI, cybersecurity, learning and education, digital cities and communities, and health and wellbeing. It aims to make practice-oriented ICT research visible in public debate on digital developments and contributed, with universities, NWO and the top sector ICT, to the National Cybersecurity Research Agenda IV.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Theme Responsible Application of Data & AI",
+          "category": "Programme"
+        },
+        {
+          "name": "Theme Cybersecurity",
+          "category": "Programme"
+        },
+        {
+          "name": "Theme Learning & Education",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "National Cybersecurity Research Agenda IV (contributor)"
+      ],
+      "relationships": [
+        {
+          "partner": "Inholland University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Inholland's Data Driven Smart Society lectorate works with PRIO.",
+          "source": "https://www.inholland.nl/onderzoek/lectoraten/data-driven-smart-society/"
+        },
+        {
+          "partner": "Windesheim University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Windesheim's Digital Business & Society lectorate takes part in PRIO.",
+          "source": "https://www.windesheim.nl/onderzoek/lectoraten/digital-business-and-society"
+        },
+        {
+          "partner": "Fontys University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Participating university of applied sciences shown on the platform.",
+          "source": "https://platformprio.nl/"
+        },
+        {
+          "partner": "Dutch Research Council",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-developed the National Cybersecurity Research Agenda IV with NWO and others.",
+          "source": "https://platformprio.nl/"
+        }
+      ],
+      "chapterNote": "A route to ICT lectors at every hogeschool, including THUAS, Inholland, Fontys and Avans, for SAIN chapters looking for speakers on responsible data and AI.",
+      "sources": [
+        "https://platformprio.nl/"
+      ]
+    },
+    {
+      "name": "Npuls",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "PRIVACY_DATA",
+        "FOUNDATION_MODELS",
+        "AI_ETHICS"
+      ],
+      "city": "Utrecht",
+      "address": "Moreelsepark 48, 3511 EP Utrecht",
+      "website": "https://npuls.nl/",
+      "description": "National programme funded by the National Growth Fund in which all Dutch mbo schools, hogescholen and universities work on the quality, accessibility and efficiency of post-secondary education, with SURF, Universiteiten van Nederland, MBO Raad and the Vereniging Hogescholen as partners. One of its three 'promises' is using AI and data in a value-driven way: it runs co-creation sessions on the eduGenAI facility, communities such as one on grading with AI, and scans and funding schemes for institutions; hogeschool lectorates such as THUAS's Learning Technology & Analytics contribute frameworks for evaluating educational technology.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Promise 'AI en data waarde(n)vol inzetten'",
+        "eduGenAI co-creation sessions",
+        "Community day on grading with AI (December 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "SURF",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner organisation of Npuls.",
+          "source": "https://npuls.nl/"
+        },
+        {
+          "partner": "National Growth Fund",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Npuls is funded by the National Growth Fund.",
+          "source": "https://npuls.nl/"
+        },
+        {
+          "partner": "Lectorate Learning Technology & Analytics",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The THUAS lectorate developed the 3E EdTech evaluation framework for Npuls.",
+          "source": "https://www.dehaagsehogeschool.nl/onderzoek/lectoraten/learning-technology-analytics"
+        }
+      ],
+      "chapterNote": "Npuls communities on AI in education are a channel for reaching teachers and education staff at hogescholen in every chapter city.",
+      "sources": [
+        "https://npuls.nl/"
+      ]
+    },
+    {
+      "name": "AI-hub Oost-Nederland",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "HUMAN_AI_INTERACTION",
+        "EDUCATION",
+        "AI_ETHICS"
+      ],
+      "city": "Apeldoorn",
+      "address": "Laan van Malkenschoten 40, 7333 NP Apeldoorn",
+      "website": "https://www.aihub-oost.nl/",
+      "description": "Regional AI hub for Gelderland and Overijssel in which entrepreneurs, knowledge institutions and governments work together on people-centred AI applications, with themes in industry, food, healthcare, energy and education and services that include finding funding and talent, startup support and developing responsible AI. Its partners include the universities of applied sciences Saxion, HAN and Windesheim alongside the University of Twente, Radboud University, Wageningen University & Research, the provinces of Overijssel and Gelderland, Oost NL and Health Valley.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Saxion University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.aihub-oost.nl/"
+        },
+        {
+          "partner": "HAN University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.aihub-oost.nl/"
+        },
+        {
+          "partner": "Windesheim University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.aihub-oost.nl/"
+        },
+        {
+          "partner": "University of Twente",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.aihub-oost.nl/"
+        },
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.aihub-oost.nl/"
+        },
+        {
+          "partner": "Wageningen University & Research",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.aihub-oost.nl/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.aihub-oost.nl/"
+      ]
+    },
+    {
+      "name": "AI-hub Noord-Nederland",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "FIELD_BUILDING",
+        "HUMAN_AI_INTERACTION",
+        "EDUCATION"
+      ],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland",
+      "description": "Regional hub of the Dutch AI Coalition (AIC4NL) that aims to speed up the adoption of human-centred AI by businesses and social organisations in the Northern Netherlands, acting as knowledge platform and connector and working on valorisation, support for AI startups and scale-ups, and AI education. Hanze University of Applied Sciences plays a leading role through its Digital Transformation lectorate, with partners including the University of Groningen, NHL Stenden, TNO, UMCG and NOM; Hanze's current hub project started in July 2024 and a follow-on phase, AI-Hub Noord 2.0, was kicked off in Groningen in September 2025.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI-Hub Noord 2.0 (kick-off September 2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Hanze University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Hanze takes a leading role through its Digital Transformation lectorate.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+        },
+        {
+          "partner": "AI Coalitie voor Nederland",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Regional hub of the Dutch AI Coalition.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+        },
+        {
+          "partner": "University of Groningen",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+        },
+        {
+          "partner": "NHL Stenden University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+        },
+        {
+          "partner": "Netherlands Organisation for Applied Scientific Research",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Partner of the hub.",
+          "source": "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.hanze.nl/nl/onderzoek/centers/centre-of-expertise-ondernemen/projecten/ai-hub-noord-nederland",
+        "https://research.hanze.nl/en/activities/kick-off-ai-hub-noord-20/"
+      ]
+    },
+    {
+      "name": "Master AI-Translator",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "AI_ETHICS",
+        "AI_ACT",
+        "AI_GOVERNANCE"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.fontys.nl/en/Programmes/AI-Translator-master-full-time-and-part-time/Your-study-programme-2.htm",
+      "description": "Cross-sectoral master's programme developed by six universities of applied sciences – Avans, Fontys, Breda University of Applied Sciences, HZ, Rotterdam University of Applied Sciences and The Hague University of Applied Sciences – with ministerial approval in January 2025 and a first cohort from September 2026. It trains professionals who bridge AI technology and its application as strategists, advisers and change agents, combining technical skills with ethical and societal perspectives; the part-time variant links its curriculum to EU AI Act requirements on transparency, risk assessment and human oversight, and the Avans-Fontys variant teaches students to build, implement and assess AI responsibly.",
+      "aiSafetyRelevance": "low",
+      "founded": 2026,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {
+          "partner": "Avans University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-developer and provider (joint degree with Fontys).",
+          "source": "https://www.avans.nl/over-avans/nieuws/groen-licht-ministerie-voor-2-nieuwe-masteropleidingen"
+        },
+        {
+          "partner": "Fontys University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-developer and provider (joint degree with Avans, Eindhoven).",
+          "source": "https://www.fontys.nl/en/Programmes/AI-Translator-master-full-time-and-part-time/Your-study-programme-2.htm"
+        },
+        {
+          "partner": "Breda University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-developer of the programme.",
+          "source": "https://www.avans.nl/over-avans/nieuws/groen-licht-ministerie-voor-2-nieuwe-masteropleidingen"
+        },
+        {
+          "partner": "HZ University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-developer of the programme.",
+          "source": "https://www.avans.nl/over-avans/nieuws/groen-licht-ministerie-voor-2-nieuwe-masteropleidingen"
+        },
+        {
+          "partner": "Rotterdam University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-developer and provider of the part-time programme.",
+          "source": "https://www.hogeschoolrotterdam.nl/hogeschool/nieuws/archief/new-masters-programme-ai-translator-accredited-fostering-collaboration-between-people-technology-and-organisations/"
+        },
+        {
+          "partner": "The Hague University of Applied Sciences",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-developer of the programme.",
+          "source": "https://www.avans.nl/over-avans/nieuws/groen-licht-ministerie-voor-2-nieuwe-masteropleidingen"
+        }
+      ],
+      "chapterNote": "Its first students (from September 2026, including the Avans-Fontys variant in Eindhoven and the part-time variant offered by Rotterdam University of Applied Sciences) are a recruitment pool of future AI governance practitioners for SAIN The Hague + Delft and SAIN Eindhoven.",
+      "sources": [
+        "https://www.avans.nl/over-avans/nieuws/groen-licht-ministerie-voor-2-nieuwe-masteropleidingen",
+        "https://www.hogeschoolrotterdam.nl/hogeschool/nieuws/archief/new-masters-programme-ai-translator-accredited-fostering-collaboration-between-people-technology-and-organisations/",
+        "https://www.fontys.nl/en/Programmes/AI-Translator-master-full-time-and-part-time/Your-study-programme-2.htm"
+      ]
+    }
+  ]
+}

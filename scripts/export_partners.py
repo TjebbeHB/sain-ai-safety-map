@@ -54,6 +54,8 @@ WHERE_TO_START = {
         "Dutch Data Protection Authority (AI Act supervision) for speakers; TNO for evaluation and GPT-NL.",
     ],
     "eindhoven": [
+        "**TU/e Center for Safe AI** (safeai.nl, set up in 2026): the closest technical AI-safety partner in Eindhoven; propose "
+        "the ELLIS model (seminars, course support, supervisors for Project Hub research).",
         "**Students and rooms**: TU Eindhoven (with ECPAI for the ethics/governance side) and Fontys ICT and its Centre of "
         "Expertise AI for Society for the hogeschool side.",
         "**People who are already there**: EA Eindhoven (active, with an EA and AI-safety social on 1 December 2026) and "
