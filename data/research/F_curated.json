@@ -1,0 +1,64 @@
+{
+  "agent": "curated",
+  "note": "Organisations added by hand during curation because several researched organisations name them as partners. Verified on their own websites in December 2026.",
+  "organizations": [
+    {
+      "name": "4TU.Centre for Ethics and Technology",
+      "shortName": "4TU.Ethics",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["AI_ETHICS", "HUMAN_AI_INTERACTION", "EDUCATION"],
+      "city": null,
+      "address": null,
+      "website": "https://www.4tu.nl/ethics/",
+      "description": "Joint centre for ethics and philosophy of technology of the four Dutch technical universities (TU Delft, TU Eindhoven, Wageningen University & Research and University of Twente). It runs a PhD programme, reading groups, a blog and funded projects, and the ethics and philosophy of AI is one of its recurring themes.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        { "name": "4TU.Ethics PhD programme", "category": "Programme" },
+        { "name": "4TU.Ethics reading groups", "category": "Programme" }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        { "partner": "Delft University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the four technical universities in the 4TU.Centre for Ethics and Technology", "source": "https://www.4tu.nl/ethics/" },
+        { "partner": "Eindhoven University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the four technical universities in the 4TU.Centre for Ethics and Technology", "source": "https://www.4tu.nl/ethics/" },
+        { "partner": "University of Twente", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the four technical universities in the 4TU.Centre for Ethics and Technology", "source": "https://www.4tu.nl/ethics/" },
+        { "partner": "Wageningen University & Research", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the four technical universities in the 4TU.Centre for Ethics and Technology", "source": "https://www.4tu.nl/ethics/" }
+      ],
+      "chapterNote": "Spans both new chapter cities (TU Delft and TU Eindhoven): its reading groups and PhD community are a natural source of speakers and co-hosts for AI-ethics and AI-governance sessions in Delft and Eindhoven alike.",
+      "sources": ["https://www.4tu.nl/ethics/"]
+    },
+    {
+      "name": "High Tech Campus Eindhoven",
+      "shortName": "HTCE",
+      "actorGroup": "Connectors",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["SEMICONDUCTORS", "FIELD_BUILDING"],
+      "city": "Eindhoven",
+      "address": "High Tech Campus 1e, 5656 AE Eindhoven",
+      "website": "https://www.hightechcampus.com/",
+      "description": "Technology campus in Eindhoven with more than 300 companies and R&D facilities, organised in technology clusters and innovation hubs. It hosts the AI Innovation Center that ASML, NXP, Philips and Signify set up together.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "AI Innovation Center", "category": "Centre" }
+      ],
+      "flagshipProjects": [],
+      "relationships": [
+        { "partner": "ASML Holding N.V.", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Co-founder of the AI Innovation Center on High Tech Campus Eindhoven", "source": "https://www.hightechcampus.com/companies/ai-innovationcenter" },
+        { "partner": "NXP Semiconductors N.V.", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Co-founder of the AI Innovation Center on High Tech Campus Eindhoven", "source": "https://www.hightechcampus.com/companies/ai-innovationcenter" },
+        { "partner": "Royal Philips", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Co-founder of the AI Innovation Center on High Tech Campus Eindhoven", "source": "https://www.hightechcampus.com/companies/ai-innovationcenter" }
+      ],
+      "chapterNote": "The Strip and the AI Innovation Center are candidate venues for SAIN Eindhoven events aimed at engineers from the campus companies, for example talks on compute governance or AI security.",
+      "sources": ["https://www.hightechcampus.com/", "https://www.hightechcampus.com/companies/ai-innovationcenter"]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "_readme": "Manual overrides applied by scripts/build_data.py. tiers: {orgId: 1|2|3} sets the strategic-partner tier for the organisation's SAIN chapter region. chapterNotes: {orgId: text} replaces the collaboration idea. exclude: [orgId] leaves organisations out of the map. coordinates: {orgId: [lng, lat]} fixes a location. extraRelationships: [{source, target, type, descriptions, sources}] adds ties. overrides: {orgId: {field: value}} corrects fields (e.g. city, address) before geocoding. curatedRegions: [region] means tiers in that region come only from 'tiers' (others become 3).",
+  "tiers": {
+    "SAIN-AI-HUB-BRAINPORT": 2,
+    "SAIN-ALGORITHM-AUDIT": 2,
+    "SAIN-AP": 1,
+    "SAIN-ASML": 1,
+    "SAIN-ASSER-INSTITUTE": 2,
+    "SAIN-AVANS": 2,
+    "SAIN-BZ": 2,
+    "SAIN-BZK": 2,
+    "SAIN-CLINGENDAEL": 2,
+    "SAIN-CMHC": 1,
+    "SAIN-COE-AI-FOR-SOCIETY": 2,
+    "SAIN-COE-CYBER-SECURITY": 2,
+    "SAIN-DAISI": 1,
+    "SAIN-DELOITTE": 2,
+    "SAIN-DUTCH-AI-SAFETY-INSTITUTE": 2,
+    "SAIN-EA-DELFT": 2,
+    "SAIN-EA-EINDHOVEN": 1,
+    "SAIN-EAISI": 2,
+    "SAIN-EAIST": 1,
+    "SAIN-ECPAI": 1,
+    "SAIN-ELAW": 2,
+    "SAIN-ELLIS-UNIT-AMSTERDAM": 1,
+    "SAIN-ELLIS-UNIT-DELFT": 1,
+    "SAIN-ELSA-LAB-DEFENCE": 2,
+    "SAIN-EUR": 2,
+    "SAIN-EZK": 1,
+    "SAIN-FONTYS": 1,
+    "SAIN-GC-REAIM": 2,
+    "SAIN-GEWIS": 2,
+    "SAIN-HAAI-CAMPUS": 2,
+    "SAIN-HCSS": 1,
+    "SAIN-HOGESCHOOL-LEIDEN": 2,
+    "SAIN-HR": 2,
+    "SAIN-HSD": 2,
+    "SAIN-HTCE": 2,
+    "SAIN-INHOLLAND": 2,
+    "SAIN-ISGA": 2,
+    "SAIN-JADS": 2,
+    "SAIN-LEIDEN-UNIVERSITY": 1,
+    "SAIN-MONDAI": 2,
+    "SAIN-NEN": 2,
+    "SAIN-NXP": 2,
+    "SAIN-PHILIPS": 2,
+    "SAIN-RATHENAU": 2,
+    "SAIN-TAISI": 2,
+    "SAIN-TCA": 2,
+    "SAIN-THEA": 1,
+    "SAIN-THUAS": 1,
+    "SAIN-TILBURG-UNIVERSITY": 2,
+    "SAIN-TILT": 2,
+    "SAIN-TNO": 1,
+    "SAIN-TU-DELFT": 1,
+    "SAIN-TU-DELFT-DIGITAL-ETHICS-CENTRE": 1,
+    "SAIN-TU-E": 1,
+    "SAIN-UG": 1
+  },
+  "chapterNotes": {
+    "SAIN-ELLIS-UNIT-DELFT": "Approach first: SAIN Amsterdam already works closely with ELLIS Unit Amsterdam, so the same model (seminar access, support for courses, PhD-level supervisors for Project Hub research) can be proposed to the Delft unit. Its 'safe and responsible AI' and robust/adversarial-ML themes match SAIN's technical track, and its members are candidate speakers and supervisors."
+  },
+  "exclude": [
+    "SAIN-ASM"
+  ],
+  "coordinates": {},
+  "extraRelationships": [],
+  "overrides": {
+    "SAIN-SAIN": {
+      "city": "Groningen",
+      "address": "Hereplein 4, 9711 GA Groningen"
+    }
+  },
+  "curatedRegions": [
+    "denhaag-delft",
+    "eindhoven"
+  ]
+}

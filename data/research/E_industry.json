@@ -1,0 +1,1517 @@
+{
+  "agent": "industry",
+  "organizations": [
+    {
+      "name": "ASML Holding N.V.",
+      "shortName": "ASML",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["SEMICONDUCTORS", "COMPUTE_GOVERNANCE", "INTERNATIONAL_GOVERNANCE", "FOUNDATION_MODELS"],
+      "city": "Veldhoven",
+      "address": null,
+      "website": "https://www.asml.com/en",
+      "description": "Veldhoven-based maker of lithography systems and the sole supplier of the EUV scanners needed for leading-edge AI chips, which makes it a central chokepoint in compute governance. Its EUV and advanced DUV immersion exports require Dutch government export licences, and in 2025 it became Mistral AI's largest shareholder through a EUR 1.3bn investment combined with a long-term collaboration agreement on AI in its products.",
+      "aiSafetyRelevance": "high",
+      "founded": 1984,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "EUV and DUV immersion lithography under Dutch export licensing",
+        "EUR 1.3bn investment and collaboration agreement with Mistral AI (2025)",
+        "AI Innovation Center, High Tech Campus Eindhoven (co-founder)"
+      ],
+      "relationships": [
+        {
+          "partner": "Mistral AI",
+          "partnerCountry": "FR",
+          "type": "collaboration",
+          "description": "ASML invested EUR 1.3bn (about 11%) in Mistral AI in September 2025, became its largest shareholder, took a seat on its strategic committee and signed a long-term agreement to use AI models across its product portfolio.",
+          "source": "https://www.dutchnews.nl/2025/09/asml-confirms-e1-3-billion-investment-in-french-ai-firm"
+        },
+        {
+          "partner": "Government of the Netherlands",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Shipments of ASML's EUV and advanced DUV immersion systems require export licences from the Dutch government; since 7 September 2024 this also covers the NXT:1970i and 1980i, previously licensed by the US.",
+          "source": "https://www.asml.com/en/news/press-releases/2024/dutch-governments-updated-export-license-requirement"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder, with Philips, NXP and Signify, of the AI Innovation Center on High Tech Campus Eindhoven.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        }
+      ],
+      "chapterNote": "Brainport's anchor company; a SAIN Eindhoven chapter could invite export-control or public-affairs staff to speak on semiconductor chokepoints and compute governance, and reach the many TU/e students who intern there. The AI Innovation Center it co-founded on High Tech Campus is a possible event venue.",
+      "sources": [
+        "https://www.asml.com/en/news/press-releases/2024/dutch-governments-updated-export-license-requirement",
+        "https://www.dutchnews.nl/2025/09/asml-confirms-e1-3-billion-investment-in-french-ai-firm",
+        "https://www.rusi.org/explore-our-research/publications/commentary/why-netherlands-must-hold-line-asml",
+        "https://hightechcampus.com/companies/ai-innovationcenter"
+      ]
+    },
+    {
+      "name": "NXP Semiconductors N.V.",
+      "shortName": "NXP",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": ["AI_SECURITY", "SEMICONDUCTORS", "AI_ETHICS", "INTERPRETABILITY", "COMPUTE_INFRA"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.nxp.com/applications/technologies/security/trusted-ai-at-the-edge:AI-SECURITY",
+      "description": "Eindhoven-headquartered semiconductor company that makes processors for edge AI. It published an AI ethics framework ('The Morals of Algorithms', 2020), sells security for edge AI against model theft, tampering and adversarial manipulation (including eIQ model watermarking), and co-runs the ICAI AI-FAIR Lab with TU/e on explainable AI for automotive radar.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2006,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "AI-FAIR Lab (with Eindhoven University of Technology)", "category": "Lab" }
+      ],
+      "flagshipProjects": [
+        "The Morals of Algorithms (AI ethics framework, 2020)",
+        "Trusted AI at the Edge",
+        "eIQ Model Watermarking",
+        "AI-FAIR Lab: explainable deep learning for automotive imaging radar"
+      ],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI AI-FAIR Lab on AI for automotive imaging radar, with a project on explainability methods for developers, users and regulators.",
+          "source": "https://icai.ai/lab/ai-fair-lab/"
+        },
+        {
+          "partner": "Charter of Trust",
+          "partnerCountry": "DE",
+          "type": "curated_organisation_relation",
+          "description": "NXP is a partner in the cross-industry Charter of Trust initiative on digital security.",
+          "source": "https://www.nxp.com/company/about-nxp/newsroom/NW-LAUNCHES-AI-ETHICS-INITIATIVE"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder of the AI Innovation Center on High Tech Campus Eindhoven.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        }
+      ],
+      "chapterNote": "Possible speakers on edge-AI security (model theft, watermarking, adversarial inputs) and on its AI ethics framework; the AI-FAIR Lab with TU/e can offer Eindhoven students thesis topics on explainable AI.",
+      "sources": [
+        "https://www.nxp.com/company/about-nxp/newsroom/NW-LAUNCHES-AI-ETHICS-INITIATIVE",
+        "https://www.nxp.com/applications/technologies/security/trusted-ai-at-the-edge:AI-SECURITY",
+        "https://www.nxp.com/design/software/development-software/eiq-ml-development-environment/eiq-model-watermarking-technology:EIQ-WATERM-TECH",
+        "https://icai.ai/lab/ai-fair-lab/",
+        "https://hightechcampus.com/companies/ai-innovationcenter"
+      ]
+    },
+    {
+      "name": "ASM International N.V.",
+      "shortName": "ASM",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["SEMICONDUCTORS", "COMPUTE_GOVERNANCE"],
+      "city": "Almere",
+      "address": null,
+      "website": "https://www.asm.com",
+      "description": "Almere-based supplier of atomic layer deposition and epitaxy equipment used for advanced logic (gate-all-around transistors) and high-performance DRAM that underpin AI chips. Part of its China business is restricted by export controls, so it is a secondary actor in semiconductor and compute governance.",
+      "aiSafetyRelevance": "low",
+      "founded": 1968,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://live.euronext.com/en/products/equities/company-news/2025-10-28-asm-reports-third-quarter-2025-results",
+        "https://asm.com/downloads/232221-annual-interim-reports/annual-report-2023",
+        "https://www.bloomberg.com/news/articles/2023-05-31/asm-sees-impact-from-china-chip-curbs-offset-by-ai-driven-demand"
+      ]
+    },
+    {
+      "name": "Axelera AI",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["COMPUTE_INFRA", "SEMICONDUCTORS", "COMPUTE_GOVERNANCE"],
+      "city": "Eindhoven",
+      "address": "High Tech Campus 5, 5656 AE Eindhoven",
+      "website": "https://axelera.ai",
+      "description": "Developer of AI inference chips (Metis, Europa) headquartered in the AI Innovation Center on High Tech Campus Eindhoven. It received up to EUR 61.6m from the EuroHPC Joint Undertaking and member states under the DARE project to build the Titania chiplet for European HPC and AI factories, which matters for European compute sovereignty.",
+      "aiSafetyRelevance": "low",
+      "founded": 2021,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Titania AI inference chiplet (EuroHPC DARE project)",
+        "Metis AI processing unit",
+        "Europa AI inference card"
+      ],
+      "relationships": [
+        {
+          "partner": "EuroHPC Joint Undertaking",
+          "partnerCountry": "EU",
+          "type": "subsidy_consortium",
+          "description": "Grant of up to EUR 61.6m from EuroHPC JU and member states within the DARE (Digital Autonomy with RISC-V for Europe) project for the Titania chiplet.",
+          "source": "https://www.dutchnews.nl/businesswire/axelera-ai-secures-up-to-e61-6-million-grant-to-develop-scalable-ai-chiplet-for-high-performance-computing/"
+        },
+        {
+          "partner": "Innovation Industries",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Lead investor and the largest investor in Axelera AI's Series A.",
+          "source": "https://axelera.ai/about-us"
+        },
+        {
+          "partner": "Invest-NL",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Listed among Axelera AI's backers, alongside the EIC Fund and imec.xpand.",
+          "source": "https://axelera.ai/about-us"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Axelera AI is headquartered in the AI Innovation Center on High Tech Campus Eindhoven.",
+          "source": "https://www.dutchnews.nl/businesswire/axelera-ai-secures-up-to-e61-6-million-grant-to-develop-scalable-ai-chiplet-for-high-performance-computing/"
+        }
+      ],
+      "chapterNote": "Based in the AI Innovation Center on High Tech Campus Eindhoven; could give a talk on European AI-chip supply and compute sovereignty for a compute-governance reading group and is a likely employer of Eindhoven engineering students.",
+      "sources": [
+        "https://axelera.ai/about-us",
+        "https://www.dutchnews.nl/businesswire/axelera-ai-secures-up-to-e61-6-million-grant-to-develop-scalable-ai-chiplet-for-high-performance-computing/",
+        "https://insidehpc.com/2025/03/axelera-ai-wins-up-to-eurohpc-e61-6m-grant-to-develop-ai-chiplet"
+      ]
+    },
+    {
+      "name": "Nebius Group N.V.",
+      "shortName": "Nebius",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["COMPUTE_INFRA", "COMPUTE_GOVERNANCE", "FOUNDATION_MODELS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://nebius.com/about",
+      "description": "Amsterdam-headquartered, Nasdaq-listed AI cloud company that provides GPU compute, storage and managed inference for training and running AI models. As a large AI-compute provider based in the Netherlands it is relevant to compute governance, and it is the majority shareholder of the AI data and evaluation company Toloka.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": ["Nebius AI Cloud"],
+      "relationships": [
+        {
+          "partner": "Toloka",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Nebius is the majority shareholder of Toloka, which was spun off as an independent company in December 2025.",
+          "source": "https://en.wikipedia.org/wiki/Toloka"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://nebius.com/about",
+        "https://en.wikipedia.org/wiki/Nebius_Group",
+        "https://mtsprout.nl/groei/nebius-cloud-yandex",
+        "https://iamsterdam.com/en/business/amsterdam-based-ai-firm-nebius-group-secures-667m-to-expand-operations"
+      ]
+    },
+    {
+      "name": "Toloka",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "scaleup",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["EVALUATIONS", "AI_SECURITY", "ROBUSTNESS", "FAIRNESS", "FOUNDATION_MODELS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://toloka.ai/ai-safety",
+      "description": "Amsterdam-headquartered AI data company that supplies expert human data for training and evaluating AI models. Its AI safety line offers red teaming, safety and fairness evaluations with a proprietary risk taxonomy, and safety fine-tuning and guardrail data in more than 40 languages.",
+      "aiSafetyRelevance": "high",
+      "founded": 2014,
+      "sizeBand": "unknown",
+      "departments": [
+        { "name": "AI Safety & Red Teaming", "category": "Team" }
+      ],
+      "flagshipProjects": [
+        "AI safety red teaming services",
+        "Safety and fairness evaluations for LLMs and agents"
+      ],
+      "relationships": [
+        {
+          "partner": "Nebius Group N.V.",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Nebius remains Toloka's majority shareholder after Toloka became an independent company in December 2025.",
+          "source": "https://en.wikipedia.org/wiki/Toloka"
+        },
+        {
+          "partner": "Bezos Expeditions",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Led Toloka's May 2025 funding round.",
+          "source": "https://en.wikipedia.org/wiki/Toloka"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://toloka.ai/ai-safety",
+        "https://toloka.ai/responsible-ai",
+        "https://en.wikipedia.org/wiki/Toloka",
+        "https://nebius.com/about"
+      ]
+    },
+    {
+      "name": "SURF",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "cooperative",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["COMPUTE_INFRA", "FOUNDATION_MODELS", "PRIVACY_DATA", "EDUCATION"],
+      "city": "Utrecht",
+      "address": "Moreelsepark 48, 3511 EP Utrecht",
+      "website": "https://www.surf.nl/en",
+      "description": "IT cooperative of Dutch universities, universities of applied sciences, research institutes and university medical centres that runs national compute infrastructure, including the Snellius national supercomputer (hosted in Amsterdam). It co-builds GPT-NL, will manage the hardware of the Dutch AI Factory in Groningen, and assessed the privacy risks of Microsoft 365 Copilot for its members, advising caution in 2025.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1971,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "Snellius national supercomputer", "category": "Programme" }
+      ],
+      "flagshipProjects": [
+        "Snellius national supercomputer",
+        "GPT-NL (co-builder)",
+        "Dutch AI Factory (supercomputer hardware)",
+        "DPIA and advice on Microsoft 365 Copilot (2024-2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "TNO",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "SURF, TNO and NFI jointly build GPT-NL with EUR 13.5m from the Ministry of Economic Affairs via RVO.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        },
+        {
+          "partner": "Netherlands Forensic Institute",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Fellow builder of GPT-NL.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        },
+        {
+          "partner": "Dutch AI Factory",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "SURF manages the supercomputer of the EuroHPC co-funded Dutch AI Factory in Groningen.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/"
+        },
+        {
+          "partner": "SLM Rijk (Strategic Vendor Management of the Dutch central government)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "SURF and SLM Rijk jointly assessed Microsoft 365 Copilot privacy risks (DPIA) and held talks with Microsoft; SURF advised institutions in September 2025 to be cautious.",
+          "source": "https://www.dutchitchannel.nl/news/707520/surf-waarschuwt-voor-privacyrisicos-microsoft-365-copilot"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.surf.nl/en",
+        "https://www.surf.nl/en/services/compute/snellius-the-national-supercomputer",
+        "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/",
+        "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/",
+        "https://www.dutchitchannel.nl/news/707520/surf-waarschuwt-voor-privacyrisicos-microsoft-365-copilot",
+        "https://rdm.vu.nl/topics/snellius.html"
+      ]
+    },
+    {
+      "name": "GPT-NL",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": "TNO",
+      "pillar": "Compute & Infrastructure",
+      "domains": ["FOUNDATION_MODELS", "COMPUTE_INFRA", "PRIVACY_DATA", "AI_GOVERNANCE", "FAIRNESS"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://gpt-nl.nl/",
+      "description": "Dutch-language large language model trained from scratch by TNO, SURF and the Netherlands Forensic Institute with EUR 13.5m from the Ministry of Economic Affairs. It aims to be a transparent, lawful and sovereign model: it uses licensed data (including news archives with remuneration for publishers), removes personal and harmful content, documents data and training choices, publishes its code and releases weights under a controlled licence. First versions are in use with launching customers, with v1 planned for autumn 2026.",
+      "aiSafetyRelevance": "high",
+      "founded": 2023,
+      "sizeBand": "unknown",
+      "departments": [
+        { "name": "Content Board for data providers and rights holders", "category": "Team" }
+      ],
+      "flagshipProjects": [
+        "GPT-NL v1 (autumn 2026)",
+        "News-archive data agreement with NDP Nieuwsmedia and ANP (2025)",
+        "Content Board for data providers"
+      ],
+      "relationships": [
+        {
+          "partner": "TNO",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "TNO builds GPT-NL together with SURF and NFI.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        },
+        {
+          "partner": "SURF",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Co-builder of GPT-NL.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        },
+        {
+          "partner": "Netherlands Forensic Institute",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Co-builder of GPT-NL.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        },
+        {
+          "partner": "Ministry of Economic Affairs",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Funds GPT-NL with EUR 13.5m through the Netherlands Enterprise Agency (RVO).",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        },
+        {
+          "partner": "NDP Nieuwsmedia",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Dutch news publishers' association whose members make archives of over 30 titles available for training, with remuneration on release (July 2025).",
+          "source": "https://www.tno.nl/en/newsroom/2025/07/large-dataset-news-organizations-dutch/"
+        },
+        {
+          "partner": "ANP",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The Dutch news agency joined the news-data initiative for GPT-NL.",
+          "source": "https://www.tno.nl/en/newsroom/2025/07/large-dataset-news-organizations-dutch/"
+        },
+        {
+          "partner": "KB, National Library of the Netherlands",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Feasibility study and cooperation agreement with GPT-NL (2026).",
+          "source": "https://gpt-nl.nl/"
+        },
+        {
+          "partner": "DPG Media",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Feasibility study; DPG Media tests GPT-NL in its newsroom.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        }
+      ],
+      "chapterNote": "Two of its three builders (TNO and NFI) are based in The Hague; the team could give talks to a The Hague/Delft chapter on building a lawful, transparent Dutch LLM and on model governance (Content Board, controlled licence).",
+      "sources": [
+        "https://gpt-nl.nl/",
+        "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/",
+        "https://www.tno.nl/en/newsroom/2025/07/large-dataset-news-organizations-dutch/",
+        "https://www.tno.nl/en/newsroom/2023/11/netherlands-starts-realisation-gpt-nl/",
+        "https://publications.tno.nl/publication/34645720/dNo6mcVV/TNO-2026-R10516.pdf"
+      ]
+    },
+    {
+      "name": "Dutch AI Factory",
+      "shortName": "AI-fabriek Groningen",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Compute & Infrastructure",
+      "domains": ["COMPUTE_INFRA", "FOUNDATION_MODELS", "AI_GOVERNANCE", "ROBUSTNESS"],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/",
+      "description": "National AI supercomputing facility and expertise centre being set up in Groningen, co-funded by EuroHPC, the Nij Begun programme and three ministries, and led by the Dutch AI Factory Foundation with SURF (hardware), TNO (expertise centre including trustworthy AI), AIC4NL and Samenwerking Noord. It will develop frameworks, tools and guidelines aligned with European regulation and study how generative AI can work reliably in high-stakes settings; the supercomputer is due to run by January 2027 at the latest.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2025,
+      "sizeBand": "unknown",
+      "departments": [
+        { "name": "AI Factory Expertise Centre (TNO)", "category": "Centre" }
+      ],
+      "flagshipProjects": [
+        "Dutch AI Factory supercomputer (Groningen)",
+        "AI Factory Expertise Centre"
+      ],
+      "relationships": [
+        {
+          "partner": "SURF",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner managing the supercomputer.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/"
+        },
+        {
+          "partner": "TNO",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner acting as Expertise Centre, including support on trustworthy AI, compliance and security.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/"
+        },
+        {
+          "partner": "Netherlands AI Coalition (AIC4NL)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner orchestrating the Dutch AI ecosystem.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/"
+        },
+        {
+          "partner": "Samenwerking Noord",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Consortium partner providing regional anchoring.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/"
+        },
+        {
+          "partner": "EuroHPC Joint Undertaking",
+          "partnerCountry": "EU",
+          "type": "subsidy_consortium",
+          "description": "Co-funds the AI Factory; half of the supercomputer time goes to EuroHPC calls.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/"
+        },
+        {
+          "partner": "University of Groningen",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The University of Groningen and UMCG backed the Groningen bid and offer expertise to the factory.",
+          "source": "https://www.rug.nl/about-ug/latest-news/news/archief2025/nieuwsberichten/1104-aifabriek?lang=en"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.tno.nl/en/digital/artificial-intelligence/ai-factory/",
+        "https://www.rug.nl/about-ug/latest-news/news/archief2025/nieuwsberichten/1104-aifabriek?lang=en",
+        "https://www.techzine.eu/news/infrastructure/144429/the-netherlands-first-ai-factory-will-be-located-in-a-eurofiber-data-center/"
+      ]
+    },
+    {
+      "name": "Qualcomm AI Research",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "Qualcomm Technologies, Inc.",
+      "pillar": "Trustworthy & Robust AI",
+      "domains": ["ROBUSTNESS", "PRIVACY_DATA", "FOUNDATION_MODELS", "EVALUATIONS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.qualcomm.com/research/artificial-intelligence/ai-research",
+      "description": "Qualcomm's AI research organisation has a large lab in Amsterdam working on efficient, on-device and generative AI, and co-runs the ICAI QUVA Lab with the University of Amsterdam. Its safety relevance is mostly indirect: privacy-preserving on-device learning, and the parent company's contribution to MLCommons' AI Risk and Reliability work behind the AILuminate safety benchmark.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        { "name": "QUVA Lab (with University of Amsterdam)", "category": "Lab" }
+      ],
+      "flagshipProjects": ["QUVA Lab (ICAI)"],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI QUVA Lab on deep vision, adaptive foundation models and efficient hardware-aware machine learning.",
+          "source": "https://icai.ai/lab/quva-lab/"
+        },
+        {
+          "partner": "MLCommons",
+          "partnerCountry": "US",
+          "type": "curated_organisation_relation",
+          "description": "Qualcomm is a founding member of MLCommons and contributed to its AI Risk and Reliability working group and the AILuminate safety benchmark.",
+          "source": "https://www.qualcomm.com/news/onq/2024/12/why-smaller-more-accurate-genai-models-put-safety-front-and-center"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://icai.ai/lab/quva-lab/",
+        "https://www.qualcomm.com/research/artificial-intelligence/ai-research",
+        "https://www.qualcomm.com/artificial-intelligence/responsible-ai",
+        "https://www.qualcomm.com/news/onq/2024/12/why-smaller-more-accurate-genai-models-put-safety-front-and-center"
+      ]
+    },
+    {
+      "name": "Robert Bosch GmbH",
+      "shortName": "Bosch",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Trustworthy & Robust AI",
+      "domains": ["ROBUSTNESS", "HUMAN_AI_INTERACTION"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://icai.ai/lab/delta-lab/",
+      "description": "German technology group that has funded the Delta Lab with the University of Amsterdam since 2017 (Delta Lab 2 from 2022), working with its Bosch Center for Artificial Intelligence. The ICAI lab researches uncertainty quantification under distribution shift, learning to defer decisions to human experts, outlier detection and causal discovery for safer perception systems.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1886,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "Delta Lab (with University of Amsterdam)", "category": "Lab" },
+        { "name": "Bosch Center for Artificial Intelligence", "category": "Centre" }
+      ],
+      "flagshipProjects": [
+        "Delta Lab 2 (ICAI)",
+        "Learning-to-defer under distribution shift",
+        "Structured uncertainty quantification in computer vision"
+      ],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI Delta Lab at Lab42, Amsterdam Science Park, on robust, trustworthy perception, uncertainty and generative/causal models.",
+          "source": "https://icai.ai/lab/delta-lab/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://icai.ai/lab/delta-lab/",
+        "https://bosch-presse.de/pressportal/de/en/artificial-intelligence-bosch-and-university-of-amsterdam-to-cooperate-closely-98944.html",
+        "https://www.uva.nl/en/content/news/news/2022/03/uva-and-bosch-extend-collaboration-with-new-research-lab.html"
+      ]
+    },
+    {
+      "name": "Royal Philips",
+      "shortName": "Philips",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Trustworthy & Robust AI",
+      "domains": ["HEALTH_AI", "HUMAN_AI_INTERACTION", "FAIRNESS", "INTERPRETABILITY", "AI_ETHICS"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.philips.com/a-w/about/artificial-intelligence/philips-ai-principles.html",
+      "description": "Health-technology company (head office Amsterdam, research in Eindhoven) whose published AI principles cover human oversight, safety, fairness, transparency, security and privacy of AI in healthcare. It co-runs the ICAI e/MTIC AI-Lab with TU/e and Eindhoven-area hospitals, including a project on interpretable AI for cardiac care, and co-founded the AI Innovation Center on High Tech Campus Eindhoven.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1891,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "e/MTIC AI-Lab (with TU/e, Catharina Hospital, Maxima MC and Kempenhaeghe)", "category": "Lab" }
+      ],
+      "flagshipProjects": [
+        "Philips AI principles",
+        "e/MTIC AI-Lab (ICAI)",
+        "ACACIA: interpretable AI for cardiac care"
+      ],
+      "relationships": [
+        {
+          "partner": "Eindhoven University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI e/MTIC AI-Lab with TU/e, Catharina Hospital, Maxima Medical Center and Kempenhaeghe on hospital and home-based AI care.",
+          "source": "https://icai.ai/lab/e-mtic-ai-lab/"
+        },
+        {
+          "partner": "High Tech Campus Eindhoven",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Co-founder of the AI Innovation Center on High Tech Campus Eindhoven.",
+          "source": "https://hightechcampus.com/companies/ai-innovationcenter"
+        }
+      ],
+      "chapterNote": "Its Eindhoven research teams and the e/MTIC AI-Lab with TU/e could supply speakers and thesis projects on human oversight and safety of clinical AI; the AI Innovation Center it co-founded on High Tech Campus is a possible venue.",
+      "sources": [
+        "https://www.philips.com/a-w/about/artificial-intelligence/philips-ai-principles.html",
+        "https://www.philips.com/a-w/about/news/archive/blogs/innovation-matters/2020/20200121-five-guiding-principles-for-responsible-use-of-ai-in-healthcare-and-healthy-living.html",
+        "https://icai.ai/lab/e-mtic-ai-lab/",
+        "https://hightechcampus.com/companies/ai-innovationcenter"
+      ]
+    },
+    {
+      "name": "KPN",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["AI_ETHICS", "PRIVACY_DATA", "INTERPRETABILITY", "AI_ACT", "HUMAN_AI_INTERACTION"],
+      "city": "Rotterdam",
+      "address": "Wilhelminakade 123, 3072 AP Rotterdam",
+      "website": "https://www.kpn.com/zakelijk/blog/verantwoord-werken-met-ai-dit-is-ons-responsible-ai-framework.htm",
+      "description": "Dutch telecom operator with a published responsible-AI framework and a signature under the EU AI Pact. It co-funds the KPN Responsible AI Labs with JADS and HU University of Applied Sciences Utrecht in Den Bosch and Tilburg (transparent models, legal explanation duties, privacy by design) and is a partner in the ICAI LATTICE Lab, which includes work on detecting and preventing unsafe dialogue interactions.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "KPN Responsible AI Lab - Den Bosch", "category": "Lab" },
+        { "name": "KPN Responsible AI Lab - Tilburg", "category": "Lab" }
+      ],
+      "flagshipProjects": [
+        "KPN Responsible AI Labs (ICAI)",
+        "KPN Responsible AI framework",
+        "LATTICE Lab (ICAI) on Dutch conversational AI"
+      ],
+      "relationships": [
+        {
+          "partner": "Jheronimus Academy of Data Science",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint KPN Responsible AI Labs in Den Bosch and Tilburg on transparent, privacy-aware AI.",
+          "source": "https://icai.ai/lab/kpn-responsible-ai-lab/"
+        },
+        {
+          "partner": "HU University of Applied Sciences Utrecht",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Partner in the KPN Responsible AI Labs.",
+          "source": "https://icai.ai/lab/kpn-responsible-ai-lab-tilburg/"
+        },
+        {
+          "partner": "Leiden University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Both are partners in the ICAI LATTICE Lab on Dutch conversational AI, which includes a project on detecting and preventing unsafe dialogue interactions.",
+          "source": "https://icai.ai/lab/lattice-lab/"
+        },
+        {
+          "partner": "European Commission",
+          "partnerCountry": "EU",
+          "type": "curated_organisation_relation",
+          "description": "KPN has signed the EU AI Pact.",
+          "source": "https://www.overons.kpn/downloads/Verantwoord-AI-Gebruik-bij-KPN.pdf"
+        }
+      ],
+      "chapterNote": "Rotterdam head office is a possible venue or sponsor for a The Hague/Rotterdam chapter, and the Responsible AI Labs at JADS Den Bosch and Tilburg offer thesis projects on transparency and privacy-preserving AI for Brabant students.",
+      "sources": [
+        "https://icai.ai/lab/kpn-responsible-ai-lab/",
+        "https://icai.ai/lab/kpn-responsible-ai-lab-tilburg/",
+        "https://icai.ai/lab/lattice-lab/",
+        "https://www.overons.kpn/downloads/Verantwoord-AI-Gebruik-bij-KPN.pdf",
+        "https://www.kpn.com/algemeen/over-kpn"
+      ]
+    },
+    {
+      "name": "Deloitte Netherlands",
+      "shortName": "Deloitte",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "AI_ACT", "AI_GOVERNANCE", "FAIRNESS", "ROBUSTNESS", "AI_SECURITY"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.deloitte.com/nl/nl/services/audit-assurance/services/algorithm-ai-assurance.html",
+      "description": "Audit and advisory firm whose Dutch Trustworthy AI and AI Assurance teams provide independent assurance on AI systems, audit readiness (ISO 42001, AI Act, Digital Services Act) and technical model review including adversarial stress tests. It co-funds the ICAI SAFEGUARD Lab with JADS/Tilburg University in Den Bosch and Tilburg on trustworthy AI-enabled auditing (bias, explainability, robustness, security).",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "AI Assurance", "category": "Team" },
+        { "name": "Trustworthy AI", "category": "Team" },
+        { "name": "SAFEGUARD Lab (with JADS / Tilburg University)", "category": "Lab" }
+      ],
+      "flagshipProjects": [
+        "AI Assurance",
+        "Trustworthy AI framework",
+        "SAFEGUARD Lab (ICAI)"
+      ],
+      "relationships": [
+        {
+          "partner": "Tilburg University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI SAFEGUARD Lab with the Jheronimus Academy of Data Science (Tilburg University) on trustworthy AI-enabled auditing.",
+          "source": "https://icai.ai/lab/safeguard-lab/"
+        }
+      ],
+      "chapterNote": "Its SAFEGUARD Lab at JADS Den Bosch offers research and thesis work on auditing AI for bias, robustness and security; Deloitte's AI-assurance practitioners could speak at Eindhoven/Brabant or Rotterdam chapter events.",
+      "sources": [
+        "https://www.deloitte.com/nl/nl/services/audit-assurance/services/algorithm-ai-assurance.html",
+        "https://www.deloitte.com/nl/nl/services/consulting-risk/services/trustworthy-artificial-intelligence.html",
+        "https://icai.ai/lab/safeguard-lab/",
+        "https://icai.ai/lab/safeguard-lab-tilburg/"
+      ]
+    },
+    {
+      "name": "KPMG Netherlands",
+      "shortName": "KPMG",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "AI_ACT", "AI_GOVERNANCE", "PUBLIC_SECTOR_ALGORITHMS"],
+      "city": "Amstelveen",
+      "address": null,
+      "website": "https://kpmg.com/nl/nl/home/services/advisory/trusted-enterprise/responsible-ai/ai-assurance.html",
+      "description": "Audit and advisory firm that launched an AI Assurance service in September 2025 for independent checks of AI systems, algorithms and data analyses against its Trusted AI framework, the AI Act, ISO 42001 and the NIST AI RMF. It also publishes a survey of Dutch public trust in algorithms and AI, and developed an AI framework for the City of Amsterdam in 2019.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "Responsible AI / AI Assurance", "category": "Team" }
+      ],
+      "flagshipProjects": [
+        "AI Assurance (2025)",
+        "Algoritme Vertrouwensmonitor (public trust survey)",
+        "AI framework for the City of Amsterdam (2019)"
+      ],
+      "relationships": [
+        {
+          "partner": "City of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "KPMG developed an AI framework for the City of Amsterdam's responsible use of algorithms in 2019.",
+          "source": "https://kpmg.com/nl/nl/home/media/press-releases/2025/09/kpmg-start-met-onafhankelijke-controles-van-ai-systemen.html"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://kpmg.com/nl/nl/home/media/press-releases/2025/09/kpmg-start-met-onafhankelijke-controles-van-ai-systemen.html",
+        "https://kpmg.com/nl/nl/home/services/advisory/trusted-enterprise/responsible-ai/ai-assurance.html",
+        "https://www.accountant.nl/nieuws/2025/9/ook-kpmg-gaat-assurance-geven-bij-ai-systemen/",
+        "https://assets.kpmg.com/content/dam/kpmg/nl/pdf/2025/services/Algoritme_Vertrouwensmonitor_KPMG_2024.pdf"
+      ]
+    },
+    {
+      "name": "PwC Netherlands",
+      "shortName": "PwC",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "AI_ACT", "AI_GOVERNANCE", "PUBLIC_SECTOR_ALGORITHMS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.pwc.nl/nl/dienstverlening/artificial-intelligence/responsible-ai.html",
+      "description": "Audit and advisory firm that launched 'Assurance for AI' in September 2025, ranging from maturity and readiness assessments to full testing of AI applications against the AI Act, ISO 42001 and sector rules. Its Responsible AI team also supports AI Act risk classification and has built an AI Act risk framework for a Dutch ministry.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "Responsible AI", "category": "Team" }
+      ],
+      "flagshipProjects": [
+        "Assurance for AI (2025)",
+        "Responsible AI and EU AI Act services"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.accountant.nl/nieuws/2025/9/pwc-gaat-assurance-bieden-bij-kunstmatige-intelligentie/",
+        "https://www.pwc.nl/nl/perscentrum/assurance-for-ai-voor-betrouwbare-kunstmatige-intelligentie.html",
+        "https://www.pwc.nl/nl/dienstverlening/artificial-intelligence/responsible-ai.html",
+        "https://www.pwc.nl/nl/dienstverlening/artificial-intelligence/case-studies.html"
+      ]
+    },
+    {
+      "name": "EY Netherlands",
+      "shortName": "EY",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["AI_ACT", "AI_GOVERNANCE", "STANDARDS_AUDITING"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.ey.com/nl_nl/services/ai/responsible-ai",
+      "description": "Audit and advisory firm with a Responsible AI practice in the Netherlands built on a nine-principle framework, offering an EU AI Act Maturity Assessment and AI-literacy guidance. Its Dutch pages do not describe a formal AI assurance product.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "Responsible AI", "category": "Team" }
+      ],
+      "flagshipProjects": [
+        "EY Responsible AI framework",
+        "EU AI Act Maturity Assessment"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.ey.com/nl_nl/services/ai/responsible-ai",
+        "https://www.ey.com/nl_nl/services/ai/eu-ai-act-maturity-assessment"
+      ]
+    },
+    {
+      "name": "Kiwa",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "AI_ACT", "AI_GOVERNANCE"],
+      "city": "Rijswijk",
+      "address": "Sir Winston Churchilllaan 273, 2288 EA Rijswijk",
+      "website": "https://www.kiwa.com/nl/nl/diensten/certificering/iso-42001/",
+      "description": "Rijswijk-headquartered testing, inspection and certification group that certifies organisations in the Netherlands against ISO/IEC 42001, the standard for AI management systems, helping them demonstrate responsible AI use and prepare for AI Act compliance.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1948,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": ["ISO/IEC 42001 AI management system certification"],
+      "relationships": [
+        {
+          "partner": "Hague Security Delta",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Kiwa Nederland is a network partner of Security Delta (HSD).",
+          "source": "https://securitydelta.nl/partners/overview-partners/kiwa"
+        }
+      ],
+      "chapterNote": "A Rijswijk-based certification body; a The Hague/Delft chapter could invite its ISO 42001 auditors to explain AI management-system certification and AI Act conformity, and reach it through the Hague Security Delta network.",
+      "sources": [
+        "https://www.kiwa.com/nl/nl/diensten/certificering/iso-42001/",
+        "https://securitydelta.nl/partners/overview-partners/kiwa"
+      ]
+    },
+    {
+      "name": "Royal Netherlands Standardization Institute",
+      "shortName": "NEN",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "AI_ACT", "AI_GOVERNANCE", "HEALTH_AI", "HUMAN_RIGHTS"],
+      "city": "Delft",
+      "address": "Vlinderweg 6, 2623 AX Delft",
+      "website": "https://www.nen.nl/",
+      "description": "Delft-based, not-for-profit national standards body that hosts the Dutch standards committee on Artificial Intelligence & Big Data, through which Dutch experts shape ISO/IEC and CEN-CENELEC AI standards, including the harmonised standards for the AI Act. It also runs a 'Platform AI' sounding board and committee working groups on AI in healthcare and on ethics and fundamental rights.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        { "name": "Normcommissie Artificial Intelligence & Big Data", "category": "Team" },
+        { "name": "Platform AI", "category": "Programme" }
+      ],
+      "flagshipProjects": [
+        "Dutch mirror committee for ISO/IEC and CEN-CENELEC JTC 21 AI standards",
+        "AI Act harmonised standards (e.g. EN 18286 on AI quality management)",
+        "Dutch technical agreement (NTA) on ISO/IEC 42001 (in development)"
+      ],
+      "relationships": [
+        {
+          "partner": "CEN-CENELEC Joint Technical Committee 21 'Artificial Intelligence'",
+          "partnerCountry": "EU",
+          "type": "curated_organisation_relation",
+          "description": "As the Dutch national standards body, NEN channels Dutch participation in the European AI standards that support the AI Act.",
+          "source": "https://www.telecompaper.com/nieuws/nen-wil-nl-invloed-op-normen-ai-big-data-vergroten--1307577"
+        },
+        {
+          "partner": "ISO/IEC JTC 1/SC 42 Artificial Intelligence",
+          "partnerCountry": "CH",
+          "type": "curated_organisation_relation",
+          "description": "NEN's AI committee was set up to give the Netherlands a voice in the ISO/IEC AI standards.",
+          "source": "https://computable.nl/2018/12/17/iso-norm-voor-ai-en-big-data-op-komst"
+        }
+      ],
+      "chapterNote": "Delft-based; students and researchers can follow or join the AI & Big Data committee or its Platform AI, and NEN is a natural partner for a session on AI Act harmonised standards, possibly hosted in Delft.",
+      "sources": [
+        "https://www.nen.nl/",
+        "https://computable.nl/2018/12/17/iso-norm-voor-ai-en-big-data-op-komst",
+        "https://www.telecompaper.com/nieuws/nen-wil-nl-invloed-op-normen-ai-big-data-vergroten--1307577",
+        "https://www.telecompaper.com/news/nen-komt-met-klankbordgroep-platform-ai--1364521",
+        "https://www.computable.nl/2025/05/07/iso-42001-veelbelovend-als-standaard-voor-verantwoorde-ai",
+        "https://digital-strategy.ec.europa.eu/en/faqs/understanding-standardisation-ai-act"
+      ]
+    },
+    {
+      "name": "Bureau Veritas Cybersecurity",
+      "shortName": "Secura",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "Bureau Veritas",
+      "pillar": "AI Security & Defence",
+      "domains": ["AI_SECURITY", "CYBERSECURITY", "EVALUATIONS"],
+      "city": "Amsterdam",
+      "address": "Herikerbergweg 15, 1101 CN Amsterdam",
+      "website": "https://cybersecurity.bureauveritas.com/services/information-technology/vapt/ai-pentesting",
+      "description": "Dutch cybersecurity firm, formerly Secura and part of Bureau Veritas since 2021, with offices in Amsterdam and Eindhoven. It offers AI pentesting of LLM-based applications using the OWASP Top 10 for LLM and GenAI applications, looking for risks such as manipulated chatbots and leakage of sensitive information.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "51-250",
+      "departments": [
+        { "name": "AI Pentesting", "category": "Team" }
+      ],
+      "flagshipProjects": ["AI pentesting of LLM applications (OWASP Top 10 for LLM)"],
+      "relationships": [
+        {
+          "partner": "Bureau Veritas",
+          "partnerCountry": "FR",
+          "type": "curated_organisation_relation",
+          "description": "Bureau Veritas took a majority stake in Secura in 2021; the unit now trades as Bureau Veritas Cybersecurity.",
+          "source": "https://group.bureauveritas.com/newsroom/bureau-veritas-expands-cybersecurity-offer-secura"
+        },
+        {
+          "partner": "Cyberveilig Nederland",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Member of the Dutch cybersecurity industry association.",
+          "source": "https://cybersecurity.bureauveritas.com/news-event/secura-joins-cyberveilig-nederland"
+        }
+      ],
+      "chapterNote": "Has an Eindhoven office; its AI pentesters could run a hands-on LLM security workshop for an Eindhoven chapter or offer internships to TU/e students.",
+      "sources": [
+        "https://cybersecurity.bureauveritas.com/services/information-technology/vapt/ai-pentesting",
+        "https://cybersecurity.bureauveritas.com/services/information-technology/pentesting-services/pentesting-of-ai",
+        "https://www.secura.com/uploads/factsheets/Secura-Corporate-Brochure-EN.pdf",
+        "https://group.bureauveritas.com/newsroom/bureau-veritas-expands-cybersecurity-offer-secura",
+        "https://secura.com/contact"
+      ]
+    },
+    {
+      "name": "Fox-IT",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": "NCC Group",
+      "pillar": "AI Security & Defence",
+      "domains": ["AI_SECURITY", "CYBERSECURITY"],
+      "city": "Rijswijk",
+      "address": null,
+      "website": "https://www.fox-it.com/solutions/securing-ai/",
+      "description": "Dutch cybersecurity company, part of NCC Group, headquartered in Rijswijk since January 2026 (previously Delft). Through NCC Group it offers AI security assessments and AI/ML red teaming, and it publishes NCC research such as a whitepaper on practical attacks against machine-learning systems.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Securing AI: AI security assessments and testing",
+        "Practical Attacks on Machine Learning Systems (NCC Group whitepaper, 2022)"
+      ],
+      "relationships": [
+        {
+          "partner": "NCC Group",
+          "partnerCountry": "GB",
+          "type": "curated_organisation_relation",
+          "description": "Fox-IT is part of NCC Group, whose AI security research and services it offers in the Netherlands.",
+          "source": "https://www.nccgroup.com/newsroom/mayor-huri-sahin-officially-opens-fox-it-s-new-rijswijk-office-at-ribbon-cutting-event/"
+        }
+      ],
+      "chapterNote": "Rijswijk-based (moved from Delft in 2026); a The Hague/Delft chapter could invite its security researchers to speak on attacks against ML systems and look for internships for TU Delft students.",
+      "sources": [
+        "https://www.fox-it.com/solutions/securing-ai/",
+        "https://www.fox-it.com/nl/whitepaper-practical-attacks-on-machine-learning-systems/",
+        "https://www.nccgroup.com/newsroom/mayor-huri-sahin-officially-opens-fox-it-s-new-rijswijk-office-at-ribbon-cutting-event/",
+        "https://www.nccgroup.com/campaign/build-cyber-resilience-in-the-age-of-artificial-intelligence-ai/"
+      ]
+    },
+    {
+      "name": "LangWatch",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["EVALUATIONS", "AI_SECURITY", "ROBUSTNESS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://langwatch.ai/",
+      "description": "Amsterdam-based startup offering an open-source platform for evaluating, monitoring and simulation-testing LLM agents. In April 2026 it released an open-source red-teaming framework (Scenario) that runs multi-turn escalation attacks against AI applications to expose safety and security gaps.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2023,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [
+        "LangWatch Scenario (open-source agent testing and red teaming)",
+        "LangWatch LLM evaluation platform"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://langwatch.ai/",
+        "https://securitybrief.co.uk/story/langwatch-launches-open-source-tool-for-ai-red-teaming",
+        "https://linkedin.com/company/langwatch"
+      ]
+    },
+    {
+      "name": "Deeploy",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "INTERPRETABILITY", "AI_ACT", "AI_GOVERNANCE", "FAIRNESS"],
+      "city": "Utrecht",
+      "address": "Oudegracht 91A, 3511 AD Utrecht",
+      "website": "https://deeploy.ai/",
+      "description": "Startup building a runtime AI governance platform that registers, monitors and controls AI models and agents, with explainability, guardrails, audit trails and preconfigured EU AI Act, ISO 42001 and NIST frameworks. It is an EU AI Pact signatory and coordinates the EIC Accelerator project FIRST MLOPS (2025-2027) on real-time risk management and explainability.",
+      "aiSafetyRelevance": "high",
+      "founded": 2020,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [
+        "Deeploy AI governance platform",
+        "FIRST MLOPS (EIC Accelerator, 2025-2027)"
+      ],
+      "relationships": [
+        {
+          "partner": "European Innovation Council",
+          "partnerCountry": "EU",
+          "type": "subsidy_consortium",
+          "description": "EIC Accelerator grant (EUR 2.49m) for the FIRST MLOPS project, coordinated by Deeploy.",
+          "source": "https://cordis.europa.eu/project/id/101216662"
+        },
+        {
+          "partner": "bunq",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Deeploy's explainable transaction monitoring for anti-money-laundering at bunq is documented as a UK government AI assurance case study.",
+          "source": "https://gov.uk/ai-assurance-techniques/deeploy-ensuring-transparency-and-good-governance-in-anti-money-laundering-and-other-high-risk-applications"
+        },
+        {
+          "partner": "European Commission",
+          "partnerCountry": "EU",
+          "type": "curated_organisation_relation",
+          "description": "Deeploy is a signatory of the EU AI Pact.",
+          "source": "https://deeploy.ai/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://deeploy.ai/",
+        "https://cordis.europa.eu/project/id/101216662",
+        "https://oecd.ai/en/catalogue/tools/deeploy",
+        "https://gov.uk/ai-assurance-techniques/deeploy-ensuring-transparency-and-good-governance-in-anti-money-laundering-and-other-high-risk-applications"
+      ]
+    },
+    {
+      "name": "Orq.ai",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["EVALUATIONS", "AI_ACT", "FOUNDATION_MODELS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://orq.ai/",
+      "description": "Amsterdam-based startup (founded 2022) whose platform for LLM applications and agents includes evaluators, guardrails, observability and governance features, positioned to help enterprises with data residency and EU AI Act obligations.",
+      "aiSafetyRelevance": "low",
+      "founded": 2022,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": ["Orq.ai evaluators and guardrails"],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://tech.eu/2025/12/03/orqai-lands-eur5m-seed-to-close-the-ai-production-gap-for-enterprises/",
+        "https://orq.ai/platform/evaluate",
+        "https://orq.ai/eu-ai-act"
+      ]
+    },
+    {
+      "name": "Councyl",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Alignment & Interpretability",
+      "domains": ["INTERPRETABILITY", "PUBLIC_SECTOR_ALGORITHMS", "HUMAN_AI_INTERACTION", "AI_ETHICS"],
+      "city": "The Hague",
+      "address": "Waldorpstraat 5, 2521 CA The Hague",
+      "website": "https://www.councyl.ai/",
+      "description": "TU Delft spin-off based in The Hague that turns expert judgement into transparent, explainable decision models using choice experiments instead of black-box machine learning. Its decision support is aimed at settings such as hospitals, mortgage providers and social-benefits bodies, keeping human judgement central.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": ["Behavioral AI Technology (BAIT) transparent decision models"],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "Spin-off of TU Delft choice-modelling research; Delft Enterprises (TU Delft's holding) invested in the company.",
+          "source": "https://www.tudelft.nl/en/innovatie-impact/home-of-innovation/special/smart-software-assistant-knows-what-your-colleagues-would-do"
+        }
+      ],
+      "chapterNote": "A small The Hague firm rooted in TU Delft research; could provide a talk, case study or thesis topics on explainable decision support for government agencies.",
+      "sources": [
+        "https://www.councyl.ai/",
+        "https://www.tudelft.nl/en/innovatie-impact/home-of-innovation/special/smart-software-assistant-knows-what-your-colleagues-would-do",
+        "https://www.tudelft.nl/en/2020/tbm/two-tpm-spin-off-companies-receive-nwo-take-off-funding"
+      ]
+    },
+    {
+      "name": "Privacy Company",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": ["PRIVACY_DATA", "AI_ACT", "PUBLIC_SECTOR_ALGORITHMS", "AI_GOVERNANCE"],
+      "city": "The Hague",
+      "address": "Maanweg 174, 2516 AB The Hague",
+      "website": "https://www.privacycompany.eu/",
+      "description": "The Hague-based privacy consultancy that carried out the Dutch central government's data protection impact assessment of Microsoft 365 Copilot (published December 2024; four high and six low risks, including inaccurate personal data in generated answers). It also offers training on algorithms, the AI Act and the GDPR.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "DPIA of Microsoft 365 Copilot for SLM Rijk (2024)",
+        "Training: Algorithms, the AI Act & GDPR"
+      ],
+      "relationships": [
+        {
+          "partner": "SLM Rijk (Strategic Vendor Management of the Dutch central government)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Carried out the DPIA on Microsoft 365 Copilot commissioned by SLM Rijk.",
+          "source": "https://privacy-web.nl/en/nieuws/privacy-risicos-voor-microsoft-copilot-in-kaart"
+        }
+      ],
+      "chapterNote": "Could give a governance-track talk to a The Hague chapter on how generative-AI tools are assessed for government use (DPIA of Copilot) and on AI Act obligations.",
+      "sources": [
+        "https://www.privacycompany.eu/",
+        "https://privacy-web.nl/en/nieuws/privacy-risicos-voor-microsoft-copilot-in-kaart",
+        "https://www.binnenlandsbestuur.nl/digitaal/openbare-orde-en-veiligheid/inzet-copilot-levert-privacyrisico-s-op"
+      ]
+    },
+    {
+      "name": "Datenna",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": ["COMPUTE_GOVERNANCE", "INTERNATIONAL_GOVERNANCE", "SEMICONDUCTORS"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.datenna.com/",
+      "description": "Eindhoven-based company providing AI-supported open-source intelligence on Chinese companies, state links, patents and procurement to export-control officers, investment screeners and defence users. Its export-control and technology-transfer screening tools are relevant to semiconductor and compute governance.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Export-control entity intelligence",
+        "Knowledge security and technology-transfer screening"
+      ],
+      "relationships": [],
+      "chapterNote": "Could supply case material or a speaker on open-source intelligence for export control and technology-transfer screening, a practical angle for compute-governance sessions in Eindhoven.",
+      "sources": [
+        "https://www.datenna.com/",
+        "https://www.scmp.com/news/china/diplomacy/article/3257108/dutch-software-company-could-shape-eu-china-relations-decades",
+        "https://www.linkedin.com/company/datenna"
+      ]
+    },
+    {
+      "name": "Robeco",
+      "shortName": null,
+      "actorGroup": "Finance",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["AI_ETHICS", "HUMAN_RIGHTS", "AI_GOVERNANCE", "DISINFORMATION"],
+      "city": "Rotterdam",
+      "address": "Weena 850, 3014 DA Rotterdam",
+      "website": "https://www.robeco.com/en-uk/insights/2026/01/new-engagement-themes-for-2026-to-cover-climate-and-ai",
+      "description": "Rotterdam-headquartered asset manager whose active-ownership team engaged ten technology companies from 2019 to 2022 on responsible AI principles, governance and human-rights impacts. In 2026 it started a new engagement theme on the responsible use of AI covering software and microchip-hardware companies (energy use, misinformation and content moderation).",
+      "aiSafetyRelevance": "medium",
+      "founded": 1929,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "Active Ownership team", "category": "Team" }
+      ],
+      "flagshipProjects": [
+        "Responsible AI engagement programme (2019-2022)",
+        "Responsible use of AI engagement theme (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "A Rotterdam asset manager; its stewardship team could speak to a The Hague/Rotterdam chapter about investor engagement as a lever for AI governance.",
+      "sources": [
+        "https://www.robeco.com/en-uk/insights/2023/02/mitigating-the-risks-of-artificial-intelligence",
+        "https://www.robeco.com/en-uk/insights/2026/01/new-engagement-themes-for-2026-to-cover-climate-and-ai",
+        "https://www.robeco.com/en-us/insights/2021/01/si-opener-companies-should-not-ignore-the-challenges-of-ai",
+        "https://www.robeco.com/en-uk/about-us/contact/europe"
+      ]
+    },
+    {
+      "name": "DPG Media",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["AI_ETHICS", "INTERPRETABILITY", "DISINFORMATION", "FOUNDATION_MODELS"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://icai.ai/lab/rem-lab-den-bosch/",
+      "description": "Media company that co-funds the ICAI REM Lab on responsible media with JADS and the University of Amsterdam (transparency and explainability of news recommenders, trustworthy automated news). With Utrecht University's Data School it is developing an ethics decision aid for data and AI projects in media, and it is a data partner of GPT-NL.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "REM Lab (with JADS and University of Amsterdam)", "category": "Lab" }
+      ],
+      "flagshipProjects": [
+        "REM Lab (ICAI)",
+        "DEDA for Media (Data Ethics Decision Aid)",
+        "GPT-NL data partnership and newsroom test"
+      ],
+      "relationships": [
+        {
+          "partner": "Jheronimus Academy of Data Science",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI REM Lab (Den Bosch and Amsterdam) with JADS and the University of Amsterdam on responsible media.",
+          "source": "https://icai.ai/lab/rem-lab-den-bosch/"
+        },
+        {
+          "partner": "Utrecht University",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "DPG Media and Utrecht University's Data School are developing DEDA for Media, an ethics decision aid for data and AI projects.",
+          "source": "https://cdh.uu.nl/2025/06/02/dpg-media-and-utrecht-universitys-data-school-develop-tool-to-support-ethical-use-of-data-and-ai-in-the-media-sector/"
+        },
+        {
+          "partner": "GPT-NL",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Feasibility study with GPT-NL; DPG Media tests the model in its newsroom and, as an NDP Nieuwsmedia member, contributes archive data.",
+          "source": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/"
+        }
+      ],
+      "chapterNote": "The REM Lab at JADS in Den Bosch researches transparency of news recommenders; it could co-host a Brabant session on AI and media integrity or offer thesis topics.",
+      "sources": [
+        "https://icai.ai/lab/rem-lab-den-bosch/",
+        "https://cdh.uu.nl/2025/06/02/dpg-media-and-utrecht-universitys-data-school-develop-tool-to-support-ethical-use-of-data-and-ai-in-the-media-sector/",
+        "https://gpt-nl.nl/",
+        "https://www.tno.nl/en/newsroom/2025/07/large-dataset-news-organizations-dutch/"
+      ]
+    },
+    {
+      "name": "SAS Institute",
+      "shortName": "SAS",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["HEALTH_AI", "AI_ETHICS", "FAIRNESS", "INTERPRETABILITY"],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://icai.ai/lab/reaihl-lab/",
+      "description": "US analytics software company that is the industry partner of the ICAI REAiHL Lab with TU Delft and Erasmus MC in Rotterdam. The lab turns WHO ethical principles into design requirements and builds responsible, explainable AI for healthcare, covering privacy, bias, transparency and accountability.",
+      "aiSafetyRelevance": "low",
+      "founded": 1976,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "REAiHL Lab (with TU Delft and Erasmus MC)", "category": "Lab" }
+      ],
+      "flagshipProjects": ["REAiHL Lab (Responsible and Ethical AI for Healthcare, ICAI)"],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI REAiHL Lab on responsible and ethical AI in healthcare.",
+          "source": "https://icai.ai/lab/reaihl-lab/"
+        },
+        {
+          "partner": "Erasmus MC",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI REAiHL Lab, located at Erasmus MC in Rotterdam.",
+          "source": "https://icai.ai/lab/reaihl-lab/"
+        }
+      ],
+      "chapterNote": "The REAiHL Lab at Erasmus MC and TU Delft can offer Rotterdam and Delft students thesis topics on ethical, explainable healthcare AI.",
+      "sources": [
+        "https://icai.ai/lab/reaihl-lab/",
+        "https://icai.ai/lab/reaihl-lab-delft/"
+      ]
+    },
+    {
+      "name": "GE HealthCare",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Trustworthy & Robust AI",
+      "domains": ["HEALTH_AI", "INTERPRETABILITY", "HUMAN_AI_INTERACTION"],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://icai.ai/lab/taimri-lab/",
+      "description": "Medical technology company that co-runs the ICAI TAIMRI (Trustworthy AI for MRI) Lab with Erasmus MC and Erasmus University Rotterdam, researching explainable AI for MRI diagnosis and the factors that drive clinical acceptance of radiology AI.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "TAIMRI Lab (with Erasmus MC and Erasmus University Rotterdam)", "category": "Lab" }
+      ],
+      "flagshipProjects": ["TAIMRI Lab (Trustworthy AI for MRI, ICAI)"],
+      "relationships": [
+        {
+          "partner": "Erasmus MC",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI TAIMRI Lab on trustworthy AI for MRI.",
+          "source": "https://icai.ai/lab/taimri-lab/"
+        },
+        {
+          "partner": "Erasmus University Rotterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI TAIMRI Lab on trustworthy AI for MRI.",
+          "source": "https://icai.ai/lab/taimri-lab/"
+        }
+      ],
+      "chapterNote": "The TAIMRI Lab in Rotterdam offers research projects on explainable medical-imaging AI and clinical acceptance, relevant for Rotterdam students.",
+      "sources": ["https://icai.ai/lab/taimri-lab/"]
+    },
+    {
+      "name": "ING",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["FAIRNESS", "AI_GOVERNANCE"],
+      "city": "Delft",
+      "address": null,
+      "website": "https://se.ewi.tudelft.nl/ai4fintech/",
+      "description": "Amsterdam-headquartered bank that ran the AI for Fintech Research lab with TU Delft (launched 2020 for five years, in Delft and Amsterdam), an ICAI lab whose research tracks included fairness in machine learning, model life-cycle management and regulatory compliance.",
+      "aiSafetyRelevance": "low",
+      "founded": 1991,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "AI for Fintech Research lab (with TU Delft)", "category": "Lab" }
+      ],
+      "flagshipProjects": ["AI for Fintech Research lab (ICAI, 2020-2025)"],
+      "relationships": [
+        {
+          "partner": "Delft University of Technology",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI AI for Fintech Research lab, based on the TU Delft campus and at Cumulus Park in Amsterdam.",
+          "source": "https://se.ewi.tudelft.nl/ai4fintech/"
+        }
+      ],
+      "chapterNote": "The AI for Fintech lab at TU Delft (now completed) is an entry point to ING's AI teams as potential speakers or sponsors for a Delft chapter, especially on fairness and compliance of financial AI.",
+      "sources": [
+        "https://se.ewi.tudelft.nl/ai4fintech/",
+        "https://icai.ai/lab/ai-for-fintech-research-lab/"
+      ]
+    },
+    {
+      "name": "Rhite",
+      "shortName": null,
+      "actorGroup": "Business",
+      "type": "startup",
+      "subtype": "startup",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["FAIRNESS", "AI_ETHICS", "STANDARDS_AUDITING", "AI_SECURITY", "PRIVACY_DATA"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://rhite.tech/",
+      "description": "Small Amsterdam consultancy (a Lab42 company) on the technical and legal side of trustworthy AI, offering research on demand, audits and assessments, and SARAI, a self-assessment tool for responsible AI. It has published on bias detection with the University of Amsterdam, on bias across the AI lifecycle with Radboud University, and a threat model for generative AI systems.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "SARAI self-assessment tool for responsible AI",
+        "Threat model for generative AI systems"
+      ],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "Joint whitepaper on bias detection.",
+          "source": "https://rhite.tech/"
+        },
+        {
+          "partner": "Radboud University",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "Joint study on bias across the AI lifecycle.",
+          "source": "https://rhite.tech/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://rhite.tech/",
+        "https://lab42.uva.nl/meet/our-companies/rhite"
+      ]
+    },
+    {
+      "name": "RTL Nederland",
+      "shortName": "RTL",
+      "actorGroup": "Business",
+      "type": "corporate",
+      "subtype": "company",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["FAIRNESS", "AI_ETHICS", "INTERPRETABILITY"],
+      "city": "Hilversum",
+      "address": null,
+      "website": "https://icai.ai/lab/taim-lab-amsterdam/",
+      "description": "Commercial broadcaster that co-funds the ICAI TAIM (Trustworthy AI for Media) Lab with the University of Amsterdam and Maastricht University, which studies bias, fairness, diversity of exposure and explainability in AI-driven media pipelines.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        { "name": "TAIM Lab (with University of Amsterdam and Maastricht University)", "category": "Lab" }
+      ],
+      "flagshipProjects": ["TAIM Lab (Trustworthy AI for Media, ICAI)"],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI TAIM Lab at Lab42, Amsterdam.",
+          "source": "https://icai.ai/lab/taim-lab-amsterdam/"
+        },
+        {
+          "partner": "Maastricht University",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Joint ICAI TAIM Lab (Maastricht site).",
+          "source": "https://icai.ai/lab/taim-lab-maastricht/"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://icai.ai/lab/taim-lab-amsterdam/",
+        "https://icai.ai/lab/taim-lab-maastricht/"
+      ]
+    }
+  ]
+}

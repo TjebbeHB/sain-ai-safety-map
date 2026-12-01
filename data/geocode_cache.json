@@ -1,0 +1,602 @@
+{
+ "address|Achtseweg Zuid 159H, 5651 GW Eindhoven": {
+  "kind": "address",
+  "lat": 51.450342,
+  "lng": 5.452606,
+  "match": "Achtseweg Zuid 159H, 5651GW Eindhoven"
+ },
+ "address|Alexanderveld 5, 2585 DB The Hague": {
+  "kind": "address",
+  "lat": 52.088146,
+  "lng": 4.301825,
+  "match": "Alexanderveld 5, 2585DB 's-Gravenhage"
+ },
+ "address|Anna van Buerenplein 1, 2595 DA Den Haag": {
+  "kind": "address",
+  "lat": 52.082223,
+  "lng": 4.325714,
+  "match": "Anna van Buerenplein 1, 2595DA 's-Gravenhage"
+ },
+ "address|Anna van Saksenlaan 51, 2593 HW The Hague": {
+  "kind": "address",
+  "lat": 52.08081,
+  "lng": 4.345547,
+  "match": "Anna van Saksenlaan 51, 2593HW 's-Gravenhage"
+ },
+ "address|Anthony Fokkerweg 2, 1059 CM Amsterdam": {
+  "kind": "address",
+  "lat": 52.345104,
+  "lng": 4.843827,
+  "match": "Anthony Fokkerweg 2, 1059CM Amsterdam"
+ },
+ "address|Bezuidenhoutseweg 12, 2594 AV Den Haag": {
+  "kind": "address",
+  "lat": 52.084097,
+  "lng": 4.326547,
+  "match": "Bezuidenhoutseweg 12S, 2594AV 's-Gravenhage"
+ },
+ "address|Bezuidenhoutseweg 73, 2594 AC Den Haag": {
+  "kind": "address",
+  "lat": 52.083505,
+  "lng": 4.327825,
+  "match": "Bezuidenhoutseweg 73, 2594AC 's-Gravenhage"
+ },
+ "address|Burgemeester Oudlaan 50, 3062 PA Rotterdam": {
+  "kind": "address",
+  "lat": 51.919055,
+  "lng": 4.525165,
+  "match": "Burgemeester Oudlaan 50, 3062PA Rotterdam"
+ },
+ "address|Campus 2, 8017 CA Zwolle": {
+  "kind": "address",
+  "lat": 52.498908,
+  "lng": 6.07986,
+  "match": "Campus 2A, 8017CA Zwolle"
+ },
+ "address|Darwinweg 24, 2333 CR Leiden": {
+  "kind": "address",
+  "lat": 52.165853,
+  "lng": 4.473134,
+  "match": "Darwinweg 24, 2333CR Leiden"
+ },
+ "address|De Boelelaan 1105, 1081 HV Amsterdam": {
+  "kind": "address",
+  "lat": 52.334591,
+  "lng": 4.866477,
+  "match": "De Boelelaan 1105, 1081HV Amsterdam"
+ },
+ "address|De Boelelaan 1111, 1081 HV Amsterdam": {
+  "kind": "address",
+  "lat": 52.334891,
+  "lng": 4.864419,
+  "match": "De Boelelaan 1111A, 1081HV Amsterdam"
+ },
+ "address|De Zaale, 5612 AZ Eindhoven": {
+  "kind": "address",
+  "lat": 51.447991,
+  "lng": 5.488598,
+  "match": "de Zaale 17A, 5612AJ Eindhoven"
+ },
+ "address|Drienerlolaan 5, 7522 NB Enschede": {
+  "kind": "address",
+  "lat": 52.239974,
+  "lng": 6.850565,
+  "match": "Drienerlolaan 5A, 7522NB Enschede"
+ },
+ "address|Emmasingel 1, 9726 AH Groningen": {
+  "kind": "address",
+  "lat": 53.212131,
+  "lng": 6.56114,
+  "match": "Emmasingel 1, 9726AH Groningen"
+ },
+ "address|Erasmusplein 1, 6525 HT Nijmegen": {
+  "kind": "address",
+  "lat": 51.819061,
+  "lng": 5.865801,
+  "match": "Erasmusplein 1, 6525HT Nijmegen"
+ },
+ "address|Fluwelen Burgwal 58, 2511 CJ Den Haag": {
+  "kind": "address",
+  "lat": 52.079117,
+  "lng": 4.318763,
+  "match": "Fluwelen Burgwal 58, 2511CJ 's-Gravenhage"
+ },
+ "address|Fluwelen Burgwal 58, 2511 CJ The Hague": {
+  "kind": "address",
+  "lat": 52.079117,
+  "lng": 4.318763,
+  "match": "Fluwelen Burgwal 58, 2511CJ 's-Gravenhage"
+ },
+ "address|Heidelberglaan 11, 3584 CS Utrecht": {
+  "kind": "address",
+  "lat": 52.08452,
+  "lng": 5.17496,
+  "match": "Heidelberglaan 11, 3584CS Utrecht"
+ },
+ "address|Heidelberglaan 8, 3584 CS Utrecht": {
+  "kind": "address",
+  "lat": 52.085181,
+  "lng": 5.175451,
+  "match": "Heidelberglaan 8, 3584CS Utrecht"
+ },
+ "address|Hereplein 4, 9711 GA Groningen": {
+  "kind": "address",
+  "lat": 53.213584,
+  "lng": 6.568887,
+  "match": "Hereplein 4a, 9711GA Groningen"
+ },
+ "address|Herikerbergweg 15, 1101 CN Amsterdam": {
+  "kind": "address",
+  "lat": 52.307547,
+  "lng": 4.943627,
+  "match": "Herikerbergweg 15, 1101CN Amsterdam"
+ },
+ "address|High Tech Campus 1e, 5656 AE Eindhoven": {
+  "kind": "address",
+  "lat": 51.411117,
+  "lng": 5.452268,
+  "match": "High Tech Campus 11A, 5656AE Eindhoven"
+ },
+ "address|High Tech Campus 5, 5656 AE Eindhoven": {
+  "kind": "address",
+  "lat": 51.410127,
+  "lng": 5.454782,
+  "match": "High Tech Campus 5, 5656AE Eindhoven"
+ },
+ "address|Hoge Nieuwstraat 8, 2514 EL Den Haag": {
+  "kind": "address",
+  "lat": 52.081648,
+  "lng": 4.310699,
+  "match": "Hoge Nieuwstraat 8, 2514EL 's-Gravenhage"
+ },
+ "address|Hogeschoollaan 1, 4818 CR Breda": {
+  "kind": "address",
+  "lat": 51.583701,
+  "lng": 4.797106,
+  "match": "Hogeschoollaan 1, 4818CR Breda"
+ },
+ "address|Houtlaan 4, 6525 XZ Nijmegen": {
+  "kind": "address",
+  "lat": 51.816893,
+  "lng": 5.865491,
+  "match": "Houtlaan 4, 6525XZ Nijmegen"
+ },
+ "address|Johanna Westerdijkplein 75, 2521 EN Den Haag": {
+  "kind": "address",
+  "lat": 52.067205,
+  "lng": 4.323946,
+  "match": "Johanna Westerdijkplein 75, 2521EN 's-Gravenhage"
+ },
+ "address|Kalvermarkt 32, 2511 CB Den Haag": {
+  "kind": "address",
+  "lat": 52.078369,
+  "lng": 4.316453,
+  "match": "Kalvermarkt 32, 2511CB 's-Gravenhage"
+ },
+ "address|Keizersgracht 177, 1016 DR Amsterdam": {
+  "kind": "address",
+  "lat": 52.374481,
+  "lng": 4.885613,
+  "match": "Keizersgracht 177, 1016DR Amsterdam"
+ },
+ "address|Keizersgracht 62, 1015 CS Amsterdam": {
+  "kind": "address",
+  "lat": 52.378212,
+  "lng": 4.888097,
+  "match": "Keizersgracht 62, 1015CS Amsterdam"
+ },
+ "address|Kleinesingel 1-3, 3572 CG Utrecht": {
+  "kind": "address",
+  "lat": 52.097896,
+  "lng": 5.127526,
+  "match": "Kleinesingel 3, 3572CG Utrecht"
+ },
+ "address|Laan van Nieuw Oost-Indië 300, 2593 CE Den Haag": {
+  "kind": "address",
+  "lat": 52.080557,
+  "lng": 4.344283,
+  "match": "Laan van Nieuw-Oost-Indië 300, 2593CE 's-Gravenhage"
+ },
+ "address|Laan van Nieuw Oost-Indië 334, 2593 CE Den Haag": {
+  "kind": "address",
+  "lat": 52.080366,
+  "lng": 4.344494,
+  "match": "Laan van Nieuw-Oost-Indië 334, 2593CE 's-Gravenhage"
+ },
+ "address|Laan van Ypenburg 6, 2497 GB Den Haag": {
+  "kind": "address",
+  "lat": 52.044891,
+  "lng": 4.358673,
+  "match": "Laan van Ypenburg 6, 2497GB 's-Gravenhage"
+ },
+ "address|Lange Vijverberg 3, 2513 AC Den Haag": {
+  "kind": "address",
+  "lat": 52.080634,
+  "lng": 4.310572,
+  "match": "Lange Vijverberg 3, 2513AC 's-Gravenhage"
+ },
+ "address|Lange Voorhout 1, 2514 EA The Hague": {
+  "kind": "address",
+  "lat": 52.081067,
+  "lng": 4.309345,
+  "match": "Lange Voorhout 1, 2514EA 's-Gravenhage"
+ },
+ "address|Laplace 32, 5612 AJ Eindhoven": {
+  "kind": "address",
+  "lat": 51.447991,
+  "lng": 5.488598,
+  "match": "de Zaale 17A, 5612AJ Eindhoven"
+ },
+ "address|Maanweg 174, 2516 AB Den Haag": {
+  "kind": "address",
+  "lat": 52.067996,
+  "lng": 4.353338,
+  "match": "Maanweg 174, 2516AB 's-Gravenhage"
+ },
+ "address|Maanweg 174, 2516 AB The Hague": {
+  "kind": "address",
+  "lat": 52.067996,
+  "lng": 4.353338,
+  "match": "Maanweg 174, 2516AB 's-Gravenhage"
+ },
+ "address|Mekelweg 5, 2628 CD Delft": {
+  "kind": "address",
+  "lat": 52.000984,
+  "lng": 4.371942,
+  "match": "Mekelweg 2, 2628CD Delft"
+ },
+ "address|Mgr. Hopmansstraat 2, 4817 JS Breda": {
+  "kind": "address",
+  "lat": 51.59019,
+  "lng": 4.794269,
+  "match": "Mgr. Hopmansstraat 2, 4817JS Breda"
+ },
+ "address|Minderbroedersberg 4-6, 6211 LK Maastricht": {
+  "kind": "address",
+  "lat": 50.846681,
+  "lng": 5.685973,
+  "match": "Minderbroedersberg 6A, 6211LK Maastricht"
+ },
+ "address|Molengraaffsingel 29, 2629 JD Delft": {
+  "kind": "address",
+  "lat": 51.991752,
+  "lng": 4.389026,
+  "match": "Molengraaffsingel 29, 2629JD Delft"
+ },
+ "address|Moreelsepark 48, 3511 EP Utrecht": {
+  "kind": "address",
+  "lat": 52.08906,
+  "lng": 5.113437,
+  "match": "Moreelsepark 48, 3511EP Utrecht"
+ },
+ "address|Muzenstraat 41, 2511 WB Den Haag": {
+  "kind": "address",
+  "lat": 52.080653,
+  "lng": 4.320626,
+  "match": "Muzenstraat 41, 2511WB 's-Gravenhage"
+ },
+ "address|Nieuwe Achtergracht 166, 1018 WV Amsterdam": {
+  "kind": "address",
+  "lat": 52.362933,
+  "lng": 4.91197,
+  "match": "Nieuwe Achtergracht 166, 1018WV Amsterdam"
+ },
+ "address|Nieuwmarkt 4, 1012 CR Amsterdam": {
+  "kind": "address",
+  "lat": 52.373067,
+  "lng": 4.900078,
+  "match": "Nieuwmarkt 4A-1, 1012CR Amsterdam"
+ },
+ "address|Oude Waalsdorperweg 61, 2597 AK The Hague": {
+  "kind": "address",
+  "lat": 52.110045,
+  "lng": 4.324718,
+  "match": "Oude Waalsdorperweg 61D-1, 2597AK 's-Gravenhage"
+ },
+ "address|Oudegracht 91A, 3511 AD Utrecht": {
+  "kind": "address",
+  "lat": 52.09292,
+  "lng": 5.116601,
+  "match": "Oudegracht 91A, 3511AD Utrecht"
+ },
+ "address|Prinseneiland 97hs, 1013 LN Amsterdam": {
+  "kind": "address",
+  "lat": 52.385243,
+  "lng": 4.886637,
+  "match": "Prinseneiland 97-H, 1013LN Amsterdam"
+ },
+ "address|Prinses Beatrixlaan 2, 2595 AL Den Haag": {
+  "kind": "address",
+  "lat": 52.081827,
+  "lng": 4.333309,
+  "match": "Prinses Beatrixlaan 2, 2595AL 's-Gravenhage"
+ },
+ "address|R.J. Schimmelpennincklaan 20-22, 2517 JN Den Haag": {
+  "kind": "address",
+  "lat": 52.087647,
+  "lng": 4.28368,
+  "match": "R. J. Schimmelpennincklaan 20, 2517JN 's-Gravenhage"
+ },
+ "address|Rachelsmolen 1, Eindhoven": {
+  "kind": "address",
+  "lat": 51.451166,
+  "lng": 5.479598,
+  "match": "Rachelsmolen 1-R10, 5612MA Eindhoven"
+ },
+ "address|Rapenburg 70, 2311 EZ Leiden": {
+  "kind": "address",
+  "lat": 52.156635,
+  "lng": 4.48674,
+  "match": "Rapenburg 70, 2311EZ Leiden"
+ },
+ "address|Rijnstraat 50, 2515 XP Den Haag": {
+  "kind": "address",
+  "lat": 52.080588,
+  "lng": 4.321692,
+  "match": "Rijnstraat 50, 2515XP 's-Gravenhage"
+ },
+ "address|Rijnstraat 8, 2515 XP Den Haag": {
+  "kind": "address",
+  "lat": 52.07993,
+  "lng": 4.323515,
+  "match": "Rijnstraat 8, 2515XP 's-Gravenhage"
+ },
+ "address|Rijnstraat 8, Den Haag": {
+  "kind": "address",
+  "lat": 52.07993,
+  "lng": 4.323515,
+  "match": "Rijnstraat 8, 2515XP 's-Gravenhage"
+ },
+ "address|Ruitenberglaan 26, 6826 CC Arnhem": {
+  "kind": "address",
+  "lat": 51.987927,
+  "lng": 5.950097,
+  "match": "Ruitenberglaan 26, 6826CC Arnhem"
+ },
+ "address|Science Park 123, 1098 XG Amsterdam": {
+  "kind": "address",
+  "lat": 52.356347,
+  "lng": 4.95227,
+  "match": "Science Park 123, 1098XG Amsterdam"
+ },
+ "address|Science Park 402, 1098 XH Amsterdam": {
+  "kind": "address",
+  "lat": 52.356629,
+  "lng": 4.956866,
+  "match": "Science Park 402, 1098XH Amsterdam"
+ },
+ "address|Science Park 900, 1098 XH Amsterdam": {
+  "kind": "address",
+  "lat": 52.354605,
+  "lng": 4.954556,
+  "match": "Science Park 900, 1098XH Amsterdam"
+ },
+ "address|Sint Janssingel 92, 5211 DA 's-Hertogenbosch": {
+  "kind": "address",
+  "lat": 51.6882,
+  "lng": 5.298532,
+  "match": "Sint Janssingel 92, 5211DA 's-Hertogenbosch"
+ },
+ "address|Sir Winston Churchilllaan 273, 2288 EA Rijswijk": {
+  "kind": "address",
+  "lat": 52.042842,
+  "lng": 4.330355,
+  "match": "Sir Winston Churchilllaan 273, 2288EA Rijswijk"
+ },
+ "address|Theresiastraat 8, 2593 AN Den Haag": {
+  "kind": "address",
+  "lat": 52.083692,
+  "lng": 4.32978,
+  "match": "Theresiastraat 8, 2593AN 's-Gravenhage"
+ },
+ "address|Turfmarkt 147, 2511 DP Den Haag": {
+  "kind": "address",
+  "lat": 52.079242,
+  "lng": 4.321782,
+  "match": "Turfmarkt 147, 2511DP 's-Gravenhage"
+ },
+ "address|Valkenburgerweg 177, 6419 AT Heerlen": {
+  "kind": "address",
+  "lat": 50.878702,
+  "lng": 5.95765,
+  "match": "Valkenburgerweg 177, 6419AT Heerlen"
+ },
+ "address|Van Diemenstraat 92, 1013 CN Amsterdam": {
+  "kind": "address",
+  "lat": 52.390052,
+  "lng": 4.888932,
+  "match": "Van Diemenstraat 92, 1013CN Amsterdam"
+ },
+ "address|Vlinderweg 6, 2623 AX Delft": {
+  "kind": "address",
+  "lat": 51.988493,
+  "lng": 4.362086,
+  "match": "Vlinderweg 6, 2623AX Delft"
+ },
+ "address|Waldorpstraat 5, 2521 CA The Hague": {
+  "kind": "address",
+  "lat": 52.069945,
+  "lng": 4.324709,
+  "match": "Waldorpstraat 5, 2521CA 's-Gravenhage"
+ },
+ "address|Warandelaan 2, 5037 AB Tilburg": {
+  "kind": "address",
+  "lat": 51.562892,
+  "lng": 5.041757,
+  "match": "Warandelaan 2, 5037AB Tilburg"
+ },
+ "address|Weena 850, 3014 DA Rotterdam": {
+  "kind": "address",
+  "lat": 51.922436,
+  "lng": 4.469341,
+  "match": "Weena 850, 3014DA Rotterdam"
+ },
+ "address|Wijnhaven 107, 3011 WN Rotterdam": {
+  "kind": "address",
+  "lat": 51.917219,
+  "lng": 4.48405,
+  "match": "Wijnhaven 107, 3011WN Rotterdam"
+ },
+ "address|Wilhelmina van Pruisenweg 104, 2595 AN The Hague": {
+  "kind": "address",
+  "lat": 52.079031,
+  "lng": 4.341301,
+  "match": "Wilhelmina van Pruisenweg 104, 2595AN 's-Gravenhage"
+ },
+ "address|Wilhelminakade 123, 3072 AP Rotterdam": {
+  "kind": "address",
+  "lat": 51.907175,
+  "lng": 4.489408,
+  "match": "Wilhelminakade 123, 3072AP Rotterdam"
+ },
+ "address|Winthontlaan 2, 3526 KV Utrecht": {
+  "kind": "address",
+  "lat": 52.061217,
+  "lng": 5.107633,
+  "match": "Winthontlaan 2, 3526KV Utrecht"
+ },
+ "city|'s-Gravenhage": {
+  "kind": "city",
+  "lat": 52.072073,
+  "lng": 4.293001,
+  "match": "'s-Gravenhage, 's-Gravenhage, Zuid-Holland"
+ },
+ "city|Almere": {
+  "kind": "city",
+  "lat": 52.402471,
+  "lng": 5.205651,
+  "match": "Almere, Almere, Flevoland"
+ },
+ "city|Amstelveen": {
+  "kind": "city",
+  "lat": 52.289266,
+  "lng": 4.851487,
+  "match": "Amstelveen, Amstelveen, Noord-Holland"
+ },
+ "city|Amsterdam": {
+  "kind": "city",
+  "lat": 52.373443,
+  "lng": 4.904544,
+  "match": "Amsterdam, Amsterdam, Noord-Holland"
+ },
+ "city|Apeldoorn": {
+  "kind": "city",
+  "lat": 52.210836,
+  "lng": 5.973735,
+  "match": "Apeldoorn, Apeldoorn, Gelderland"
+ },
+ "city|Delft": {
+  "kind": "city",
+  "lat": 51.998457,
+  "lng": 4.363106,
+  "match": "Delft, Delft, Zuid-Holland"
+ },
+ "city|Eindhoven": {
+  "kind": "city",
+  "lat": 51.450162,
+  "lng": 5.458535,
+  "match": "Eindhoven, Eindhoven, Noord-Brabant"
+ },
+ "city|Enschede": {
+  "kind": "city",
+  "lat": 52.220807,
+  "lng": 6.877788,
+  "match": "Enschede, Enschede, Overijssel"
+ },
+ "city|Groningen": {
+  "kind": "city",
+  "lat": 53.222229,
+  "lng": 6.563343,
+  "match": "Groningen, Groningen, Groningen"
+ },
+ "city|Heerlen": {
+  "kind": "city",
+  "lat": 50.888009,
+  "lng": 5.978595,
+  "match": "Heerlen, Heerlen, Limburg"
+ },
+ "city|Hilversum": {
+  "kind": "city",
+  "lat": 52.223109,
+  "lng": 5.168037,
+  "match": "Hilversum, Hilversum, Noord-Holland"
+ },
+ "city|Leeuwarden": {
+  "kind": "city",
+  "lat": 53.20066,
+  "lng": 5.803089,
+  "match": "Leeuwarden, Leeuwarden, Fryslân"
+ },
+ "city|Leiden": {
+  "kind": "city",
+  "lat": 52.154982,
+  "lng": 4.485116,
+  "match": "Leiden, Leiden, Zuid-Holland"
+ },
+ "city|Maastricht": {
+  "kind": "city",
+  "lat": 50.852967,
+  "lng": 5.69953,
+  "match": "Maastricht, Maastricht, Limburg"
+ },
+ "city|Nijmegen": {
+  "kind": "city",
+  "lat": 51.83482,
+  "lng": 5.833205,
+  "match": "Nijmegen, Nijmegen, Gelderland"
+ },
+ "city|Rijswijk": {
+  "kind": "city",
+  "lat": 52.036196,
+  "lng": 4.326032,
+  "match": "Rijswijk, Rijswijk, Zuid-Holland"
+ },
+ "city|Rotterdam": {
+  "kind": "city",
+  "lat": 51.922488,
+  "lng": 4.486536,
+  "match": "Rotterdam, Rotterdam, Zuid-Holland"
+ },
+ "city|Tilburg": {
+  "kind": "city",
+  "lat": 51.572749,
+  "lng": 5.045297,
+  "match": "Tilburg, Tilburg, Noord-Brabant"
+ },
+ "city|Utrecht": {
+  "kind": "city",
+  "lat": 52.088692,
+  "lng": 5.095204,
+  "match": "Utrecht, Utrecht, Utrecht"
+ },
+ "city|Veldhoven": {
+  "kind": "city",
+  "lat": 51.411856,
+  "lng": 5.383214,
+  "match": "Veldhoven, Veldhoven, Noord-Brabant"
+ },
+ "city|Vlissingen": {
+  "kind": "city",
+  "lat": 51.470768,
+  "lng": 3.44328,
+  "match": "Vlissingen, Vlissingen, Zeeland"
+ },
+ "city|Wageningen": {
+  "kind": "city",
+  "lat": 51.973476,
+  "lng": 5.66351,
+  "match": "Wageningen, Wageningen, Gelderland"
+ },
+ "city|Zoetermeer": {
+  "kind": "city",
+  "lat": 52.06091,
+  "lng": 4.489774,
+  "match": "Zoetermeer, Zoetermeer, Zuid-Holland"
+ },
+ "city|Zwolle": {
+  "kind": "city",
+  "lat": 52.518686,
+  "lng": 6.118364,
+  "match": "Zwolle, Zwolle, Overijssel"
+ }
+}

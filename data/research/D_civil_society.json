@@ -1,0 +1,1756 @@
+{
+  "agent": "civil_society",
+  "organizations": [
+    {
+      "name": "Safe AI Netherlands",
+      "shortName": "SAIN",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ALIGNMENT", "AI_GOVERNANCE", "EVALUATIONS"],
+      "city": null,
+      "address": null,
+      "website": "https://safeainetherlands.org",
+      "description": "Dutch non-profit foundation (Stichting Safe AI Netherlands) that runs a national AI-safety talent pipeline through local chapters: free technical and governance courses, discussion groups, hackathons, talks, a Project Hub that matches emerging researchers with PhD-level supervisors, and fellowships. It grew out of the AI Safety Initiative Groningen (2023), became a national foundation in 2026, reports more than 100 course graduates, and members' research has appeared at NeurIPS and ICLR.",
+      "aiSafetyRelevance": "high",
+      "founded": 2026,
+      "sizeBand": "11-50",
+      "departments": [
+        {"name": "SAIN Groningen", "category": "Chapter"},
+        {"name": "SAIN Amsterdam", "category": "Chapter"},
+        {"name": "SAIN Utrecht", "category": "Chapter"},
+        {"name": "SAIN Eindhoven (starting team being recruited)", "category": "Chapter"},
+        {"name": "SAIN Delft (starting team being recruited)", "category": "Chapter"},
+        {"name": "SAIN The Hague (starting team being recruited)", "category": "Chapter"},
+        {"name": "Project Hub", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Project Hub (supervised AI-safety research projects)",
+        "Technical AI Safety and Frontier AI Governance courses",
+        "AI Safety Fundamentals course (Utrecht)",
+        "Win4AISafety open research summer challenge",
+        "Incubation of new chapters in Eindhoven, Delft and The Hague (Dec 2026 - Jun 2027)"
+      ],
+      "relationships": [
+        {"partner": "ELLIS Unit Amsterdam", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed by SAIN as a network and institutional affiliation; supports the SAIN Amsterdam chapter", "source": "https://safeainetherlands.org/chapters/amsterdam"},
+        {"partner": "Existential Risk Observatory", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed on SAIN's homepage under network and institutional affiliations; SAIN's site lists an internship at the Observatory as a member pathway", "source": "https://safeainetherlands.org"},
+        {"partner": "Aithos Research Foundation", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed on SAIN's homepage under network and institutional affiliations", "source": "https://safeainetherlands.org"},
+        {"partner": "High Impact Professionals", "partnerCountry": null, "type": "curated_organisation_relation", "description": "Listed on SAIN's homepage under network and institutional affiliations", "source": "https://safeainetherlands.org"},
+        {"partner": "BlueDot Impact", "partnerCountry": "GB", "type": "collaboration", "description": "SAIN chapters facilitate BlueDot Impact's Technical AI Safety and Frontier AI Governance courses", "source": "https://safeainetherlands.org/chapters/groningen"},
+        {"partner": "Apart Research", "partnerCountry": null, "type": "collaboration", "description": "As AISIG, the organisation hosted hackathons with Apart Research in 2024", "source": "https://safeainetherlands.org/about"},
+        {"partner": "Effective Altruism Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "EA Netherlands names Safe AI Netherlands among the Dutch organisations that effective altruism helped give rise to", "source": "https://effectiefaltruisme.nl/en/"},
+        {"partner": "Dutch Network for AI Safety", "partnerCountry": "NL", "type": "collaboration", "description": "DNAIS offers upskilling and career-transition support together with SAIN", "source": "https://www.dnais.co/"},
+        {"partner": "Data for Public Impact Network", "partnerCountry": "NL", "type": "collaboration", "description": "SAIN is listed as a partner of The Hague Policy Hackathon (9-11 October 2026) on cybersecurity, AI and public policy", "source": "https://thehague.dpi.network/partners"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://safeainetherlands.org",
+        "https://safeainetherlands.org/about",
+        "https://safeainetherlands.org/community",
+        "https://safeainetherlands.org/new-chapters",
+        "https://safeainetherlands.org/team"
+      ]
+    },
+    {
+      "name": "SAIN Groningen",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "Safe AI Netherlands",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ALIGNMENT", "AI_GOVERNANCE", "PRIVACY_DATA"],
+      "city": "Groningen",
+      "address": null,
+      "website": "https://safeainetherlands.org/chapters/groningen",
+      "description": "Groningen chapter of Safe AI Netherlands, active since 2023 as the AI Safety Initiative Groningen (AISIG) and renamed SAIN Groningen on 30 April 2026. It facilitates BlueDot Impact's Technical AI Safety course and a Frontier AI Governance course extended with EU-focused material, runs year-round technical-alignment and governance/privacy discussion groups, hackathons, research talks and socials; members' work has appeared at NeurIPS and ICLR workshops. Courses are not affiliated with the University of Groningen.",
+      "aiSafetyRelevance": "high",
+      "founded": 2023,
+      "sizeBand": "1-10",
+      "departments": [
+        {"name": "Technical AI alignment discussion group", "category": "Programme"},
+        {"name": "AI governance and privacy discussion group", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Technical AI Safety course (BlueDot Impact curriculum)",
+        "Frontier AI Governance course with EU-focused extension",
+        "AI forecasting hackathon"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Chapter of the national foundation Stichting Safe AI Netherlands", "source": "https://safeainetherlands.org/chapters/groningen"},
+        {"partner": "BlueDot Impact", "partnerCountry": "GB", "type": "collaboration", "description": "Chapter facilitates BlueDot Impact's Technical AI Safety and Frontier AI Governance courses", "source": "https://safeainetherlands.org/chapters/groningen"},
+        {"partner": "Apart Research", "partnerCountry": null, "type": "collaboration", "description": "As AISIG, hosted hackathons with Apart Research in 2024", "source": "https://safeainetherlands.org/about"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://safeainetherlands.org/chapters/groningen",
+        "https://safeainetherlands.org/about",
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "SAIN Amsterdam",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "Safe AI Netherlands",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ALIGNMENT", "MULTI_AGENT"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://safeainetherlands.org/chapters/amsterdam",
+      "description": "Amsterdam chapter of Safe AI Netherlands, formerly AI Safety Amsterdam (AISA), drawing participants from UvA, VU Amsterdam and the city's tech sector. It facilitates BlueDot Impact's Technical AI Safety course (independently run, not affiliated with UvA or VU), runs a weekly technical discussion group and member research projects (currently on failure modes of multi-agent debate), and is supported by ELLIS Unit Amsterdam; its courses have drawn more than 120 applicants.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Weekly technical AI-safety discussion group", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Technical AI Safety course (BlueDot Impact curriculum)",
+        "Research project on failure modes of multi-agent debate"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Chapter of the national foundation Stichting Safe AI Netherlands", "source": "https://safeainetherlands.org/chapters/amsterdam"},
+        {"partner": "ELLIS Unit Amsterdam", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Chapter is supported by ELLIS Unit Amsterdam, which lists it among local AI initiatives", "source": "https://ivi.fnwi.uva.nl/ellis/local-ai-initiatives/"},
+        {"partner": "BlueDot Impact", "partnerCountry": "GB", "type": "collaboration", "description": "Chapter facilitates BlueDot Impact's Technical AI Safety course", "source": "https://safeainetherlands.org/chapters/amsterdam"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://safeainetherlands.org/chapters/amsterdam",
+        "https://ivi.fnwi.uva.nl/ellis/local-ai-initiatives/"
+      ]
+    },
+    {
+      "name": "SAIN Utrecht",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "Safe AI Netherlands",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "EVALUATIONS", "INTERPRETABILITY", "AI_GOVERNANCE", "AI_SECURITY"],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://safeainetherlands.org/chapters/utrecht",
+      "description": "Utrecht chapter of Safe AI Netherlands. It runs a four-week AI Safety Fundamentals course (three editions, 100+ participants), a four-week in-person Technical AI Safety course on evaluations, embodied AI safety and securing AI agents using ARENA material, a new AI Governance course on geopolitics and EU/Dutch regulation, technical (mechanistic interpretability) and governance discussion groups, and the Win4AISafety research challenge; its courses are held in central Utrecht but are not affiliated with Utrecht University.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Mechanistic interpretability reading group", "category": "Programme"},
+        {"name": "Governance and policy discussion group", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "AI Safety Fundamentals course",
+        "Technical AI Safety course (ARENA-based assignments)",
+        "AI Governance course",
+        "Win4AISafety open research summer challenge"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Chapter of the national foundation Stichting Safe AI Netherlands", "source": "https://safeainetherlands.org/chapters/utrecht"},
+        {"partner": "BERI (Berkeley Existential Risk Initiative)", "partnerCountry": "US", "type": "curated_organisation_relation", "description": "The chapter's work is funded by BERI", "source": "https://safeainetherlands.org/chapters/utrecht"},
+        {"partner": "Pathfinder", "partnerCountry": null, "type": "collaboration", "description": "The chapter receives mentorship from Pathfinder", "source": "https://safeainetherlands.org/chapters/utrecht"},
+        {"partner": "ARENA", "partnerCountry": "GB", "type": "collaboration", "description": "Technical course assignments use ARENA material; strong solutions are sent to ARENA for review", "source": "https://safeainetherlands.org/chapters/utrecht"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://safeainetherlands.org/chapters/utrecht",
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "SAIN Eindhoven",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "Safe AI Netherlands",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "INTERPRETABILITY", "EVALUATIONS", "COMPUTE_GOVERNANCE", "SEMICONDUCTORS"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://safeainetherlands.org/new-chapters",
+      "description": "Planned Eindhoven chapter of Safe AI Netherlands. SAIN is recruiting a paid, part-time four-person starting team (soft deadline 16 November 2026), with a joint kickoff in mid-December 2026, work from January 2027, first courses and events in spring 2027 and a review in June 2027. SAIN expects a technical profile (e.g. interpretability, evaluations, compute verification and AI-hardware governance) and names TU/e, its Center for Safe AI and the Brainport region as context.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [
+        "Technical AI-safety course (planned, spring 2027)"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "New chapter being incubated by the national foundation (Dec 2026 - Jun 2027)", "source": "https://safeainetherlands.org/new-chapters"}
+      ],
+      "chapterNote": "This is the planned chapter itself: a technical track first, with TU/e (incl. its Center for Safe AI) and Brainport as stated targets; existing channels for recruitment, venues and co-hosted events are EA Eindhoven and its AI-safety team, GEWIS, AI-hub Brainport, AI Community Brabant and Tilburg's TAISI.",
+      "sources": [
+        "https://safeainetherlands.org/new-chapters",
+        "https://safeainetherlands.org"
+      ]
+    },
+    {
+      "name": "SAIN Delft",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "Safe AI Netherlands",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ROBUSTNESS", "FORMAL_VERIFICATION", "MULTI_AGENT"],
+      "city": "Delft",
+      "address": null,
+      "website": "https://safeainetherlands.org/new-chapters",
+      "description": "Planned Delft chapter of Safe AI Netherlands, with a paid, part-time four-person starting team being recruited (soft deadline 16 November 2026) for a kickoff in mid-December 2026 and first courses and events in spring 2027. SAIN expects a technical chapter, possibly emphasising embodied AI safety, and points to TU Delft's ELLIS unit themes (verification and safe and responsible AI, multi-agent systems and robust/adversarial ML, sequential decision making).",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [
+        "Technical AI-safety course (planned, spring 2027)"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "New chapter being incubated by the national foundation (Dec 2026 - Jun 2027)", "source": "https://safeainetherlands.org/new-chapters"}
+      ],
+      "chapterNote": "This is the planned chapter itself: a technical track first, with TU Delft and its ELLIS unit as stated targets; the most direct local channels are EA Delft, the Delft AI Safety Initiative (no visible activity since 2023), W.I.S.V. 'Christiaan Huygens', Mondai | House of AI (AI-hub Zuid-Holland) as venue, and NEN for AI-standards speakers.",
+      "sources": [
+        "https://safeainetherlands.org/new-chapters"
+      ]
+    },
+    {
+      "name": "SAIN The Hague",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "Safe AI Netherlands",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "AI_GOVERNANCE", "AI_ACT", "CYBERSECURITY", "INTERNATIONAL_GOVERNANCE"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://safeainetherlands.org/new-chapters",
+      "description": "Planned The Hague chapter of Safe AI Netherlands, with a paid, part-time four-person starting team being recruited (soft deadline 16 November 2026) for a kickoff in mid-December 2026 and first courses and events in spring 2027. SAIN plans a governance and policy track aimed at civil servants and policy professionals, prefers a director with experience inside government, a regulator or an international institution, and highlights ministries, regulators, Leiden University's Campus The Hague, the Haagse Hogeschool and The Hague Security Delta.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [
+        "AI governance and policy course (planned, spring 2027)"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "New chapter being incubated by the national foundation (Dec 2026 - Jun 2027)", "source": "https://safeainetherlands.org/new-chapters"}
+      ],
+      "chapterNote": "This is the planned chapter itself: a governance and policy track first; the densest partner pool for speakers, venues and policy access is HSD, HCSS, Clingendael, the Asser Institute, Rathenau Instituut, ICCT, Algorithm Audit, ECP, AIC4NL, The Hague Effective Altruism and the DPI Network's policy hackathon, where SAIN is already a listed partner.",
+      "sources": [
+        "https://safeainetherlands.org/new-chapters"
+      ]
+    },
+    {
+      "name": "Dutch Network for AI Safety",
+      "shortName": "DNAIS",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "AI_GOVERNANCE", "ALIGNMENT"],
+      "city": null,
+      "address": null,
+      "website": "https://www.dnais.co/",
+      "description": "Professional network for people doing paid work in frontier AI safety and governance in the Netherlands, with membership via an entrance form. It runs themed professional meetups (e.g. for technical safety researchers, governance professionals and entrepreneurs), partner events with AI associations and industry communities, open events on frontier AI developments, a members' chat, and career and upskilling support in cooperation with SAIN.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Themed professional meetups for AI-safety and governance practitioners",
+        "Open frontier-AI events"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "collaboration", "description": "DNAIS refers people entering the field to SAIN for upskilling and career-transition support", "source": "https://www.dnais.co/"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.dnais.co/",
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "Existential Risk Observatory",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Advocacy & Existential Risk",
+      "domains": ["EXISTENTIAL_RISK", "ADVOCACY", "INTERNATIONAL_GOVERNANCE", "AI_GOVERNANCE"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.existentialriskobservatory.org/",
+      "description": "Amsterdam-based foundation (stichting), founded in 2021, that aims to reduce existential risk, with unaligned AI as a main focus, by informing public debate through media work, public debates and events, research and policy proposals. Its work includes the Conditional AI Safety Treaty proposal, research on international AI agreements and technical options for pausing frontier AI development, and the Existential Risk Conference.",
+      "aiSafetyRelevance": "high",
+      "founded": 2021,
+      "sizeBand": "11-50",
+      "departments": [],
+      "flagshipProjects": [
+        "Conditional AI Safety Treaty proposal",
+        "Public AI-safety debates and AI Safety Summit Talks",
+        "Existential Risk Conference",
+        "Research on technical options for pausing frontier AI"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed on SAIN's homepage among its network and institutional affiliations", "source": "https://safeainetherlands.org"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.existentialriskobservatory.org/",
+        "https://www.existentialriskobservatory.org/about-us/",
+        "https://www.existentialriskobservatory.org/events/",
+        "https://forum.effectivealtruism.org/posts/kK9WfSr52hwqhHXHp/introducing-the-existential-risk-observatory"
+      ]
+    },
+    {
+      "name": "PauseAI Netherlands",
+      "shortName": "PauseAI NL",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": "PauseAI (Stichting PauseAI)",
+      "pillar": "Advocacy & Existential Risk",
+      "domains": ["ADVOCACY", "EXISTENTIAL_RISK", "COMPUTE_GOVERNANCE", "SEMICONDUCTORS", "INTERNATIONAL_GOVERNANCE"],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://pauseai.info/communities",
+      "description": "Dutch national community of PauseAI, the movement founded in Utrecht in May 2023 and registered in the Netherlands as Stichting PauseAI, which campaigns for an international pause on developing superintelligent AI. Dutch activity includes a December 2025 Amsterdam protest urging the Dutch government and ASML to stop supplying companies developing superintelligence, and the 'Dutch Pause Button' proposal to use ASML export licensing to enforce an AI treaty.",
+      "aiSafetyRelevance": "high",
+      "founded": 2023,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "The Dutch Pause Button proposal (ASML export licensing)",
+        "PauseAI Amsterdam protest (December 2025)"
+      ],
+      "relationships": [
+        {"partner": "Effective Altruism Amsterdam", "partnerCountry": "NL", "type": "collaboration", "description": "EA Amsterdam hosted a public talk and discussion 'Should we pause AI?' with a PauseAI speaker at UvA (April 2026)", "source": "https://luma.com/kjf4wp51"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://pauseai.info/about",
+        "https://pauseai.info/communities",
+        "https://pauseai.info/amsterdam-protest-2025-december",
+        "https://pauseai.info/asml-pause-button"
+      ]
+    },
+    {
+      "name": "Aithos Research Foundation",
+      "shortName": "Aithos",
+      "actorGroup": "Knowledge",
+      "type": "ngo",
+      "subtype": "research_institute",
+      "parentOrganization": null,
+      "pillar": "Alignment & Interpretability",
+      "domains": ["ALIGNMENT", "EVALUATIONS", "AI_ETHICS", "STANDARDS_AUDITING", "INTERNATIONAL_GOVERNANCE"],
+      "city": "Amsterdam",
+      "address": "Keizersgracht 62, 1015 CS Amsterdam",
+      "website": "https://aithos.org/",
+      "description": "Amsterdam-based non-profit research foundation (ANBI) working on AI alignment in pluralistic societies: frameworks, standards and tools that keep AI systems transparent, contestable and compatible with diverse human values. It released the LARA evaluation tool in 2026, publishes on measuring AI accountability through argumentation analysis, and argued for measurable AI-safety evaluation standards at the 2026 UN Global Dialogue on AI Governance.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "LARA (AI evaluation tool, 2026)",
+        "Measuring AI Accountability Through Argumentation Analysis (2026)",
+        "Policy Plan 2025-2028",
+        "Contribution to the UN Global Dialogue on AI Governance (2026)"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed on SAIN's homepage among its network and institutional affiliations", "source": "https://safeainetherlands.org"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://aithos.org/",
+        "https://aithos.org/publications/",
+        "https://aithos.org/contact/",
+        "https://aithos.org/article/aithos-joins-un-global-dialogue-on-ai-governance/"
+      ]
+    },
+    {
+      "name": "Effective Altruism Netherlands",
+      "shortName": "EA Netherlands",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "EXISTENTIAL_RISK"],
+      "city": "Amsterdam",
+      "address": "Van Diemenstraat 92, 1013 CN Amsterdam",
+      "website": "https://effectiefaltruisme.nl/en/join-a-group",
+      "description": "National effective-altruism organisation (Effectief Altruïsme Nederland, an ANBI) that supports university and city groups in nine Dutch cities, runs an EA Fellowship, a career guide and jobs board, and a co-working space. It lists AI among today's priority problems, hosts a national AI-safety WhatsApp community, and names Safe AI Netherlands among the Dutch organisations effective altruism helped give rise to.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2017,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "National AI safety community (WhatsApp)", "category": "Programme"},
+        {"name": "EA Fellowship", "category": "Course"}
+      ],
+      "flagshipProjects": [
+        "EA Fellowship",
+        "National AI-safety WhatsApp community",
+        "Jobs board and career guide for the Netherlands"
+      ],
+      "relationships": [
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Names SAIN among new Dutch organisations that effective altruism helped give rise to", "source": "https://effectiefaltruisme.nl/en/"},
+        {"partner": "Effective Altruism Delft", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed as the university group for TU Delft", "source": "https://effectiefaltruisme.nl/en/join-a-group"},
+        {"partner": "Effective Altruism Eindhoven", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed as the university group for TU/e", "source": "https://effectiefaltruisme.nl/en/join-a-group"},
+        {"partner": "The Hague Effective Altruism", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed as the group for Leiden University College The Hague and as the city group for The Hague", "source": "https://effectiefaltruisme.nl/en/join-a-group"},
+        {"partner": "Positive Impact Society Erasmus", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed as the university group for Erasmus University Rotterdam", "source": "https://effectiefaltruisme.nl/en/join-a-group"},
+        {"partner": "Effective Altruism Tilburg", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed as the university group for Tilburg University", "source": "https://effectiefaltruisme.nl/en/join-a-group"},
+        {"partner": "Effective Altruism Leiden", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed as the university group for Leiden University", "source": "https://effectiefaltruisme.nl/en/join-a-group"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://effectiefaltruisme.nl/en/",
+        "https://effectiefaltruisme.nl/en/join-a-group"
+      ]
+    },
+    {
+      "name": "Effective Altruism Delft",
+      "shortName": "EA Delft",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "EXISTENTIAL_RISK"],
+      "city": "Delft",
+      "address": null,
+      "website": "https://eadelft.org/",
+      "description": "Student organisation for TU Delft students that runs free multi-week programmes and discussions on working on the world's most pressing problems, helps with impact-focused theses and projects, and organises socials. EA Netherlands lists it as TU Delft's university group and counts AI among priority problems, but EA Delft's own site does not describe a dedicated AI-safety programme.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Multi-week introductory programmes"
+      ],
+      "relationships": [
+        {"partner": "Delft University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed among TU Delft's student associations", "source": "https://www.tudelft.nl/onderwijs/praktische-zaken/studie-studentenverenigingen/verenigingen/effective-altruism-delft"},
+        {"partner": "Effective Altruism Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed by EA Netherlands as the TU Delft university group", "source": "https://effectiefaltruisme.nl/en/join-a-group"}
+      ],
+      "chapterNote": "Most direct recruitment channel for SAIN Delft: its programme alumni and WhatsApp community are a ready audience for an intro AI-safety course, and joint socials or a co-run reading group could reconnect the former Delft AI Safety Initiative audience.",
+      "sources": [
+        "https://eadelft.org/",
+        "https://effectiefaltruisme.nl/en/join-a-group"
+      ]
+    },
+    {
+      "name": "Delft AI Safety Initiative",
+      "shortName": "DAISI",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ALIGNMENT", "EVALUATIONS"],
+      "city": "Delft",
+      "address": null,
+      "website": "https://www.delftaisafety.org/",
+      "description": "Student-led group at TU Delft, started around the turn of 2022-2023, that aimed to help students and academics reduce risks from advanced AI through AI Safety Fundamentals reading groups (Alignment 101/201), paper deep-dives, team projects, one-on-one advice and hackathons, including one on testing whether AI systems are safe. Its website shows no dated activity after mid-2023 and an empty events list, although the aisafety.com directory still lists it as active.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Safety Fundamentals reading groups",
+        "AI safety hackathons (incl. an AI testing hackathon)",
+        "Alignment 101 and Alignment 201 curricula"
+      ],
+      "relationships": [
+        {"partner": "Delft University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Student-led initiative for TU Delft students and academics, profiled by TU Delft's news outlet Delta", "source": "https://delta.tudelft.nl/?p=51542"}
+      ],
+      "chapterNote": "SAIN Delft could take over or revive this group's role (alumni, channels, hackathon format) rather than duplicate it; former members are a natural pool of facilitators for a technical course.",
+      "sources": [
+        "https://www.delftaisafety.org/",
+        "https://delta.tudelft.nl/?p=51542",
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "Effective Altruism Eindhoven",
+      "shortName": "EA Eindhoven",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ALIGNMENT"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://www.tue.nl/universiteit/community/effective-altruism-eindhoven",
+      "description": "Student community at Eindhoven University of Technology, launched at TU/e in September 2022, that runs introductory effective-altruism programmes and socials. It has an AI-safety team (EAIST) that has run AI Safety Fundamentals in Eindhoven, and it organised an 'EA and AI Safety Social' at the Hubble Community Café on the TU/e campus on 1 December 2026.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2022,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Eindhoven AI Safety Team (EAIST)", "category": "Team"}
+      ],
+      "flagshipProjects": [
+        "EA and AI Safety Social (December 2026)",
+        "Introductory fellowships"
+      ],
+      "relationships": [
+        {"partner": "Eindhoven University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Student community listed on TU/e's community pages", "source": "https://www.tue.nl/universiteit/community/effective-altruism-eindhoven"},
+        {"partner": "Effective Altruism Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed by EA Netherlands as the TU/e university group", "source": "https://effectiefaltruisme.nl/en/join-a-group"}
+      ],
+      "chapterNote": "The most active AI-safety-interested student community in Eindhoven today: SAIN Eindhoven could co-host socials on campus and recruit its first course cohort and facilitators here.",
+      "sources": [
+        "https://www.tue.nl/universiteit/community/effective-altruism-eindhoven",
+        "https://luma.com/t9ssk4ck",
+        "https://www.cursor.tue.nl/en/nieuws/2022/september/week-2/improving-the-world-as-effectively-as-possible",
+        "https://www.eatilburg.nl/ai-safety-initiative"
+      ]
+    },
+    {
+      "name": "Eindhoven AI Safety Team",
+      "shortName": "EAIST",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": "Effective Altruism Eindhoven",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "ALIGNMENT"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://forum.effectivealtruism.org/groups/mbXrfW6rHRS4m7zn8",
+      "description": "AI-safety team linked to EA Eindhoven that provides a platform to learn about and discuss risks from advanced AI and has run the in-person AI Safety Fundamentals alignment programme in Eindhoven. The aisafety.com directory lists it as active, but its former web page has expired, so current activity could not be confirmed.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Safety Fundamentals alignment programme (Eindhoven)"
+      ],
+      "relationships": [
+        {"partner": "Tilburg AI Safety Initiative", "partnerCountry": "NL", "type": "collaboration", "description": "TAISI runs the governance fellowship in Tilburg and refers students to EAIST's technical AI Safety Fundamentals alignment programme", "source": "https://www.eatilburg.nl/ai-safety-initiative"}
+      ],
+      "chapterNote": "Existing technical reading-group format and alumni in Eindhoven: SAIN Eindhoven could absorb or partner with it for its technical course and facilitator pool.",
+      "sources": [
+        "https://www.aisafety.com/communities",
+        "https://www.eatilburg.nl/ai-safety-initiative"
+      ]
+    },
+    {
+      "name": "Tilburg AI Safety Initiative",
+      "shortName": "TAISI",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": "Effective Altruism Tilburg",
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION", "AI_GOVERNANCE"],
+      "city": "Tilburg",
+      "address": null,
+      "website": "https://www.eatilburg.nl/ai-safety-initiative",
+      "description": "AI-safety team of Effective Altruism Tilburg at Tilburg University, focused mainly on AI governance. It runs an in-person eight-week AI Governance Fellowship (AI Safety Fundamentals governance curriculum) at Tilburg University, organised a live Q&A with OpenAI researchers on AI and the future of humanity, and refers technical students to Eindhoven's AI-safety team.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI Governance Fellowship (Tilburg University)",
+        "Live Q&A with OpenAI researchers on AI and the future of humanity"
+      ],
+      "relationships": [
+        {"partner": "Tilburg University", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Student group at Tilburg University; its fellowship runs in person at the university", "source": "https://www.eatilburg.nl/ai-safety-initiative"},
+        {"partner": "Eindhoven AI Safety Team", "partnerCountry": "NL", "type": "collaboration", "description": "Divides tracks with Eindhoven: TAISI runs governance, EAIST the technical alignment programme", "source": "https://www.eatilburg.nl/ai-safety-initiative"}
+      ],
+      "chapterNote": "Brabant's governance-focused AI-safety group: SAIN Eindhoven could share facilitators with it, run joint Brabant events or a shared governance track, and recruit Tilburg law and policy students.",
+      "sources": [
+        "https://www.eatilburg.nl/ai-safety-initiative",
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "The Hague Effective Altruism",
+      "shortName": "THEA",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "AI_GOVERNANCE", "CYBERSECURITY", "EDUCATION"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.thehagueea.org/",
+      "description": "Effective-altruism community of students and professionals in The Hague, listed by EA Netherlands as the group for Leiden University College The Hague and for the city, running an Intro Fellowship, socials and talks including on AI. It co-organised the first The Hague Policy Hackathon (9-11 October 2026, University Campus Spui) on cybersecurity, AI and public policy with the Data for Public Impact Network.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "The Hague Policy Hackathon (co-organiser, October 2026)",
+        "Intro Fellowship"
+      ],
+      "relationships": [
+        {"partner": "Data for Public Impact Network", "partnerCountry": "NL", "type": "collaboration", "description": "Co-organised The Hague Policy Hackathon 2026; DPI Network is listed as a THEA partner", "source": "https://thehague.dpi.network/about"},
+        {"partner": "Centre for Effective Altruism", "partnerCountry": "GB", "type": "curated_organisation_relation", "description": "Listed as THEA's sponsor", "source": "https://www.thehagueea.org/"},
+        {"partner": "Apart Research", "partnerCountry": null, "type": "curated_organisation_relation", "description": "Listed among THEA's sponsors and partners", "source": "https://www.thehagueea.org/"},
+        {"partner": "Leiden University College The Hague", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "EA Netherlands lists THEA as the university group for Leiden University College The Hague", "source": "https://effectiefaltruisme.nl/en/join-a-group"}
+      ],
+      "chapterNote": "Closest existing AI-safety-adjacent community in The Hague: SAIN The Hague could co-host policy talks and a governance course with it, reuse its hackathon partnerships (DPI Network, HSD, Leiden University) and recruit from its fellowship.",
+      "sources": [
+        "https://www.thehagueea.org/",
+        "https://www.thehagueea.org/events",
+        "https://thehague.dpi.network/about",
+        "https://effectiefaltruisme.nl/en/join-a-group"
+      ]
+    },
+    {
+      "name": "Positive Impact Society Erasmus",
+      "shortName": "PISE",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "AI_GOVERNANCE", "EDUCATION"],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://piserotterdam.com/",
+      "description": "Student organisation (Stichting Positive Impact Society Erasmus) at Erasmus University Rotterdam that follows effective-altruism principles and runs an intro fellowship and events. It previously ran an AI-safety track teaching students about AI safety, mainly AI governance; the aisafety.com directory lists that track as inactive and its AI-safety web page is no longer online.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Intro fellowship"
+      ],
+      "relationships": [
+        {"partner": "Erasmus University Rotterdam", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Student organisation at Erasmus University Rotterdam", "source": "https://piserotterdam.com/"},
+        {"partner": "Effective Altruism Netherlands", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed by EA Netherlands as the Erasmus University Rotterdam group", "source": "https://effectiefaltruisme.nl/en/join-a-group"}
+      ],
+      "chapterNote": "Rotterdam entry point for a The Hague/Delft chapter: PISE's fellowship and event calendar can promote SAIN governance courses to Erasmus students, and it could host a revived AI-governance reading group.",
+      "sources": [
+        "https://piserotterdam.com/",
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "AI Safety Maastricht",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION"],
+      "city": "Maastricht",
+      "address": null,
+      "website": "https://www.instagram.com/ai_safety_maastricht",
+      "description": "Local AI-safety group in Maastricht that runs book deep-dives, paper-reading sessions and hosted talks; it is listed as semi-active in the aisafety.com community directory and has no web presence beyond social media.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Paper-reading sessions and hosted talks"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "Existential Risks from Emerging Technologies",
+      "shortName": "ERET",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EXISTENTIAL_RISK"],
+      "city": "Nijmegen",
+      "address": null,
+      "website": "https://www.aisafety.com/communities",
+      "description": "Student group at Radboud University Nijmegen on existential risks from emerging technologies, listed in the aisafety.com directory as active with AI safety as its main focus. It has no public website, so its activities could not be verified further.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.aisafety.com/communities"
+      ]
+    },
+    {
+      "name": "AI Student Network (Leiden University)",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["EDUCATION", "AI_ETHICS", "FIELD_BUILDING"],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://www.student.universiteitleiden.nl/en/news/2025/12/new-student-ai-network-is-brimming-with-ideas-about-studying-and-testing-in-the-age-of-ai",
+      "description": "Student network set up in 2025 by Honours students of Leiden University's Data Science and Artificial Intelligence bachelor's programme, meeting in the Faculty of Social Sciences building. It combines peer support on programming and AI tools with critical discussion of the social, environmental, political and ethical implications of AI, including generative AI in assessment.",
+      "aiSafetyRelevance": "low",
+      "founded": 2025,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Proposals for alternative assessment methods in the age of generative AI"
+      ],
+      "relationships": [
+        {"partner": "Leiden University", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Student network founded within Leiden University's DSAI bachelor's and Honours College", "source": "https://www.student.universiteitleiden.nl/en/news/2025/12/new-student-ai-network-is-brimming-with-ideas-about-studying-and-testing-in-the-age-of-ai"}
+      ],
+      "chapterNote": "Natural Leiden co-host for AI-safety and AI-governance discussion evenings and a recruitment channel among Leiden data-science and AI students for a The Hague/Delft chapter's courses.",
+      "sources": [
+        "https://www.student.universiteitleiden.nl/en/news/2025/12/new-student-ai-network-is-brimming-with-ideas-about-studying-and-testing-in-the-age-of-ai"
+      ]
+    },
+    {
+      "name": "W.I.S.V. 'Christiaan Huygens'",
+      "shortName": "CH",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["EDUCATION", "FIELD_BUILDING"],
+      "city": "Delft",
+      "address": null,
+      "website": "https://ch.tudelft.nl/",
+      "description": "Study association for Applied Mathematics and Computer Science at TU Delft, organising more than 100 activities a year including lunch lectures, career events and study trips. No AI-safety-specific activity was found, but its lunch-lecture format and announcement channels make it a plausible co-host for AI-safety talks.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "LunCH lectures"
+      ],
+      "relationships": [
+        {"partner": "Delft University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Study association for Applied Mathematics and Computer Science students at TU Delft", "source": "https://ch.tudelft.nl/"}
+      ],
+      "chapterNote": "Co-host a lunch lecture or evening talk on AI safety and promote SAIN Delft's technical course through its general, master and career WhatsApp announcement groups.",
+      "sources": [
+        "https://ch.tudelft.nl/",
+        "https://ch.tudelft.nl/association/"
+      ]
+    },
+    {
+      "name": "GEWIS (Gemeenschap van Wiskunde en Informatica Studenten)",
+      "shortName": "GEWIS",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "student_group",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["EDUCATION", "FIELD_BUILDING"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://gewis.nl/en/association",
+      "description": "Study association for students of the Department of Mathematics and Computer Science at Eindhoven University of Technology, founded on 28 June 1982. No AI-safety-specific activity was found; as the association of TU/e's mathematics and computer-science students it is a plausible co-host for technical AI-safety talks.",
+      "aiSafetyRelevance": "low",
+      "founded": 1982,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [],
+      "relationships": [
+        {"partner": "Eindhoven University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Study association of TU/e's Department of Mathematics and Computer Science", "source": "https://gewis.nl/en/association"}
+      ],
+      "chapterNote": "Co-host lunch lectures or symposium slots on AI safety and advertise SAIN Eindhoven's technical course to mathematics and computer-science students.",
+      "sources": [
+        "https://gewis.nl/",
+        "https://gewis.nl/en/association"
+      ]
+    },
+    {
+      "name": "The Hague Centre for Strategic Studies",
+      "shortName": "HCSS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "think_tank",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": ["MILITARY_AI", "INTERNATIONAL_GOVERNANCE", "AI_GOVERNANCE", "CYBERSECURITY"],
+      "city": "The Hague",
+      "address": "Lange Voorhout 1, 2514 EA The Hague",
+      "website": "https://hcss.nl/gcreaim/",
+      "description": "Independent think tank founded in 2007 that researches geopolitics, defence and security. Its AI work includes an 'AI in the Military Domain' programme, acting as secretariat of the Global Commission on Responsible AI in the Military Domain, analysis of the UN expert framework on lethal autonomous weapon systems and its industry impact, emerging-technology and cyber programmes, and partnership in ELSA Lab Defence.",
+      "aiSafetyRelevance": "high",
+      "founded": 2007,
+      "sizeBand": "51-250",
+      "departments": [
+        {"name": "AI in the Military Domain programme", "category": "Programme"},
+        {"name": "Emerging Technologies", "category": "Programme"},
+        {"name": "Cyber Security / Cyber Arms Watch", "category": "Programme"},
+        {"name": "GC REAIM secretariat", "category": "Team"}
+      ],
+      "flagshipProjects": [
+        "GC REAIM 'Responsible by Design' strategic guidance report (2025)",
+        "Human Responsibility and Accountability: compliance challenges and industrial impact of the GGE framework (2026)",
+        "Cyber Arms Watch monitor",
+        "HCSS Code of Conduct for Responsible Use of AI (2026)"
+      ],
+      "relationships": [
+        {"partner": "Global Commission on Responsible Artificial Intelligence in the Military Domain", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "HCSS acted as the Commission's secretariat", "source": "https://hcss.nl/gcreaim/"},
+        {"partner": "Ministry of Foreign Affairs", "partnerCountry": "NL", "type": "collaboration", "description": "HCSS ran the GC REAIM secretariat at the request of the Dutch Ministry of Foreign Affairs", "source": "https://hcss.nl/gcreaim/"},
+        {"partner": "ELSA Lab Defence", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Partner in the NWA-funded ELSA Lab Defence consortium on responsible military AI", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"}
+      ],
+      "chapterNote": "Key The Hague source of military-AI and AI-governance expertise: SAIN The Hague could invite HCSS researchers as speakers on autonomous weapons and military-AI governance, use GC REAIM outputs in its governance course, and explore student internships.",
+      "sources": [
+        "https://hcss.nl/",
+        "https://hcss.nl/gcreaim/",
+        "https://hcss.nl/news/10-years-hcss-the-founding-of-hcss/",
+        "https://hcss.nl/report/human-responsibility-and-accountability-compliance-challenges-and-the-industrial-impact-of-the-gge-framework/"
+      ]
+    },
+    {
+      "name": "Global Commission on Responsible Artificial Intelligence in the Military Domain",
+      "shortName": "GC REAIM",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "advisory_council",
+      "parentOrganization": "The Hague Centre for Strategic Studies",
+      "pillar": "AI Security & Defence",
+      "domains": ["MILITARY_AI", "INTERNATIONAL_GOVERNANCE", "AI_GOVERNANCE"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://hcss.nl/gcreaim/",
+      "description": "Independent global commission launched by the Dutch government at the 2023 REAIM Summit in The Hague, with HCSS as secretariat, to build shared understanding on governing AI in the military domain. After meetings in Washington, Seoul, Stellenbosch, Abu Dhabi and The Hague it published the strategic guidance report 'Responsible by Design' (September 2025), with recommendations for states, militaries and industry across the AI life-cycle, and then concluded its activities.",
+      "aiSafetyRelevance": "high",
+      "founded": 2023,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Responsible by Design: Strategic Guidance Report (2025)",
+        "Expert policy note series (2025)",
+        "GC REAIM Symposium: Next Steps for Responsible Practice (2025)"
+      ],
+      "relationships": [
+        {"partner": "The Hague Centre for Strategic Studies", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "HCSS hosted the Commission's secretariat", "source": "https://hcss.nl/gcreaim/"},
+        {"partner": "Ministry of Foreign Affairs", "partnerCountry": "NL", "type": "spinoff", "description": "Launched as an initiative of the Dutch government at the 2023 REAIM Summit; secretariat set up at the Ministry's request", "source": "https://hcss.nl/gcreaim/"}
+      ],
+      "chapterNote": "Although concluded, its report and expert network are ready-made material for a military-AI module in a The Hague governance course, and its The Hague-based contributors are potential speakers.",
+      "sources": [
+        "https://hcss.nl/gcreaim/",
+        "https://hcss.nl/report/gc-reaim-responsible-by-design-strategic-guidance-report/",
+        "https://disarmament.unoda.org/en/updates/responsible-design-conversation-global-commission-responsible-ai-military-domain"
+      ]
+    },
+    {
+      "name": "Netherlands Institute of International Relations 'Clingendael'",
+      "shortName": "Clingendael",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "think_tank",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": ["AI_GOVERNANCE", "INTERNATIONAL_GOVERNANCE", "MILITARY_AI", "AI_ACT", "CYBERSECURITY"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.clingendael.org/publication/plausible-tomorrows-prompt-action-ai",
+      "description": "Institute for international relations, founded in 1983, that combines research with training for diplomats and officials. Its geopolitics of technology and digitalisation work covers AI and Dutch national security (scenario report, 2025), democratic oversight of AI in defence, policing and border management (2026), trusted AI partnerships (2026) and the military use of AI in European defence plans, and it runs a course on cyber and AI in the international context.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1983,
+      "sizeBand": "51-250",
+      "departments": [
+        {"name": "Geopolitics of Technology and Digitalisation programme", "category": "Programme"},
+        {"name": "Cyber and AI in the International Context: Security, Power and Governance", "category": "Course"}
+      ],
+      "flagshipProjects": [
+        "From Plausible Tomorrows to Prompt Action on AI (2025)",
+        "All Watched Over by Machines of Loving Grace (2026)",
+        "Europe's Moment to Act on Trusted AI Partnerships (2026)",
+        "ReArm Europe: A lack of a viable short-term strategy on the military use of AI",
+        "AI diplomacy training for ASEAN officials (2025)"
+      ],
+      "relationships": [
+        {"partner": "International Centre for Counter-Terrorism", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Co-founder of ICCT in 2010, together with the Asser Institute and Leiden University's ISGA", "source": "https://icct.nl/about"}
+      ],
+      "chapterNote": "Speakers and material for a The Hague governance track (AI and national security, AI diplomacy); its training of diplomats and officials targets the same civil-servant audience SAIN The Hague wants to reach.",
+      "sources": [
+        "https://www.clingendael.org/publication/plausible-tomorrows-prompt-action-ai",
+        "https://www.clingendael.org/training/cyber-and-ai-international-context-security-power-and-governance",
+        "https://www.clingendael.org/publication/rearm-europe-lack-viable-short-term-strategy-military-use-ai",
+        "https://www.clingendael.org/sites/default/files/2026-03/PB_Trusted_AI_Partnerships.pdf",
+        "https://www.clingendael.org/sites/default/files/2023-06/annual-report-2022.pdf"
+      ]
+    },
+    {
+      "name": "T.M.C. Asser Instituut",
+      "shortName": "Asser Institute",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_institute",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": ["MILITARY_AI", "INTERNATIONAL_GOVERNANCE", "AI_GOVERNANCE", "HUMAN_RIGHTS"],
+      "city": "The Hague",
+      "address": "R.J. Schimmelpennincklaan 20-22, 2517 JN Den Haag",
+      "website": "https://www.asser.nl/research/regulation-in-the-public-interest-disruptive-technologies-in-peace-and-security/",
+      "description": "Inter-university institute for international and European law in The Hague (founded 1965) that acts as the University of Amsterdam's vanguard institute in the city. Its research strand on disruptive technologies in peace and security studies the regulation of military AI and data-driven warfare; it ran the NWO-funded DILEMA project on designing international law and ethics into military AI and is a partner in ELSA Lab Defence.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1965,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Regulation in the public interest: Disruptive technologies in peace and security", "category": "Research group"},
+        {"name": "DILEMA Lecture Series", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "DILEMA: Designing international law and ethics into military AI (NWO-MVI, 2020-2024)",
+        "ELSA Lab Defence (2023-2027)",
+        "DILEMA Lecture Series",
+        "Legal acceptability toolkit for military AI"
+      ],
+      "relationships": [
+        {"partner": "University of Amsterdam", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "The institute is the University of Amsterdam's vanguard institute in The Hague", "source": "https://www.asser.nl/about-us/"},
+        {"partner": "Dutch Research Council (NWO)", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "DILEMA was funded by NWO's Responsible Innovation programme (MVI.19.017)", "source": "https://www.asser.nl/projects/dilema-designing-international-law-and-ethics-into-military-artificial-intelligence/"},
+        {"partner": "ELSA Lab Defence", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Asser refines and applies the ELSA methodology to defence cases within the NWA-funded consortium", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "International Centre for Counter-Terrorism", "partnerCountry": "NL", "type": "shared_board", "description": "Founding member of ICCT, still represented on its Supervisory Board", "source": "https://icct.nl/about"}
+      ],
+      "chapterNote": "Speakers and a lecture-series format on military AI and international law for a The Hague governance track; its public lectures could be co-promoted and its conference facilities are an option for policy-oriented events.",
+      "sources": [
+        "https://www.asser.nl/about-us/",
+        "https://www.asser.nl/research/strands/",
+        "https://www.asser.nl/research/regulation-in-the-public-interest-disruptive-technologies-in-peace-and-security/",
+        "https://www.asser.nl/projects/dilema-designing-international-law-and-ethics-into-military-artificial-intelligence/",
+        "https://www.asser.nl/projects/elsa-lab-defence/"
+      ]
+    },
+    {
+      "name": "Rathenau Instituut",
+      "shortName": "Rathenau",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "research_institute",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": ["AI_GOVERNANCE", "DISINFORMATION", "FOUNDATION_MODELS", "AI_ETHICS"],
+      "city": "The Hague",
+      "address": "Anna van Saksenlaan 51, 2593 HW The Hague",
+      "website": "https://www.rathenau.nl/en/digitalisation",
+      "description": "Technology-assessment institute established by the Dutch government in 1986 that informs parliament and public debate on science, technology and society. Recent AI-related work includes a report requested by the House of Representatives' digital affairs committee on how platform recommender systems can enable election interference (2026) and a study of governance choices for generative AI in Dutch science (2026).",
+      "aiSafetyRelevance": "medium",
+      "founded": 1986,
+      "sizeBand": "51-250",
+      "departments": [
+        {"name": "Digitalisation theme", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Scrolling to the ballot box (2026)",
+        "Regie over AI in de wetenschap (2026)",
+        "AI in de wetenschap blog series (2026)",
+        "Work Programme 2025-2026"
+      ],
+      "relationships": [
+        {"partner": "House of Representatives of the Netherlands", "partnerCountry": "NL", "type": "collaboration", "description": "Report on recommender systems and election interference requested by the House Committee on Digital Affairs", "source": "https://www.rathenau.nl/en/digitalisation/reviewing-relationship-technology-companies/scrolling-ballot-box"}
+      ],
+      "chapterNote": "Source of Dutch-language policy analysis and speakers for a governance course; its parliamentary briefings show the policy-access route SAIN The Hague wants, so joint public events or expert input to SAIN policy projects are plausible.",
+      "sources": [
+        "https://www.rathenau.nl/en",
+        "https://www.rathenau.nl/en/about-us",
+        "https://www.rathenau.nl/en/about-us/who-we-are",
+        "https://www.rathenau.nl/nl/werking-van-het-wetenschapssysteem/wetenschap-van-de-toekomst/regie-over-ai-de-wetenschap"
+      ]
+    },
+    {
+      "name": "International Centre for Counter-Terrorism",
+      "shortName": "ICCT",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "think_tank",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": ["AI_SECURITY", "FOUNDATION_MODELS", "DISINFORMATION", "HUMAN_RIGHTS"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://icct.nl/tech-and-terrorism",
+      "description": "Independent think-and-do tank in The Hague, established in 2010 by the Asser Institute, Leiden University's Institute of Security and Global Affairs and Clingendael. Its Tech and Terrorism work tracks extremist misuse of technology including AI, such as a 2026 analysis of twelve violent plots supported by AI chatbots and research on how far-right actors jailbreak AI models.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2010,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Tech and Terrorism", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "'Tell me how to make a bomb': Terrorist use of conversational AI (2026)",
+        "'Say it's only fictional': How the far-right is jailbreaking AI"
+      ],
+      "relationships": [
+        {"partner": "T.M.C. Asser Instituut", "partnerCountry": "NL", "type": "spinoff", "description": "ICCT was established in 2010 by the Asser Institute, Leiden University's ISGA and Clingendael", "source": "https://icct.nl/about"},
+        {"partner": "Leiden University", "partnerCountry": "NL", "type": "spinoff", "description": "Co-founded by Leiden University's Institute of Security and Global Affairs, which remains on ICCT's Supervisory Board", "source": "https://icct.nl/about"},
+        {"partner": "Netherlands Institute of International Relations 'Clingendael'", "partnerCountry": "NL", "type": "spinoff", "description": "Clingendael is one of ICCT's three founding institutions", "source": "https://icct.nl/about"},
+        {"partner": "T.M.C. Asser Instituut", "partnerCountry": "NL", "type": "shared_board", "description": "The Asser Institute is represented on ICCT's Supervisory Board", "source": "https://icct.nl/about"}
+      ],
+      "chapterNote": "Speakers on AI misuse and AI security (chatbot-assisted attacks, jailbreaking) for a The Hague governance track or security-themed event, linking SAIN to the counter-terrorism policy community.",
+      "sources": [
+        "https://icct.nl/",
+        "https://icct.nl/about",
+        "https://icct.nl/tech-and-terrorism",
+        "https://icct.nl/publication/tell-me-how-make-bomb-terrorist-use-conversational-ai-evidence-and-prospects"
+      ]
+    },
+    {
+      "name": "Bits of Freedom",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["HUMAN_RIGHTS", "PRIVACY_DATA", "PUBLIC_SECTOR_ALGORITHMS", "ADVOCACY"],
+      "city": "Amsterdam",
+      "address": "Prinseneiland 97hs, 1013 LN Amsterdam",
+      "website": "https://www.bitsoffreedom.nl/dossiers/kunstmatige-intelligentie/",
+      "description": "Dutch digital-rights foundation, founded in 1999, that defends privacy and freedom of communication online and accepts no funding from governments or Big Tech. Its artificial-intelligence dossier argues that automated decisions must protect fundamental rights, be transparent and contestable and be subject to effective oversight, citing the childcare-benefits scandal, and it also campaigns on facial recognition and biometric surveillance.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1999,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Artificial intelligence dossier", "category": "Programme"},
+        {"name": "Facial recognition and biometric surveillance dossiers", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Artificial intelligence dossier",
+        "Facial recognition and biometric surveillance campaigning",
+        "Weg van Big Tech campaign"
+      ],
+      "relationships": [
+        {"partner": "European Digital Rights (EDRi)", "partnerCountry": "BE", "type": "curated_organisation_relation", "description": "Member of the EDRi network", "source": "https://edri.org/about-us/our-network/"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.bitsoffreedom.nl/",
+        "https://www.bitsoffreedom.nl/over-ons/",
+        "https://www.bitsoffreedom.nl/contact/",
+        "https://www.bitsoffreedom.nl/dossiers/kunstmatige-intelligentie/"
+      ]
+    },
+    {
+      "name": "Waag Futurelab",
+      "shortName": "Waag",
+      "actorGroup": "Knowledge",
+      "type": "ngo",
+      "subtype": "research_institute",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["AI_ETHICS", "ALIGNMENT", "PUBLIC_SECTOR_ALGORITHMS", "FOUNDATION_MODELS", "HUMAN_AI_INTERACTION"],
+      "city": "Amsterdam",
+      "address": "Nieuwmarkt 4, 1012 CR Amsterdam",
+      "website": "https://waag.org/en/lab/future-internet-lab/",
+      "description": "Amsterdam research, design and development lab on technology and society, founded in 1994. Its Future Internet Lab works with TNO on participatory methods to identify and embed societal values in the Dutch language model GPT-NL, runs Algo-Rights (a helpdesk for reporting problems with government algorithmic decisions), Algo-Lit and Algo-Resist, and explores open-source AI and European language models for digital autonomy.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1994,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Future Internet Lab", "category": "Lab"}
+      ],
+      "flagshipProjects": [
+        "Participatory methods for aligning language models (GPT-NL, with TNO)",
+        "Algo-Rights helpdesk",
+        "Algo-Resist workshops for civil servants",
+        "DECIDE (transparent, human-centred AI decision-making with residents)",
+        "City Deal on AI (signatory)"
+      ],
+      "relationships": [
+        {"partner": "TNO", "partnerCountry": "NL", "type": "collaboration", "description": "Joint study on participatory value alignment for the GPT-NL language model", "source": "https://waag.org/en/lab/future-internet-lab/"},
+        {"partner": "PublicSpaces", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Waag co-initiated the PublicSpaces foundation with public organisations", "source": "https://waag.org/en/lab/future-internet-lab/"},
+        {"partner": "University of Amsterdam", "partnerCountry": "NL", "type": "collaboration", "description": "Residents co-designed an AI tool that detects suspicious smoke emissions with Waag and UvA", "source": "https://waag.org/en/article/citizens-develop-ai-tool-waag-and-uva/"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://waag.org/en/",
+        "https://waag.org/en/about-waag/",
+        "https://waag.org/en/lab/future-internet-lab/",
+        "https://waag.org/en/article/waag-signs-city-deal-ai/"
+      ]
+    },
+    {
+      "name": "Algorithm Audit",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "FAIRNESS", "PUBLIC_SECTOR_ALGORITHMS", "AI_ACT", "EVALUATIONS"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://algorithmaudit.eu/",
+      "description": "Non-profit foundation with an office in The Hague that builds public knowledge on responsible AI by combining statistics, law and ethics. It publishes 'algoprudence' (case-based normative advice from independent commissions), audits algorithmic systems such as a risk-profiling process at DUO, develops open-source tools (an unsupervised bias detection tool, a synthetic data generator, the AI and Algorithms Qualification Tool), trains civil servants on AI evaluation, and contributes to AI Act standards as a member of NEN and CEN-CENELEC.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Algoprudence case repository", "category": "Programme"},
+        {"name": "AI Act standards knowledge base", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Algoprudence case repository",
+        "Unsupervised bias detection tool",
+        "Synthetic data generation tool",
+        "AI and Algorithms Qualification Tool (AI AQT)",
+        "Masterclass 'AI Evaluation' for civil servants (2026)"
+      ],
+      "relationships": [
+        {"partner": "NEN (Royal Netherlands Standardization Institute)", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Member of the Dutch standardisation organisation NEN, contributing to AI Act standards", "source": "https://algorithmaudit.eu/"},
+        {"partner": "CEN-CENELEC", "partnerCountry": "BE", "type": "curated_organisation_relation", "description": "Member of European standardisation work on AI Act standards", "source": "https://algorithmaudit.eu/"},
+        {"partner": "SIDN Fund", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "SIDN Fund supports the Algorithm Audit knowledge platform with an unrestricted grant", "source": "https://www.sidn.nl/en/news-and-blogs/fair-algorithms-the-importance-of-transparency-and-collaboration"},
+        {"partner": "Dienst Uitvoering Onderwijs (DUO)", "partnerCountry": "NL", "type": "collaboration", "description": "DUO commissioned Algorithm Audit to examine possible bias in its student-grant control process", "source": "https://www.duo.nl/images/rapport-algoritm-audit.pdf"}
+      ],
+      "chapterNote": "Hands-on The Hague partner: it already trains civil servants and regulators on AI evaluation, so it could teach an applied evaluation/audit session in SAIN The Hague's governance course, offer project or thesis topics around its open-source tools, and connect SAIN to public-sector algorithm practitioners.",
+      "sources": [
+        "https://algorithmaudit.eu/",
+        "https://algorithmaudit.eu/about/",
+        "https://algorithmaudit.eu/about/faq/",
+        "https://algorithmaudit.eu/about/vacancies/",
+        "https://algorithmaudit.eu/events/activities/",
+        "https://www.sidn.nl/en/news-and-blogs/fair-algorithms-the-importance-of-transparency-and-collaboration"
+      ]
+    },
+    {
+      "name": "Amnesty International Netherlands",
+      "shortName": "Amnesty NL",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": "Amnesty International",
+      "pillar": "Ethics & Society",
+      "domains": ["HUMAN_RIGHTS", "PUBLIC_SECTOR_ALGORITHMS", "FAIRNESS", "ADVOCACY"],
+      "city": "Amsterdam",
+      "address": "Keizersgracht 177, 1016 DR Amsterdam",
+      "website": "https://www.amnesty.nl/wat-we-doen/tech-en-mensenrechten",
+      "description": "Dutch section of Amnesty International. Its technology and human-rights work targets discriminatory algorithmic risk profiling by government, including the 2021 'Xenophobic Machines' investigation of the childcare-benefits scandal and research on a predictive-policing project in Roermond, and campaigns on surveillance and Big Tech business models.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Technology and human rights", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Xenophobic Machines report (2021)",
+        "Research on predictive policing in Roermond (2020)",
+        "Campaign against discriminatory government risk profiles"
+      ],
+      "relationships": [
+        {"partner": "Nederlands Juristen Comité voor de Mensenrechten", "partnerCountry": "NL", "type": "collaboration", "description": "Joint analysis of government risk profiling and social scoring in light of the AI Act", "source": "https://njcm.nl/actueel_cat/mensenrechten-technologie/"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.amnesty.nl/wat-we-doen/tech-en-mensenrechten",
+        "https://www.amnesty.nl/wie-we-zijn/contact",
+        "https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+        "https://www.amnesty.org/en/latest/press-release/2020/09/netherlands-end-mass-surveillance-predictive-policing/"
+      ]
+    },
+    {
+      "name": "ECP | Platform voor de InformatieSamenleving",
+      "shortName": "ECP",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["AI_ETHICS", "STANDARDS_AUDITING", "PRIVACY_DATA", "AI_GOVERNANCE"],
+      "city": "The Hague",
+      "address": "Maanweg 174, 2516 AB Den Haag",
+      "website": "https://ecp.nl/thema/ai/",
+      "description": "Independent public-private platform in The Hague that brings together government, academia, business, education and civil society on a trustworthy digital society. Its AI work includes the Artificial Intelligence Impact Assessment (AIIA), the guidance-ethics approach (Aanpak Begeleidingsethiek), practical guidance on safe use of AI chatbots, and essays on AI and human rights and on supervision with algorithms.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Aanpak Begeleidingsethiek (guidance ethics approach)", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Artificial Intelligence Impact Assessment (AIIA)",
+        "Aanpak Begeleidingsethiek",
+        "Hulpmiddel: veilig gebruik AI-chatbot (2025)",
+        "Essay Artificial Intelligence en mensenrechten",
+        "Nationale Privacy Conferentie"
+      ],
+      "relationships": [
+        {"partner": "TNO", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed among ECP's participants", "source": "https://ecp.nl/"},
+        {"partner": "Tilburg University", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Tilburg University (TILT) is listed among ECP's participants", "source": "https://ecp.nl/"}
+      ],
+      "chapterNote": "Policy-practitioner network in The Hague: SAIN The Hague could take part in ECP events (annual festival, privacy conference) to reach civil servants, and use the AIIA and guidance-ethics methods as teaching material in a governance course.",
+      "sources": [
+        "https://ecp.nl/",
+        "https://ecp.nl/over-ecp/",
+        "https://ecp.nl/thema/ai/",
+        "https://ecp.nl/project/aanpak-begeleidingsethiek/"
+      ]
+    },
+    {
+      "name": "PAX",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": ["MILITARY_AI", "ADVOCACY", "INTERNATIONAL_GOVERNANCE", "HUMAN_RIGHTS"],
+      "city": "Utrecht",
+      "address": null,
+      "website": "https://paxforpeace.nl/what-we-do/programmes/autonomous-weapons/",
+      "description": "Dutch peace organisation, formed from Pax Christi Netherlands and the Interchurch Peace Council (IKV), that has worked on autonomous weapons since 2011. It co-founded the Campaign to Stop Killer Robots in 2013, has taken part in UN talks in Geneva since 2014, and does research, advocacy and campaigning for a treaty that guarantees meaningful human control over the use of force.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Killer Robots (autonomous weapons) programme", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "Campaign to Stop Killer Robots (co-founder, 2013)",
+        "Advocacy for a treaty on autonomous weapon systems at the UN"
+      ],
+      "relationships": [
+        {"partner": "Stop Killer Robots", "partnerCountry": null, "type": "curated_organisation_relation", "description": "PAX co-founded the Campaign to Stop Killer Robots coalition (200+ NGOs) in 2013", "source": "https://paxforpeace.nl/what-we-do/programmes/autonomous-weapons/"}
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://paxforpeace.nl/what-we-do/programmes/autonomous-weapons/",
+        "https://paxforpeace.nl/who-we-are/organization/"
+      ]
+    },
+    {
+      "name": "Racism and Technology Center",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["FAIRNESS", "HUMAN_RIGHTS", "PUBLIC_SECTOR_ALGORITHMS", "ADVOCACY"],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://racismandtechnology.center/",
+      "description": "Amsterdam-based public-benefit foundation, started in summer 2021, that makes visible how racism manifests in technology and supports anti-racism and digital-rights organisations with knowledge and skills. It maintains a searchable knowledge base on algorithmic bias, AI, facial recognition, policing and platforms, and publishes a newsletter every four weeks.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2021,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Knowledge database on racism and technology",
+        "Four-weekly newsletter",
+        "'Racist technology in action' case collection"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://racismandtechnology.center/about/",
+        "https://racismandtechnology.center/what-we-do/",
+        "https://racismandtechnology.center/anbi/"
+      ]
+    },
+    {
+      "name": "Nederlands Juristen Comité voor de Mensenrechten",
+      "shortName": "NJCM",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["HUMAN_RIGHTS", "AI_ACT", "PUBLIC_SECTOR_ALGORITHMS", "PRIVACY_DATA"],
+      "city": "Leiden",
+      "address": null,
+      "website": "https://njcm.nl/actueel_cat/mensenrechten-technologie/",
+      "description": "Dutch section of the International Commission of Jurists, founded in 1974, which promotes human rights through legal expertise and publishes the Dutch human-rights law journal NTM. Its Human Rights and Technology working group follows surveillance, digitalisation and government AI use, gives input to the Dutch Data Protection Authority on prohibited AI practices under the AI Act, and works with Amnesty International on government risk profiling and social scoring; the Public Interest Litigation Project (PILP) was formerly an NJCM project.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1974,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Human Rights and Technology working group", "category": "Team"}
+      ],
+      "flagshipProjects": [
+        "Input on prohibited AI practices under the AI Act",
+        "Analysis of government risk profiling and social scoring (with Amnesty International)"
+      ],
+      "relationships": [
+        {"partner": "International Commission of Jurists", "partnerCountry": "CH", "type": "curated_organisation_relation", "description": "NJCM is the Dutch section of the ICJ", "source": "https://njcm.nl/over-het-njcm/over-het-njcm/"},
+        {"partner": "Amnesty International Netherlands", "partnerCountry": "NL", "type": "collaboration", "description": "Joint analysis of government risk profiling and social scoring", "source": "https://njcm.nl/actueel_cat/mensenrechten-technologie/"},
+        {"partner": "Autoriteit Persoonsgegevens (Dutch Data Protection Authority)", "partnerCountry": "NL", "type": "collaboration", "description": "The working group provides input on prohibited AI applications under the AI Act", "source": "https://njcm.nl/actueel_cat/mensenrechten-technologie/"}
+      ],
+      "chapterNote": "Leiden-based legal network: SAIN's governance course could draw on its working group for sessions on AI and human rights or prohibited AI practices, and its thesis prize and law-student membership offer a recruitment route among Leiden and The Hague law students.",
+      "sources": [
+        "https://njcm.nl/over-het-njcm/over-het-njcm/",
+        "https://njcm.nl/actueel_cat/mensenrechten-technologie/",
+        "https://njcm.nl/over-het-njcm/pilp/"
+      ]
+    },
+    {
+      "name": "NEN (Royal Netherlands Standardization Institute)",
+      "shortName": "NEN",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": ["STANDARDS_AUDITING", "AI_ACT", "AI_GOVERNANCE"],
+      "city": "Delft",
+      "address": "Vlinderweg 6, 2623 AX Delft",
+      "website": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data",
+      "description": "Dutch national standards body, based in Delft. Its standards committee on Artificial Intelligence and Big Data (about 65 member organisations, including ministries, regulators, universities, companies and advocacy groups) covers AI safety, reliability and ethics and mirrors ISO/IEC JTC 1/SC 42 and CEN-CENELEC JTC 21, where the European standards that elaborate the EU AI Act (high-risk systems, quality management, conformity assessment) are being developed.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Standards committee Artificial Intelligence and Big Data", "category": "Team"}
+      ],
+      "flagshipProjects": [
+        "Dutch mirror committee for CEN-CENELEC JTC 21 (AI Act standards)",
+        "Dutch mirror committee for ISO/IEC JTC 1/SC 42 (Artificial Intelligence)"
+      ],
+      "relationships": [
+        {"partner": "CEN-CENELEC JTC 21", "partnerCountry": "BE", "type": "curated_organisation_relation", "description": "NEN's AI committee is the Dutch mirror of the European AI standards committee", "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"},
+        {"partner": "ISO/IEC JTC 1/SC 42", "partnerCountry": null, "type": "curated_organisation_relation", "description": "NEN's AI committee follows and feeds into the international AI standards subcommittee", "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"},
+        {"partner": "Algorithm Audit", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Algorithm Audit is a member contributing to AI Act standards through NEN", "source": "https://algorithmaudit.eu/"}
+      ],
+      "chapterNote": "Delft-based route into AI Act standardisation: SAIN Delft or The Hague could invite NEN staff or committee members to explain how harmonised AI standards are made, and point advanced members (e.g. evaluation researchers) to committee participation.",
+      "sources": [
+        "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+      ]
+    },
+    {
+      "name": "Confederation of Laboratories for Artificial Intelligence Research in Europe",
+      "shortName": "CAIRNE (formerly CLAIRE)",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["AI_GOVERNANCE", "AI_ACT", "COMPUTE_INFRA", "AI_ETHICS", "FIELD_BUILDING"],
+      "city": "The Hague",
+      "address": "Fluwelen Burgwal 58, 2511 CJ The Hague",
+      "website": "https://cairne.eu/the-hague-office/",
+      "description": "European AI research network launched in 2018 as CLAIRE, an international non-profit association under Belgian law since 2020 and renamed CAIRNE in 2024, with its administrative headquarters in The Hague. It represents nearly 500 research groups across 41 countries, promotes human-centred and trustworthy AI, has a Special Interest Group on Ethical, Legal and Social Aspects of AI and a Rising Researchers Network, and advocates a 'CERN for AI'.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2018,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Special Interest Group on Ethical, Legal and Social Aspects of AI", "category": "Programme"},
+        {"name": "Rising Researchers Network", "category": "Programme"},
+        {"name": "The Hague headquarters", "category": "Team"}
+      ],
+      "flagshipProjects": [
+        "CERN for AI proposal",
+        "EU AI Act resources",
+        "Rising Researchers Network"
+      ],
+      "relationships": [
+        {"partner": "The Hague Humanity Hub", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "CAIRNE's headquarters is located at the Hague Humanity Hub", "source": "https://cairne.eu/the-hague-office/"}
+      ],
+      "chapterNote": "European AI research network headquartered in The Hague: its Rising Researchers Network and events could help SAIN reach AI PhD students, and its office at the Humanity Hub sits in a community venue suited to small talks.",
+      "sources": [
+        "https://cairne.eu/",
+        "https://cairne.eu/about/",
+        "https://cairne.eu/the-hague-office/"
+      ]
+    },
+    {
+      "name": "AI Coalitie voor Nederland",
+      "shortName": "AIC4NL (formerly NL AIC)",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": ["AI_GOVERNANCE", "AI_ACT", "AI_ETHICS", "FUNDING", "COMPUTE_INFRA"],
+      "city": "The Hague",
+      "address": "Bezuidenhoutseweg 12, 2594 AV Den Haag",
+      "website": "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/",
+      "description": "Public-private coalition (Stichting AIC4NL) formed on 1 January 2025 by merging the Dutch AI Coalition (NL AIC, founded 2019) with the AiNed programme (2021), co-funded by the National Growth Fund and five ministries. It works with seven regional AI hubs and runs the AiNed ELSA Labs instrument on ethical, legal and societal aspects of AI, coordinating six labs and a 2026 call on AI-lifecycle compliance tools for the EU AI Act in which a regulator joins each use case.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2019,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "AiNed ELSA Labs", "category": "Programme"},
+        {"name": "Regional AI hubs (7)", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "AiNed ELSA Labs (third round 2026: AI Lifecycle Compliance)",
+        "Nederlandse AI Fabriek (Dutch AI Factory)",
+        "Het Nederlandse AI Congres",
+        "ELSA Labs Magazine"
+      ],
+      "relationships": [
+        {"partner": "AI-hub Zuid-Holland", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the seven regional AI hubs AIC4NL works with", "source": "https://aic4nl.nl/community/ai-hubs/"},
+        {"partner": "AI-hub Brainport", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the seven regional AI hubs AIC4NL works with", "source": "https://aic4nl.nl/community/ai-hubs/"},
+        {"partner": "Security Delta (HSD)", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "AIC4NL is listed as an alliance partner of HSD", "source": "https://securitydelta.nl/partners/overview-partners/nederlandse-ai-coalitie-nl-aic"},
+        {"partner": "ELSA Lab Defence", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed among active ELSA Labs from earlier rounds", "source": "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/"},
+        {"partner": "AI Multi-Agency Public Safety ELSA Lab", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed among active ELSA Labs from earlier rounds", "source": "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/"}
+      ],
+      "chapterNote": "Headquartered in The Hague and linked to every regional AI hub: SAIN could present at its events, follow ELSA Lab calls as a civil-society partner, and use it to reach responsible-AI practitioners nationally.",
+      "sources": [
+        "https://aic4nl.nl/over-ons/ons-verhaal/",
+        "https://aic4nl.nl/contact/",
+        "https://aic4nl.nl/community/ai-hubs/",
+        "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/",
+        "https://aic4nl.nl/nieuws/derde-ronde-ained-elsa-labs/"
+      ]
+    },
+    {
+      "name": "AI-hub Zuid-Holland",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "AI_ETHICS", "CYBERSECURITY", "HUMAN_AI_INTERACTION"],
+      "city": "Delft",
+      "address": "Molengraaffsingel 29, 2629 JD Delft",
+      "website": "https://mondai.tudelftcampus.nl/over-aihubzuidholland/",
+      "description": "Regional AI network ('coalition of the willing') of companies, knowledge institutions and governments in South Holland, coordinated by TU Delft from Mondai | House of AI on the TU Delft campus together with the regional development agency InnovationQuarter, and one of the regional hubs of the national AI coalition. Its focus sectors include AI in peace, justice, governance and security and human-centred AI.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI in Peace, Justice, Governance & Security focus area",
+        "Human-centred AI focus area",
+        "Information meeting on the AI Gigafactory plans (2026)"
+      ],
+      "relationships": [
+        {"partner": "Delft University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Hub coordination is hosted by TU Delft in Mondai | House of AI", "source": "https://mondai.tudelftcampus.nl/over-aihubzuidholland/"},
+        {"partner": "InnovationQuarter", "partnerCountry": "NL", "type": "collaboration", "description": "Co-coordinates the hub with TU Delft", "source": "https://mondai.tudelftcampus.nl/over-aihubzuidholland/"},
+        {"partner": "AI Coalitie voor Nederland", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Regional AI hub of AIC4NL", "source": "https://aic4nl.nl/community/ai-hubs/ai-hub-zuid-holland/"}
+      ],
+      "chapterNote": "Mondai | House of AI on the TU Delft campus is a natural venue and partner for SAIN Delft events, and the hub's peace-justice-security and human-centred AI themes connect Delft and The Hague audiences; its newsletter and events reach regional AI practitioners.",
+      "sources": [
+        "https://mondai.tudelftcampus.nl/",
+        "https://mondai.tudelftcampus.nl/aihubzuidholland/",
+        "https://mondai.tudelftcampus.nl/over-aihubzuidholland/",
+        "https://aic4nl.nl/community/ai-hubs/ai-hub-zuid-holland/"
+      ]
+    },
+    {
+      "name": "AI-hub Brainport",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "AI_ETHICS", "EDUCATION"],
+      "city": "Eindhoven",
+      "address": null,
+      "website": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-hub-brainport",
+      "description": "Brabant's regional AI hub within the national AI coalition, bringing together companies, education and knowledge institutions (including TU/e and its AI institute, Tilburg University, TNO, Fontys and JADS) and public organisations. Its work packages cover human-centric AI with an ELSA lab, research and innovation, education for students and professionals, and support for start-ups and SMEs; its contact point is at Brainport Development.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Human-centric AI work package (incl. ELSA lab)", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "AI Summit Brainport (2023)",
+        "AI-hub Brainport plan (2021)"
+      ],
+      "relationships": [
+        {"partner": "Brainport Development", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "The hub's programme management sits at Brainport Development", "source": "https://aic4nl.nl/community/ai-hubs/ai-hub-brainport/"},
+        {"partner": "Eindhoven University of Technology", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "TU/e (incl. EAISI) is a hub partner", "source": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-hub-brainport"},
+        {"partner": "Tilburg University", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Hub partner", "source": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-hub-brainport"},
+        {"partner": "TNO", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Hub partner", "source": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-hub-brainport"},
+        {"partner": "AI Coalitie voor Nederland", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Regional AI hub of AIC4NL", "source": "https://aic4nl.nl/community/ai-hubs/ai-hub-brainport/"}
+      ],
+      "chapterNote": "Gateway to Brabant's AI ecosystem: SAIN Eindhoven could present at hub events, propose a safe-AI session within its human-centric AI work package, and use its partner network (TU/e, Tilburg University, Fontys, JADS) to recruit participants and speakers.",
+      "sources": [
+        "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-hub-brainport",
+        "https://aic4nl.nl/community/ai-hubs/ai-hub-brainport/"
+      ]
+    },
+    {
+      "name": "AI Community Brabant",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION"],
+      "city": "Eindhoven",
+      "address": "Achtseweg Zuid 159H, 5651 GW Eindhoven",
+      "website": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-community-brabant",
+      "description": "Free, non-commercial community for companies, professionals and academics working with AI in North Brabant, started by the Province of Noord-Brabant with AI-hub Brainport and five regional development companies. It organises networking meetings, workshops, lectures, peer and expert groups and joint projects; responsible or safe AI is not an explicit focus.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Networking meetings and expert groups"
+      ],
+      "relationships": [
+        {"partner": "Province of Noord-Brabant", "partnerCountry": "NL", "type": "spinoff", "description": "Community started by the province together with AI-hub Brainport and five regional development companies", "source": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-community-brabant"},
+        {"partner": "AI-hub Brainport", "partnerCountry": "NL", "type": "spinoff", "description": "Co-initiator of the community", "source": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-community-brabant"},
+        {"partner": "Brainport Development", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "One of the five regional development companies behind the community; its contact point", "source": "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-community-brabant"}
+      ],
+      "chapterNote": "Low-threshold way for SAIN Eindhoven to reach Brabant AI professionals: offer a talk or workshop on AI safety, evaluations or the AI Act at a networking meeting or expert group.",
+      "sources": [
+        "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-community-brabant"
+      ]
+    },
+    {
+      "name": "Brainport Development",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "MILITARY_AI"],
+      "city": "Eindhoven",
+      "address": "Achtseweg Zuid 159H, 5651 GW Eindhoven",
+      "website": "https://brainporteindhoven.com/nl/innovatie-1/defence-space/navo-diana-accelerator",
+      "description": "Economic development organisation of the Brainport Eindhoven region. It is the contact point of AI-hub Brainport, one of the initiators of AI Community Brabant, coordinates Brainport Innovation and Technology for Security (BITS) for dual-use technology, and co-executes the Dutch NATO DIANA accelerator with the incubator The Gate and the Brabant Development Agency (BOM).",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Brainport Innovation and Technology for Security (BITS)", "category": "Programme"}
+      ],
+      "flagshipProjects": [
+        "NATO DIANA Accelerator Brainport (from 2025)",
+        "BITS dual-use technology initiative",
+        "AI-hub Brainport"
+      ],
+      "relationships": [
+        {"partner": "AI-hub Brainport", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Hosts the hub's programme management", "source": "https://aic4nl.nl/community/ai-hubs/ai-hub-brainport/"},
+        {"partner": "The Gate", "partnerCountry": "NL", "type": "collaboration", "description": "Co-executes the NATO DIANA accelerator in Brainport with The Gate (accelerator operator) and BOM", "source": "https://brainporteindhoven.com/nl/innovatie-1/defence-space/navo-diana-accelerator"},
+        {"partner": "Brabantse Ontwikkelings Maatschappij (BOM)", "partnerCountry": "NL", "type": "collaboration", "description": "Consortium partner in the NATO DIANA accelerator", "source": "https://brainporteindhoven.com/nl/innovatie-1/defence-space/navo-diana-accelerator"},
+        {"partner": "Ministry of Defence", "partnerCountry": "NL", "type": "collaboration", "description": "Works with the ministries of Defence and Economic Affairs on the DIANA accelerator", "source": "https://brainporteindhoven.com/nl/innovatie-1/defence-space/navo-diana-accelerator"}
+      ],
+      "chapterNote": "Regional connector to companies, the province and the defence-tech scene: useful for event sponsorship, venues at Strijp-T and introductions to Brainport employers, and its dual-use activities are a hook for AI-security discussions.",
+      "sources": [
+        "https://brainporteindhoven.com/nl/over-brainport-development",
+        "https://brainporteindhoven.com/nl/innovatie-1/defence-space/navo-diana-accelerator",
+        "https://brainporteindhoven.com/nl/innovatie-1/artificial-intelligence/ai-community-brabant"
+      ]
+    },
+    {
+      "name": "Security Delta (HSD)",
+      "shortName": "HSD",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": ["CYBERSECURITY", "AI_SECURITY", "AI_GOVERNANCE"],
+      "city": "The Hague",
+      "address": "Wilhelmina van Pruisenweg 104, 2595 AN The Hague",
+      "website": "https://securitydelta.nl/",
+      "description": "Dutch security cluster, founded in 2013 as a non-profit network of 300+ companies, governments and knowledge institutions and based at the HSD Campus in The Hague, with Data & AI/Intel as a focus area. It chaired the national AI coalition's Security, Peace and Justice working group and co-wrote its 2022 position paper on AI applications in that domain, has run the AI Peace Palace forum on responsible AI for security, peace and justice, is a partner in ELSA Lab Defence, and co-signed the 2026 Prometheus manifesto on collective defence against AI-driven cyber threats.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2013,
+      "sizeBand": "unknown",
+      "departments": [
+        {"name": "Data & AI/Intel focus area", "category": "Programme"},
+        {"name": "AI Peace Palace", "category": "Programme"},
+        {"name": "HSD Campus", "category": "Centre"}
+      ],
+      "flagshipProjects": [
+        "Position paper 'AI Applications for Security, Peace and Justice' (2022)",
+        "AI Peace Palace forum",
+        "Prometheus manifesto 'Faster Together Than the Threat' (co-signatory, 2026)",
+        "Knowledge Sessions and CISO Sessions"
+      ],
+      "relationships": [
+        {"partner": "AI Coalitie voor Nederland", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Alliance partner; HSD chaired the coalition's Security, Peace and Justice working group", "source": "https://securitydelta.nl/news/overview/position-paper-ai-applications-for-security-peace-and-justice"},
+        {"partner": "ELSA Lab Defence", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Partner in the NWA-funded ELSA Lab Defence consortium", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "Data for Public Impact Network", "partnerCountry": "NL", "type": "collaboration", "description": "Listed partner of The Hague Policy Hackathon 2026 on cybersecurity, AI and public policy", "source": "https://thehague.dpi.network/partners"},
+        {"partner": "Ministry of Justice and Security", "partnerCountry": "NL", "type": "collaboration", "description": "The Security, Peace and Justice working group was commissioned by the ministry", "source": "https://securitydelta.nl/news/overview/position-paper-ai-applications-for-security-peace-and-justice"}
+      ],
+      "chapterNote": "Named by SAIN as a The Hague anchor: the HSD Campus and its knowledge sessions are a venue and audience for AI-security talks, and its 300+ partner network and hackathon involvement offer speakers, sponsors and policy contacts on AI and cybersecurity.",
+      "sources": [
+        "https://securitydelta.nl/",
+        "https://securitydelta.nl/news/overview/position-paper-ai-applications-for-security-peace-and-justice",
+        "https://securitydelta.nl/partners/overview-partners/nederlandse-ai-coalitie-nl-aic",
+        "https://securitydelta.nl/news/overview/manifest"
+      ]
+    },
+    {
+      "name": "The Hague Humanity Hub",
+      "shortName": "Humanity Hub",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "HUMAN_RIGHTS"],
+      "city": "The Hague",
+      "address": "Fluwelen Burgwal 58, 2511 CJ Den Haag",
+      "website": "https://www.humanityhub.org/",
+      "description": "Non-profit platform and community space in The Hague for organisations working towards a peaceful and just world, offering curated events, collaborative programmes (e.g. Just Peace, The Hague Justice Week) and membership. It hosts the headquarters of the European AI research network CAIRNE and co-organised an 'AI for Everyone' meetup with AI4ALL in 2026; AI is not one of its core programme themes.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Just Peace",
+        "The Hague Justice Week",
+        "'AI for Everyone' meetup with AI4ALL (2026)"
+      ],
+      "relationships": [
+        {"partner": "Confederation of Laboratories for Artificial Intelligence Research in Europe", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Hosts CAIRNE's headquarters", "source": "https://cairne.eu/the-hague-office/"},
+        {"partner": "AI4ALL", "partnerCountry": null, "type": "collaboration", "description": "Co-organised the 'AI for Everyone' meetup on AI and neurodiversity (April 2026)", "source": "https://www.meetup.com/the-hague-ai/events/314488878/"},
+        {"partner": "Leiden University", "partnerCountry": "NL", "type": "collaboration", "description": "Co-organiser of the Just Peace Festival", "source": "https://www.universiteitleiden.nl/en/events/2025/06/just-peace-festival-2025"}
+      ],
+      "chapterNote": "Central, mission-driven venue in The Hague with a peace-and-justice member community: suitable for SAIN The Hague talks or socials on AI governance, human rights and military AI, and for reaching NGO and international-organisation staff.",
+      "sources": [
+        "https://www.humanityhub.org/",
+        "https://www.humanityhub.org/our-work/",
+        "https://cairne.eu/the-hague-office/"
+      ]
+    },
+    {
+      "name": "ELSA Lab Defence",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": ["MILITARY_AI", "AI_ETHICS", "AI_GOVERNANCE", "HUMAN_AI_INTERACTION"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.asser.nl/projects/elsa-lab-defence/",
+      "description": "Four-year public-private research consortium (2022-2027), funded through the Dutch Research Agenda (NWA) call on human-centred AI and led by TNO in The Hague, that builds an independent, consultative ecosystem for responsible use of military AI. It develops a methodology to analyse, design and evaluate the ethical, legal and societal aspects of military AI (e.g. semi-autonomous robots, AI against cognitive warfare) and studies how defence personnel and the public perceive military AI.",
+      "aiSafetyRelevance": "high",
+      "founded": 2022,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "ELSA methodology for military AI",
+        "Legal acceptability toolkit",
+        "ELSA Lab Defence report"
+      ],
+      "relationships": [
+        {"partner": "TNO", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium lead (TNO The Hague)", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "Delft University of Technology", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "Leiden University", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner; project page hosted by its eLaw centre", "source": "https://www.universiteitleiden.nl/en/research/research-projects/law/elsa-lab-defence"},
+        {"partner": "The Hague University of Applied Sciences", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "Netherlands Defence Academy", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "Ministry of Defence", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "The Hague Centre for Strategic Studies", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "Security Delta (HSD)", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "T.M.C. Asser Instituut", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Consortium partner responsible for applying the ELSA methodology to cases and stakeholder exercises", "source": "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence"},
+        {"partner": "AI Coalitie voor Nederland", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed by AIC4NL among active ELSA Labs", "source": "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/"}
+      ],
+      "chapterNote": "Concentrates The Hague, Delft and Leiden expertise on military-AI ethics and law: researchers from its partners could teach a military-AI session in a SAIN governance course or supervise student projects, and its report and toolkit are teaching material.",
+      "sources": [
+        "https://www.asser.nl/projects/elsa-lab-defence/",
+        "https://www.asser.nl/news/research-funding-for-elsa-lab-defence-project-on-military-artificial-intelligence",
+        "https://www.universiteitleiden.nl/en/research/research-projects/law/elsa-lab-defence"
+      ]
+    },
+    {
+      "name": "AI Multi-Agency Public Safety ELSA Lab",
+      "shortName": "AI MAPS",
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": ["PUBLIC_SECTOR_ALGORITHMS", "AI_ETHICS", "HUMAN_RIGHTS", "HUMAN_AI_INTERACTION"],
+      "city": "Rotterdam",
+      "address": null,
+      "website": "https://www.eur.nl/en/research/artificial-intelligence-multi-agency-public-safety/about-ai-maps",
+      "description": "ELSA lab funded by NWO under its call on human-centred AI for an inclusive society and hosted at Erasmus University Rotterdam, with about 20 partners from academia, government, business and civil society plus six implementation partners. It studies the ethical, legal and societal aspects of AI for public safety (neighbourhood disorder and nuisance, high-impact crime, crowds and events) and develops ELSA guidelines and an investment framework for AI applications.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "ELSA guidelines for AI in public safety",
+        "Investment framework for AI applications in public safety"
+      ],
+      "relationships": [
+        {"partner": "Erasmus University Rotterdam", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Lab hosted at Erasmus University Rotterdam", "source": "https://www.eur.nl/en/research/artificial-intelligence-multi-agency-public-safety/about-ai-maps"},
+        {"partner": "Dutch Research Council (NWO)", "partnerCountry": "NL", "type": "subsidy_consortium", "description": "Funded under NWO's call on human-centred AI for an inclusive society", "source": "https://www.eur.nl/en/research/artificial-intelligence-multi-agency-public-safety/about-ai-maps"},
+        {"partner": "AI Coalitie voor Nederland", "partnerCountry": "NL", "type": "curated_organisation_relation", "description": "Listed by AIC4NL among active ELSA Labs", "source": "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/"}
+      ],
+      "chapterNote": "Rotterdam applied AI-ethics consortium: potential speakers on AI in policing and public safety and a source of project or thesis topics for governance-minded members of a The Hague/Delft chapter.",
+      "sources": [
+        "https://www.eur.nl/en/research/artificial-intelligence-multi-agency-public-safety/about-ai-maps",
+        "https://aic4nl.nl/onze-ondersteuning/verantwoord-omgaan-met-ai/elsa-labs/"
+      ]
+    },
+    {
+      "name": "Data for Public Impact Network",
+      "shortName": "DPIN",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "network",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "AI_GOVERNANCE", "CYBERSECURITY", "EDUCATION"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://thehague.dpi.network/",
+      "description": "Dutch foundation (Stichting Data for Public Impact Network) that runs policy hackathons connecting students, researchers and young professionals with public and private challenge owners, in Amsterdam, The Hague, Maastricht, Cambridge and Oxford. It initiated the first The Hague Policy Hackathon (9-11 October 2026, University Campus Spui), co-organised with The Hague Effective Altruism and focused on the intersection of cybersecurity, AI and public policy.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "The Hague Policy Hackathon (October 2026)",
+        "Amsterdam Policy Hackathon"
+      ],
+      "relationships": [
+        {"partner": "The Hague Effective Altruism", "partnerCountry": "NL", "type": "collaboration", "description": "Co-organiser of The Hague Policy Hackathon 2026", "source": "https://thehague.dpi.network/about"},
+        {"partner": "Safe AI Netherlands", "partnerCountry": "NL", "type": "collaboration", "description": "Listed partner of The Hague Policy Hackathon 2026", "source": "https://thehague.dpi.network/partners"},
+        {"partner": "Security Delta (HSD)", "partnerCountry": "NL", "type": "collaboration", "description": "Listed partner of The Hague Policy Hackathon 2026", "source": "https://thehague.dpi.network/partners"},
+        {"partner": "Municipality of The Hague", "partnerCountry": "NL", "type": "collaboration", "description": "Provided a challenge on cyber resilience in the city of peace and justice", "source": "https://thehague.dpi.network/event"},
+        {"partner": "Leiden University", "partnerCountry": "NL", "type": "collaboration", "description": "Listed partner of The Hague Policy Hackathon 2026", "source": "https://thehague.dpi.network/partners"}
+      ],
+      "chapterNote": "Proven event format in The Hague with SAIN already listed as a partner: SAIN The Hague could propose an AI-safety or AI-governance challenge case for the next edition and use it to recruit policy-minded students and young professionals.",
+      "sources": [
+        "https://dpi.network/",
+        "https://thehague.dpi.network/",
+        "https://thehague.dpi.network/about",
+        "https://thehague.dpi.network/event",
+        "https://thehague.dpi.network/partners"
+      ]
+    },
+    {
+      "name": "The Hague AI",
+      "shortName": null,
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "community",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": ["FIELD_BUILDING", "EDUCATION"],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.meetup.com/the-hague-ai/",
+      "description": "Meetup community of about 1,700 data scientists and AI practitioners in The Hague that hosts industry talks, workshops and hackathons on AI and its effects on business and everyday life, often at The Hague University of Applied Sciences; recent events include 'Pie & AI' sessions and a 2026 'AI for Everyone' meetup with the Humanity Hub. It is not focused on AI safety.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "1-10",
+      "departments": [],
+      "flagshipProjects": [
+        "Pie & AI The Hague meetups"
+      ],
+      "relationships": [
+        {"partner": "The Hague University of Applied Sciences", "partnerCountry": "NL", "type": "collaboration", "description": "Recurring host venue for the group's meetups", "source": "https://www.meetup.com/the-hague-ai/"},
+        {"partner": "The Hague Humanity Hub", "partnerCountry": "NL", "type": "collaboration", "description": "Listed the Humanity Hub and AI4ALL 'AI for Everyone' meetup (April 2026)", "source": "https://www.meetup.com/the-hague-ai/events/314488878/"}
+      ],
+      "chapterNote": "Largest general AI audience in The Hague: SAIN The Hague could pitch an AI-safety talk or co-hosted meetup and advertise its courses to members, using the same THUAS venue.",
+      "sources": [
+        "https://www.meetup.com/the-hague-ai/",
+        "https://www.meetup.com/the-hague-ai/events/314488878/"
+      ]
+    }
+  ]
+}

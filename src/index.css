@@ -1,0 +1,367 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ease-apple: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-capsule: cubic-bezier(0.2, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Liquid Glass & Surface Tokens — Light Mode */
+  --glass-surface: rgba(255, 255, 255, 0.74);
+  --glass-surface-strong: rgba(255, 255, 255, 0.82);
+  --glass-bar-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(15, 23, 42, 0.09);
+  --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --glass-shadow: 0 12px 32px rgba(2, 28, 77, 0.11), 0 2px 6px rgba(15, 23, 42, 0.06);
+  --glass-shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+
+  --surface-card: rgba(255, 255, 255, 0.88);
+  --surface-card-shadow: 0 2px 10px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --surface-card-shadow-hover: 0 10px 26px rgba(2, 28, 77, 0.09), 0 2px 6px rgba(15, 23, 42, 0.04);
+
+  --scrollbar-thumb: rgba(15, 23, 42, 0.18);
+  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.34);
+}
+
+.dark {
+  /* Liquid Glass & Surface Tokens — Dark Mode */
+  --glass-surface: rgba(26, 28, 36, 0.74);
+  --glass-surface-strong: rgba(26, 28, 36, 0.84);
+  --glass-bar-bg: rgba(24, 26, 33, 0.80);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --glass-shadow: 0 14px 36px rgba(0, 0, 0, 0.52), 0 2px 8px rgba(0, 0, 0, 0.32);
+  --glass-shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.36), 0 1px 3px rgba(0, 0, 0, 0.25);
+
+  --surface-card: rgba(34, 36, 44, 0.88);
+  --surface-card-shadow: 0 4px 14px rgba(0, 0, 0, 0.28), 0 1px 2px rgba(0, 0, 0, 0.20);
+  --surface-card-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.28);
+
+  --scrollbar-thumb: rgba(255, 255, 255, 0.18);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.34);
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+  }
+
+  html,
+  body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-heading {
+    font-family: 'League Spartan', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  body,
+  #root {
+    transition: background-color 200ms var(--ease-apple),
+                color 200ms var(--ease-apple);
+  }
+
+  /* Subtle macOS/iOS translucent capsule scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    background-clip: padding-box;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
+  }
+
+  *::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-gutter-stable {
+    scrollbar-gutter: stable;
+  }
+
+  /* Primary floating Liquid Glass chrome — calibrated 14px/18px budget for crisp 60/120Hz laptop GPUs */
+  .liquid-glass {
+    background-color: var(--glass-surface);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), var(--glass-specular);
+    -webkit-backdrop-filter: blur(14px) saturate(175%);
+    backdrop-filter: blur(14px) saturate(175%);
+  }
+
+  .liquid-glass-strong {
+    background-color: var(--glass-surface-strong);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), var(--glass-specular);
+    -webkit-backdrop-filter: blur(18px) saturate(185%);
+    backdrop-filter: blur(18px) saturate(185%);
+  }
+
+  .liquid-glass-bar {
+    background-color: var(--glass-bar-bg);
+    border-color: var(--glass-border);
+    box-shadow: var(--glass-shadow-sm), var(--glass-specular);
+    -webkit-backdrop-filter: blur(14px) saturate(175%);
+    backdrop-filter: blur(14px) saturate(175%);
+  }
+
+  /* Nested translucent card inside frosted drawers, filter panels, and modals */
+  .liquid-glass-tile {
+    background-color: rgba(255, 255, 255, 0.56);
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  }
+
+  .dark .liquid-glass-tile {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+
+  /* Satin translucent dashboard cards (fast composite over ambient backdrop) */
+  .liquid-surface {
+    background-color: var(--surface-card);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--surface-card-shadow), var(--glass-specular);
+  }
+
+  /* Ambient SAIN subtle radial mesh across Network, Statistics & Matchmaking canvases */
+  .ambient-sain-canvas {
+    background-color: #f7f5f2;
+    background-image:
+      radial-gradient(60% 45% at 8% 4%, rgba(2, 28, 77, 0.06) 0%, transparent 70%),
+      radial-gradient(50% 45% at 92% 8%, rgba(255, 96, 37, 0.05) 0%, transparent 70%),
+      radial-gradient(45% 40% at 52% 95%, rgba(255, 138, 92, 0.05) 0%, transparent 72%);
+  }
+
+  .dark .ambient-sain-canvas {
+    background-color: #1c1c1e;
+    background-image:
+      radial-gradient(58% 45% at 10% 4%, rgba(99, 102, 241, 0.11) 0%, transparent 70%),
+      radial-gradient(48% 42% at 90% 8%, rgba(56, 189, 248, 0.08) 0%, transparent 70%),
+      radial-gradient(45% 40% at 50% 96%, rgba(255, 96, 37, 0.06) 0%, transparent 72%);
+  }
+
+  .glass-panel {
+    background-color: var(--surface-card);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--surface-card-shadow), var(--glass-specular);
+    border-radius: 1rem;
+  }
+
+  .gradient-sunrise {
+    background-image: linear-gradient(to right, #ff6025, #ff8a5c);
+  }
+
+  .gradient-cobalt {
+    background-image: linear-gradient(to right, #021c4d, #0b2f6e, #3d6cb3);
+  }
+
+  .gradient-spectrum {
+    background-image: linear-gradient(90deg, #ff6025 0%, #ff8a5c 30%, #3d6cb3 70%, #021c4d 100%);
+  }
+}
+
+/* iOS / macOS Range Slider thumb animaties */
+input[type="range"]::-webkit-slider-thumb {
+  transition: transform 180ms cubic-bezier(0.34, 1.5, 0.64, 1), box-shadow 180ms ease-out;
+  cursor: grab;
+}
+input[type="range"]::-webkit-slider-thumb:active {
+  transform: scale(1.22);
+  cursor: grabbing;
+  box-shadow: 0 0 0 6px rgba(2, 28, 77, 0.18);
+}
+input[type="range"]::-moz-range-thumb {
+  transition: transform 180ms cubic-bezier(0.34, 1.5, 0.64, 1), box-shadow 180ms ease-out;
+  cursor: grab;
+}
+input[type="range"]::-moz-range-thumb:active {
+  transform: scale(1.22);
+  cursor: grabbing;
+  box-shadow: 0 0 0 6px rgba(2, 28, 77, 0.18);
+}
+
+body {
+  margin: 0;
+  background-color: #f7f5f2;
+  color: #0f172a;
+}
+
+html.dark,
+body.dark,
+html.dark body {
+  background-color: #1c1c1e;
+  color: #f1f5f9;
+}
+
+/* MapLibre Apple Map Popup Styles */
+.apple-map-popup,
+.apple-map-popup * {
+  pointer-events: none !important;
+}
+.apple-map-popup .maplibregl-popup-content {
+  padding: 0;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(2, 28, 77, 0.95);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  backdrop-filter: blur(16px) saturate(180%);
+  color: #ffffff;
+}
+.dark .apple-map-popup .maplibregl-popup-content {
+  background: rgba(31, 33, 40, 0.95);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.apple-map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.apple-map-popup.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.apple-map-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: rgba(2, 28, 77, 0.95);
+}
+.dark .apple-map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.dark .apple-map-popup.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.dark .apple-map-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: rgba(31, 33, 40, 0.95);
+}
+
+.apple-map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.apple-map-popup.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.apple-map-popup.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: rgba(2, 28, 77, 0.95);
+}
+.dark .apple-map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.dark .apple-map-popup.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.dark .apple-map-popup.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: rgba(31, 33, 40, 0.95);
+}
+
+.apple-map-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: rgba(2, 28, 77, 0.95);
+}
+.dark .apple-map-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: rgba(31, 33, 40, 0.95);
+}
+
+.apple-map-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: rgba(2, 28, 77, 0.95);
+}
+.dark .apple-map-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: rgba(31, 33, 40, 0.95);
+}
+
+/* Transition-Lock op MapLibre cluster markers: positie 100% engine-gestuurd */
+.maplibregl-marker {
+  transition: none !important;
+}
+.maplibregl-marker .donut-cluster-inner {
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Accessibility: Reduced Transparency */
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass,
+  .liquid-glass-strong,
+  .liquid-glass-bar,
+  .liquid-glass-tile,
+  .liquid-surface {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: #ffffff !important;
+  }
+  .apple-map-popup .maplibregl-popup-content {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: #021c4d !important;
+  }
+  .dark .liquid-glass,
+  .dark .liquid-glass-strong,
+  .dark .liquid-glass-bar,
+  .dark .liquid-glass-tile,
+  .dark .liquid-surface {
+    background-color: #25272e !important;
+  }
+  .dark .apple-map-popup .maplibregl-popup-content {
+    background-color: #1f2128 !important;
+  }
+}
+
+/* Print: pure white paper with zero blur or glass artifacts */
+@media print {
+  .liquid-glass,
+  .liquid-glass-strong,
+  .liquid-glass-bar,
+  .liquid-glass-tile,
+  .liquid-surface,
+  .ambient-sain-canvas,
+  .apple-map-popup .maplibregl-popup-content {
+    background: #ffffff !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+  }
+}
+
+/* Prefers-reduced-motion: instant transitions for users with motion sensitivity */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

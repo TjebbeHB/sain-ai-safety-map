@@ -1,0 +1,2178 @@
+{
+  "agent": "government",
+  "organizations": [
+    {
+      "name": "Ministry of the Interior and Kingdom Relations",
+      "shortName": "BZK",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "ministry",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "FAIRNESS"
+      ],
+      "city": "The Hague",
+      "address": "Turfmarkt 147, 2511 DP Den Haag",
+      "website": "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
+      "description": "Ministry responsible for public administration and digital government. It runs the national Algorithm Register (1,676 published algorithm descriptions on 1 December 2026) and the Algoritmekader, the government's guide to the rules and measures for responsible use of algorithms and AI, including AI Act decision aids, and it is the parent ministry of the AIVD. Its State Secretary co-signed the December 2025 cabinet response to the AIV advice on AI in foreign policy.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Algoritmeregister (Algorithm Register)",
+          "category": "Programme"
+        },
+        {
+          "name": "Algoritmekader (Algorithm Framework)",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Algoritmeregister (national government algorithm register)",
+        "Algoritmekader (algorithm and AI framework incl. AI Act guidance)",
+        "Handreiking Algoritmeregister (May 2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "BZK publishes the register's guidance (Handreiking Algoritmeregister) and hosts the Algoritmekader, which moved from the ministry's GitHub site to algoritmes.overheid.nl",
+          "source": "https://minbzk.github.io/Algoritmekader/"
+        },
+        {
+          "partner": "General Intelligence and Security Service (AIVD)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AIVD falls under BZK; its postal address is via the ministry",
+          "source": "https://www.aivd.nl/contact"
+        },
+        {
+          "partner": "AI Coalitie 4 NL",
+          "partnerCountry": "NL",
+          "type": "shared_board",
+          "description": "A BZK director for digitalisation and the digital society sits on AIC4NL's strategic advisory council (STAR)",
+          "source": "https://aic4nl.nl/over-ons/onze-organisatie/"
+        },
+        {
+          "partner": "Royal Netherlands Standardization Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "BZK is a member of NEN's standards committee on Artificial Intelligence & Big Data",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-signed, with the ministers of Foreign Affairs and Economic Affairs, the cabinet response (12 December 2025) to the AIV advice on AI in foreign policy",
+          "source": "https://zoek.officielebekendmakingen.nl/kst-26643-1445.html"
+        }
+      ],
+      "chapterNote": "Policy teams behind the Algorithm Register and the Algoritmekader are natural guest speakers on public-sector algorithm governance, and the public register and framework are ready-made material for SAIN reading groups and student projects in The Hague.",
+      "sources": [
+        "https://algoritmes.overheid.nl/nl",
+        "https://algoritmes.overheid.nl/nl/algoritmekader",
+        "https://minbzk.github.io/Algoritmekader/",
+        "https://zoek.officielebekendmakingen.nl/kst-26643-1445.html",
+        "https://www.rijksoverheid.nl/ministeries/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties/contact"
+      ]
+    },
+    {
+      "name": "Ministry of Economic Affairs and Climate Policy",
+      "shortName": "EZK",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "ministry",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "EVALUATIONS",
+        "INTERNATIONAL_GOVERNANCE",
+        "COMPUTE_INFRA",
+        "FUNDING"
+      ],
+      "city": "The Hague",
+      "address": "Bezuidenhoutseweg 73, 2594 AC Den Haag",
+      "website": "https://www.rijksoverheid.nl/themas/economie/digitalisering/kunstmatige-intelligentie-ai-in-nederland-kansen-en-risicos",
+      "description": "Since the cabinet that took office in February 2026, EZK's State Secretary for Digital Economy and Sovereignty coordinates national AI policy, including the cabinet AI vision 'Kiezen voor AI voor iedereen' (6 November 2026), the draft act implementing the EU AI Act (public consultation April–June 2026) and the exploration of a Dutch AI safety institute. EZK co-presented the International AI Strategy (July 2026), is responsible for the National Growth Fund programme AiNed, oversees the RDI and co-funds the NWO programme ROBUST on trustworthy AI (EUR 7.5 million).",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Directorate-General for Economy and Digitalisation – Digital Economy Directorate (Directie Digitale Economie)",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Kabinetsvisie op AI 'Kiezen voor AI voor iedereen' (November 2026)",
+        "Uitvoeringswet AI-verordening (draft act implementing the EU AI Act, 2026)",
+        "Exploration of a Dutch AI safety institute (advisory report expected December 2026)",
+        "International AI Strategy (co-presented, July 2026)",
+        "AiNed (National Growth Fund AI programme)",
+        "National AI compute plan (expected early 2027)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The RDI is an inspectorate of the Ministry of Economic Affairs and Climate Policy",
+          "source": "https://www.rdi.nl/over-ons"
+        },
+        {
+          "partner": "AiNed",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EZK is the ministry responsible for the National Growth Fund project AiNed",
+          "source": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained"
+        },
+        {
+          "partner": "Netherlands Enterprise Agency (RVO)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "RVO runs the AiNed MIT R&D subsidy for AI projects on behalf of EZK",
+          "source": "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai"
+        },
+        {
+          "partner": "Royal Netherlands Standardization Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EZK designated NEN as the formal standardisation institute representing the Netherlands in ISO and CEN",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "Innovation Center for Artificial Intelligence (ICAI)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "EZK contributes EUR 7.5 million to ROBUST, ICAI's ten-year NWO Long-Term Programme on trustworthy AI",
+          "source": "https://www.maastrichtuniversity.nl/news/artificial-intelligence-programme-robust-receives-additional-%E2%82%AC25-million-funding-nwo"
+        },
+        {
+          "partner": "AI Coalitie 4 NL",
+          "partnerCountry": "NL",
+          "type": "shared_board",
+          "description": "An EZK director for the digital economy sits on AIC4NL's strategic advisory council (STAR)",
+          "source": "https://aic4nl.nl/over-ons/onze-organisatie/"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The International AI Strategy (3 July 2026) was presented jointly by the Foreign Affairs ministers and EZK's State Secretary for Digital Economy and Sovereignty",
+          "source": "https://www.government.nl/latest/news/2026/07/03/international-strategy-for-safe-and-responsible-ai-transition"
+        }
+      ],
+      "chapterNote": "As the ministry coordinating AI policy, EZK's digital-economy teams in The Hague are relevant guest speakers on the cabinet AI vision, AI Act implementation and the planned AI safety institute; its public consultations (such as the one on the AI Act implementing act) give SAIN members a route to submit input.",
+      "sources": [
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/06/kabinet-kiest-voor-ai-die-nederland-vooruithelpt",
+        "https://www.tweedekamer.nl/downloads/document?id=2026D56156",
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/04/20/kabinet-zet-stap-met-toezicht-op-europese-ai-regels",
+        "https://www.rijksoverheid.nl/themas/economie/digitalisering/kunstmatige-intelligentie-ai-in-nederland-kansen-en-risicos",
+        "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/kabinet-wil-eigen-ai-koers-maar-de-vs-is-nooit-ver-weg",
+        "https://www.maastrichtuniversity.nl/news/artificial-intelligence-programme-robust-receives-additional-%E2%82%AC25-million-funding-nwo",
+        "https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken-en-klimaat/contact"
+      ]
+    },
+    {
+      "name": "Ministry of Foreign Affairs",
+      "shortName": "BZ",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "ministry",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "INTERNATIONAL_GOVERNANCE",
+        "MILITARY_AI",
+        "COMPUTE_GOVERNANCE",
+        "STANDARDS_AUDITING",
+        "HUMAN_RIGHTS",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": "Rijnstraat 8, 2515 XP Den Haag",
+      "website": "https://www.government.nl/documents/2026/07/03/international-ai-strategy",
+      "description": "Lead ministry for the International AI Strategy 'AI for values, prosperity and resilience' (3 July 2026), which commits the Netherlands to seek to join the International Network for Advanced AI Measurement, Evaluation and Science, to explore a Dutch AI safety institute, to apply export controls on dual-use AI and to explore international compute governance with like-minded countries. The ministry initiated the REAIM process on responsible military AI and the Global Commission on Responsible AI in the Military Domain, and the Netherlands held the presidency of the Group of Governmental Experts on Lethal Autonomous Weapons Systems in 2024–2026.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "International AI Strategy 'AI for values, prosperity and resilience' (July 2026)",
+        "REAIM process on responsible AI in the military domain",
+        "Global Commission on Responsible AI in the Military Domain (GC REAIM)",
+        "Presidency of the Group of Governmental Experts on Lethal Autonomous Weapons Systems (2024–2026)",
+        "First UN General Assembly resolution on AI in the military domain (2024)"
+      ],
+      "relationships": [
+        {
+          "partner": "Summit on Responsible Artificial Intelligence in the Military Domain (REAIM)",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "The Netherlands took the initiative to establish the REAIM process in 2023",
+          "source": "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf"
+        },
+        {
+          "partner": "Global Commission on Responsible Artificial Intelligence in the Military Domain",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "GC REAIM is an initiative of the Dutch Ministry of Foreign Affairs; the Netherlands hosted the UN First Committee side-event presenting its report (October 2025)",
+          "source": "https://disarmament.unoda.org/en/updates/responsible-design-conversation-global-commission-responsible-ai-military-domain"
+        },
+        {
+          "partner": "Advisory Council on International Affairs (AIV)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AIV advised on AI in foreign policy (June 2025); the cabinet response of 12 December 2025 called the advice directional for the International AI Strategy",
+          "source": "https://zoek.officielebekendmakingen.nl/kst-26643-1445.html"
+        },
+        {
+          "partner": "UNICRI Centre for Artificial Intelligence and Robotics",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Ministry of Foreign Affairs signed the host country agreement that enabled the Centre's establishment in The Hague",
+          "source": "https://en.wikipedia.org/wiki/UNICRI_Centre_for_AI_and_Robotics"
+        },
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Jointly presented the International AI Strategy (3 July 2026)",
+          "source": "https://www.government.nl/latest/news/2026/07/03/international-strategy-for-safe-and-responsible-ai-transition"
+        }
+      ],
+      "chapterNote": "BZ's AI-diplomacy and REAIM staff in The Hague are relevant speakers on international and military AI governance; SAIN The Hague could organise policy discussions around the International AI Strategy and the proposed AI safety institute.",
+      "sources": [
+        "https://www.government.nl/documents/2026/07/03/international-ai-strategy",
+        "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf",
+        "https://www.government.nl/latest/news/2026/07/03/international-strategy-for-safe-and-responsible-ai-transition",
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/07/03/kabinet-presenteert-internationale-strategie-voor-veilige-en-verantwoorde-ai-transitie",
+        "https://zoek.officielebekendmakingen.nl/kst-26643-1445.html",
+        "https://www.rijksoverheid.nl/ministeries/ministerie-van-buitenlandse-zaken/contact"
+      ]
+    },
+    {
+      "name": "Ministry of Defence",
+      "shortName": "Defensie",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "ministry",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "INTERNATIONAL_GOVERNANCE",
+        "HUMAN_AI_INTERACTION",
+        "COMPUTE_INFRA"
+      ],
+      "city": "The Hague",
+      "address": "Kalvermarkt 32, 2511 CB Den Haag",
+      "website": "https://www.defensie.nl",
+      "description": "The Ministry of Defence co-leads the Dutch REAIM initiative on responsible military AI with the Republic of Korea and stresses that humans must stay in the loop in decisions on the use of force. It contributes EUR 30 million to the Dutch AI Factory in Groningen (expertise centre due mid-2026, supercomputer 2027), and defence is one of the application areas of the AiNed ELSA Labs on ethical, legal and societal aspects of AI.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "REAIM (Responsible AI in the Military Domain)",
+        "Contribution to the Dutch AI Factory (AI-fabriek) in Groningen"
+      ],
+      "relationships": [
+        {
+          "partner": "Summit on Responsible Artificial Intelligence in the Military Domain (REAIM)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Defence leadership presents the Netherlands' pioneering role, with South Korea, in drafting global agreements on responsible military AI through REAIM",
+          "source": "https://www.dutchitchannel.nl/news/760479/nederland-pakt-voortrekkersrol-bij-wereldwijde-regels-voor-militaire-ai"
+        },
+        {
+          "partner": "Nederlandse AI-fabriek (AI Factory Groningen)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "Defence contributes EUR 30 million to the AI factory in Groningen, co-funded by other governments and the EU",
+          "source": "https://www.defensie.nl/nieuws/20251016-ai-fabriek-voor-de-oorlogsvoering-van-nu"
+        }
+      ],
+      "chapterNote": "Defence policy staff in The Hague working on REAIM and military AI ethics are relevant speakers for SAIN; the ministry's emphasis on human control over AI in the use of force is a natural theme for chapter debates.",
+      "sources": [
+        "https://www.dutchitchannel.nl/news/760479/nederland-pakt-voortrekkersrol-bij-wereldwijde-regels-voor-militaire-ai",
+        "https://www.defensie.nl/nieuws/20251016-ai-fabriek-voor-de-oorlogsvoering-van-nu",
+        "https://www.rvo.nl/onderwerpen/met-europese-steun-werkt-nederland-aan-verantwoord-ai-gebruik",
+        "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf",
+        "https://www.rijksoverheid.nl/ministeries/ministerie-van-defensie/contact"
+      ]
+    },
+    {
+      "name": "Ministry of Justice and Security",
+      "shortName": "JenV",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "ministry",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "DISINFORMATION",
+        "AI_ACT",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": "Turfmarkt 147, 2511 DP Den Haag",
+      "website": "https://www.rijksoverheid.nl/ministeries/ministerie-van-justitie-en-veiligheid",
+      "description": "Parent ministry of the NCTV, the NCSC and the Netherlands Forensic Institute, which work on AI-enabled cyber threats and deepfake forensics; its Minister for Legal Protection appoints the advisory council of the AP. In May 2026 it asked the Council for the Judiciary to advise on the draft act implementing the EU AI Act, which designates the Procurator General at the Supreme Court as market surveillance authority for high-risk AI used by the courts.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Draft Uitvoeringswet AI-verordening – justice-domain supervision (2026)",
+        "Cybersecuritybeeld Nederland 2026 (via the NCTV)"
+      ],
+      "relationships": [
+        {
+          "partner": "National Coordinator for Security and Counterterrorism (NCTV)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The NCTV is part of the Ministry of Justice and Security",
+          "source": "https://www.nctv.nl/"
+        },
+        {
+          "partner": "National Cyber Security Centre (NCSC)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The NCSC is part of the Ministry of Justice and Security",
+          "source": "https://www.ncsc.nl/over-ons/wettelijke-taken"
+        },
+        {
+          "partner": "Netherlands Forensic Institute (NFI)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The NFI is an agency of the Ministry of Justice and Security",
+          "source": "https://www.forensischinstituut.nl/"
+        },
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Minister for Legal Protection appoints the members of the AP's advisory council",
+          "source": "https://www.autoriteitpersoonsgegevens.nl/over-de-autoriteit-persoonsgegevens/organisatie-van-de-ap"
+        }
+      ],
+      "chapterNote": "JenV's security agencies (NCTV, NCSC, NFI) are based in The Hague and publish on AI-enabled threats and deepfakes, making the ministry a route to speakers on AI, cybercrime and synthetic media for SAIN events.",
+      "sources": [
+        "https://www.rechtspraak.nl/binaries/_rts_1784721574163/content/assets/rvdr/wa/2026/rvdr-wa-2026-uitvoeringswet-ai-verordening-jenv.pdf",
+        "https://www.nctv.nl/",
+        "https://www.ncsc.nl/over-ons/wettelijke-taken",
+        "https://www.forensischinstituut.nl/",
+        "https://www.rijksoverheid.nl/ministeries/ministerie-van-justitie-en-veiligheid/contact"
+      ]
+    },
+    {
+      "name": "Ministry of Education, Culture and Science",
+      "shortName": "OCW",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "ministry",
+      "parentOrganization": null,
+      "pillar": "Field-building & Education",
+      "domains": [
+        "EDUCATION",
+        "FUNDING"
+      ],
+      "city": "The Hague",
+      "address": "Rijnstraat 50, 2515 XP Den Haag",
+      "website": "https://www.rijksoverheid.nl/ministeries/ministerie-van-onderwijs-cultuur-en-wetenschap",
+      "description": "Ministry responsible for education, culture and science policy. It is closely involved in the National Growth Fund project NOLAI (National Education Lab AI), which develops prototype AI applications for primary and secondary schools and studies their pedagogical and societal consequences.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Nationaal Onderwijslab AI (NOLAI) – closely involved"
+      ],
+      "relationships": [
+        {
+          "partner": "Nationaal Onderwijslab AI (NOLAI)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "OCW is closely involved in the Growth Fund project NOLAI, for which EZK is formally responsible",
+          "source": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-onderwijs/nationaal-onderwijslab"
+        }
+      ],
+      "chapterNote": "Mainly relevant for AI-in-education and AI-literacy policy; OCW policy staff in The Hague could contribute to SAIN events on AI in education.",
+      "sources": [
+        "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-onderwijs/nationaal-onderwijslab",
+        "https://www.rijksoverheid.nl/ministeries/ministerie-van-onderwijs-cultuur-en-wetenschap/contact"
+      ]
+    },
+    {
+      "name": "Dutch AI Safety Institute (exploratory study)",
+      "shortName": null,
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "programme",
+      "parentOrganization": "Ministry of Economic Affairs and Climate Policy",
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "EVALUATIONS",
+        "AI_GOVERNANCE",
+        "INTERNATIONAL_GOVERNANCE",
+        "AI_SECURITY",
+        "ALIGNMENT"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/06/kabinet-kiest-voor-ai-die-nederland-vooruithelpt",
+      "description": "Status on 1 December 2026: no institute exists and no decision has been taken. The International AI Strategy (3 July 2026) committed the government to explore the desirability and feasibility of a Dutch AI safety institute and to seek to join the International Network for Advanced AI Measurement, Evaluation and Science, and the cabinet AI vision of 6 November 2026 confirmed an exploration of an institute modelled on the UK AI Security Institute to identify and address new AI risks in time, with an advisory report expected in December 2026. Earlier, the EZK-commissioned National AI Delta Plan recommended a National AI Impact Institute on the UK model, and in September 2026 the Prime Minister responded positively to a parliamentary proposal for an AI safety institute.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Exploration (verkenning) of a Dutch AI safety institute – advisory report expected December 2026",
+        "Intended accession to the International Network for Advanced AI Measurement, Evaluation and Science"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The exploration is part of the cabinet AI vision presented on the proposal of EZK's State Secretary for Digital Economy and Sovereignty (6 November 2026)",
+          "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/06/kabinet-kiest-voor-ai-die-nederland-vooruithelpt"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The International AI Strategy led by Foreign Affairs commits the government to explore a Dutch AI safety institute (3 July 2026)",
+          "source": "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf"
+        }
+      ],
+      "chapterNote": "If established, a Dutch AI safety institute would be the most directly relevant government body for SAIN (speakers, research placements, evaluation work); the The Hague chapter could follow the December 2026 advisory report and host discussions on the institute's design.",
+      "sources": [
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/06/kabinet-kiest-voor-ai-die-nederland-vooruithelpt",
+        "https://www.dutchnews.nl/2026/11/cabinet-sets-out-ai-plan-seeks-partners-beyond-us-and-china/",
+        "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/kabinet-wil-eigen-ai-koers-maar-de-vs-is-nooit-ver-weg",
+        "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf",
+        "https://nltimes.nl/2026/09/18/netherlands-considering-ai-security-agency-address-serious-concerns",
+        "https://aiplan.nl/en/deltaplan"
+      ]
+    },
+    {
+      "name": "Algorithm Register of the Dutch Government (Algoritmeregister)",
+      "shortName": "Algoritmeregister",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "programme",
+      "parentOrganization": "Ministry of the Interior and Kingdom Relations",
+      "pillar": "Ethics & Society",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_ACT",
+        "FAIRNESS",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://algoritmes.overheid.nl/nl",
+      "description": "Public register in which Dutch government organisations publish descriptions of the algorithms they use (1,676 entries on 1 December 2026), combined with the Algoritmekader, a guide to the laws, requirements and recommended measures for responsible government use of algorithms and AI, including an AI Act decision aid. The International AI Strategy presents the register as a Dutch transparency practice to share internationally.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Algoritmekader",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "Algoritmeregister",
+        "Algoritmekader",
+        "Beslishulp AI-verordening (AI Act decision aid)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of the Interior and Kingdom Relations",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The register's guidance documents are published by BZK, which also developed the Algoritmekader",
+          "source": "https://algoritmes.overheid.nl/nl"
+        }
+      ],
+      "chapterNote": "The register is an open dataset well suited to SAIN student projects and hackathons on public-sector algorithm transparency in The Hague.",
+      "sources": [
+        "https://algoritmes.overheid.nl/nl",
+        "https://algoritmes.overheid.nl/nl/algoritmekader",
+        "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf"
+      ]
+    },
+    {
+      "name": "Summit on Responsible Artificial Intelligence in the Military Domain (REAIM)",
+      "shortName": "REAIM",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "programme",
+      "parentOrganization": "Ministry of Foreign Affairs",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "INTERNATIONAL_GOVERNANCE",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://exteriores.gob.es/en/REAIM2026/Paginas/default.aspx",
+      "description": "Multi-stakeholder diplomatic process on responsible military AI that the Netherlands initiated in 2023 with a first summit in The Hague and co-leads with the Republic of Korea. The third summit (A Coruña, Spain, 4–5 February 2026) produced the 'REAIM 2026 Pathways to Action' outcome document on implementing responsible development, deployment and use of AI in the military domain.",
+      "aiSafetyRelevance": "high",
+      "founded": 2023,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "REAIM Summit 2023 (The Hague)",
+        "REAIM 2026 Pathways to Action (A Coruña)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "The Netherlands took the initiative to establish the REAIM process in 2023",
+          "source": "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf"
+        },
+        {
+          "partner": "Ministry of Defence",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Defence presents the Dutch co-leadership of REAIM with South Korea in drafting global agreements on responsible military AI",
+          "source": "https://www.dutchitchannel.nl/news/760479/nederland-pakt-voortrekkersrol-bij-wereldwijde-regels-voor-militaire-ai"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs of the Republic of Korea",
+          "partnerCountry": "KR",
+          "type": "collaboration",
+          "description": "The Netherlands and South Korea co-lead the REAIM initiative",
+          "source": "https://www.dutchitchannel.nl/news/760479/nederland-pakt-voortrekkersrol-bij-wereldwijde-regels-voor-militaire-ai"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
+          "partnerCountry": "ES",
+          "type": "collaboration",
+          "description": "Spain hosted the third REAIM summit in A Coruña (February 2026)",
+          "source": "https://exteriores.gob.es/en/REAIM2026/Paginas/default.aspx"
+        },
+        {
+          "partner": "Global Commission on Responsible Artificial Intelligence in the Military Domain",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "GC REAIM builds on the momentum of the 2023 REAIM Summit in The Hague",
+          "source": "https://hcss.nl/report/gc-reaim-responsible-by-design-strategic-guidance-report/"
+        }
+      ],
+      "chapterNote": "The Dutch REAIM work is run from The Hague (Foreign Affairs and Defence), making it a good topic and speaker source for SAIN events on military AI governance.",
+      "sources": [
+        "https://www.government.nl/site/binaries/site-content/collections/documents/2026/07/03/international-ai-strategy/international-ai-strategy.pdf",
+        "https://www.dutchitchannel.nl/news/760479/nederland-pakt-voortrekkersrol-bij-wereldwijde-regels-voor-militaire-ai",
+        "https://exteriores.gob.es/en/REAIM2026/Paginas/default.aspx",
+        "https://hcss.nl/report/gc-reaim-responsible-by-design-strategic-guidance-report/"
+      ]
+    },
+    {
+      "name": "Global Commission on Responsible Artificial Intelligence in the Military Domain",
+      "shortName": "GC REAIM",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "INTERNATIONAL_GOVERNANCE",
+        "AI_GOVERNANCE",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://hcss.nl/report/gc-reaim-responsible-by-design-strategic-guidance-report/",
+      "description": "Independent global commission initiated by the Dutch Ministry of Foreign Affairs after the 2023 REAIM summit, with The Hague Centre for Strategic Studies as secretariat. Its strategic guidance report 'Responsible by Design' (24 September 2025) sets out lifecycle principles for states, militaries and industry, including guardrails against AI autonomously selecting and engaging targets and against integrating AI into nuclear decision-making, and proposes a permanent multilateral dialogue on military AI.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Responsible by Design: Strategic Guidance Report (September 2025)",
+        "Input to the UN Secretary-General under UNGA resolution 79/239"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague Centre for Strategic Studies (HCSS)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "HCSS serves as the Commission's secretariat",
+          "source": "https://disarmament.unoda.org/en/updates/responsible-design-conversation-global-commission-responsible-ai-military-domain"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "spinoff",
+          "description": "GC REAIM is an initiative of the Dutch Ministry of Foreign Affairs",
+          "source": "https://hcss.nl/wp-content/uploads/2025/09/GC-REAIM-Strategic-Guidance-Report-Final-WEB.pdf"
+        }
+      ],
+      "chapterNote": "The commission's report is a strong basis for a SAIN reading group on military AI, and its Hague-based secretariat can be approached for speakers.",
+      "sources": [
+        "https://hcss.nl/report/gc-reaim-responsible-by-design-strategic-guidance-report/",
+        "https://disarmament.unoda.org/en/updates/responsible-design-conversation-global-commission-responsible-ai-military-domain",
+        "https://hcss.nl/wp-content/uploads/2025/09/GC-REAIM-Strategic-Guidance-Report-Final-WEB.pdf"
+      ]
+    },
+    {
+      "name": "Dutch Data Protection Authority",
+      "shortName": "AP",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "PRIVACY_DATA",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "AI_GOVERNANCE",
+        "FAIRNESS"
+      ],
+      "city": "The Hague",
+      "address": "Hoge Nieuwstraat 8, 2514 EL Den Haag",
+      "website": "https://www.autoriteitpersoonsgegevens.nl/",
+      "description": "National data protection authority and, since 2023, the coordinating supervisor for algorithms and AI in the Netherlands. It publishes the half-yearly 'Rapportage AI & Algoritmes Nederland' with an AI-Impactbarometer (sixth edition, March 2026, highlighting deepfakes, AI-driven fraud and psychological harm from chatbots), is proposed in the draft AI Act implementing act as a coordinating supervisor alongside the RDI, and runs the AI Supervision Coordination Centre and AI sandbox together with the RDI.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Directie Toezicht en Coördinatie AI/Algoritmes (TCA)",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Rapportage AI & Algoritmes Nederland (RAN) with AI-Impactbarometer",
+        "AI-toezichtcoördinatiecentrum (AITCC, with RDI)",
+        "AI regulatory sandbox (with RDI)",
+        "Leidraad chatbots voor burger- en klantcontact (with ACM, November 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The AP and RDI jointly run the AI Supervision Coordination Centre (AITCC) and the AI sandbox",
+          "source": "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc"
+        },
+        {
+          "partner": "Netherlands Authority for Consumers and Markets (ACM)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint guideline on responsible chatbots in citizen and customer contact (November 2026)",
+          "source": "https://www.acm.nl/nl/publicaties/leidraad-chatbots-voor-burger-en-klantcontact"
+        },
+        {
+          "partner": "Dutch Authority for the Financial Markets (AFM)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Both participate in the Samenwerkingsplatform Digitale Toezichthouders (SDT), founded in 2021",
+          "source": "https://www.acm.nl/nl/organisatie/samenwerking/nationale-samenwerking/samenwerkingsplatform-digitale-toezichthouders-sdt"
+        },
+        {
+          "partner": "Royal Netherlands Standardization Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AP is a member of NEN's standards committee on Artificial Intelligence & Big Data",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        }
+      ],
+      "chapterNote": "Based in The Hague, the AP publishes accessible AI risk reports that suit SAIN reading groups, and its AI and algorithm directorate is a natural source of speakers on AI Act supervision.",
+      "sources": [
+        "https://www.autoriteitpersoonsgegevens.nl/contact",
+        "https://www.autoriteitpersoonsgegevens.nl/over-de-autoriteit-persoonsgegevens/feiten-en-cijfers",
+        "https://www.accountant.nl/nieuws/2026/3/ap-kabinet-moet-haast-maken-met-regelgeving-rondom-ai/",
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/04/20/kabinet-zet-stap-met-toezicht-op-europese-ai-regels",
+        "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc",
+        "https://www.binnenlandsbestuur.nl/digitaal/ap-richt-directie-voor-ai-toezicht-op"
+      ]
+    },
+    {
+      "name": "AI and Algorithms Supervision and Coordination Directorate (Directie Toezicht en Coördinatie AI/Algoritmes)",
+      "shortName": "TCA",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": "Dutch Data Protection Authority",
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "EVALUATIONS",
+        "FOUNDATION_MODELS",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "FAIRNESS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.autoriteitpersoonsgegevens.nl/",
+      "description": "Directorate set up by the AP in October 2026 that continues the coordinating AI and algorithm supervision the AP has carried out since 2023 (previously through its Directie Coördinatie Algoritmes, DCA) and prepares for market supervision under the AI Act. Its department ARC analyses the societal and fundamental-rights impact of AI and algorithms, including registers and risk-selection tools, while MTA builds technical expertise to examine and test AI systems and works with the European AI Office on the safety of advanced AI models.",
+      "aiSafetyRelevance": "high",
+      "founded": 2026,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "AI/Algoritmes Risicoanalyse & Coördinatie (ARC)",
+          "category": "Team"
+        },
+        {
+          "name": "Markttoezicht AI (MTA)",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Preparation of AI Act market supervision, incl. technical testing of AI systems",
+        "Cooperation with the European AI Office on the safety of advanced AI models",
+        "AI sandbox and AI coordination centre (with RDI)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Directorate of the Dutch Data Protection Authority",
+          "source": "https://www.binnenlandsbestuur.nl/digitaal/ap-richt-directie-voor-ai-toezicht-op"
+        },
+        {
+          "partner": "European AI Office",
+          "partnerCountry": "EU",
+          "type": "collaboration",
+          "description": "TCA's market-supervision department works with the European AI Office on the safety of advanced AI models",
+          "source": "https://www.binnenlandsbestuur.nl/digitaal/ap-richt-directie-voor-ai-toezicht-op"
+        },
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "TCA shapes the AI sandbox and the joint AI coordination centre together with the RDI",
+          "source": "https://www.dutchitchannel.nl/news/762460/ap-zet-volgende-stap-in-toezicht-op-ai"
+        }
+      ],
+      "chapterNote": "Its AI market-supervision team in The Hague is building technical testing expertise, a potential source of speakers and thesis topics on AI evaluation for SAIN The Hague + Delft.",
+      "sources": [
+        "https://www.binnenlandsbestuur.nl/digitaal/ap-richt-directie-voor-ai-toezicht-op",
+        "https://www.dutchitchannel.nl/news/762460/ap-zet-volgende-stap-in-toezicht-op-ai",
+        "https://www.autoriteitpersoonsgegevens.nl/over-de-autoriteit-persoonsgegevens/organisatie-van-de-ap"
+      ]
+    },
+    {
+      "name": "Dutch Authority for Digital Infrastructure",
+      "shortName": "RDI",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": "Ministry of Economic Affairs and Climate Policy",
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "STANDARDS_AUDITING"
+      ],
+      "city": "Groningen",
+      "address": "Emmasingel 1, 9726 AH Groningen",
+      "website": "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie",
+      "description": "Inspectorate of EZK that supervises the availability and reliability of IT and communication networks and holds the legal role of single point of contact for the EU AI Act in the Netherlands. In the proposed supervision system it coordinates oversight of AI in products under EU product legislation and of high-risk AI in sectors such as education, employment and critical infrastructure, and it runs the AI Supervision Coordination Centre (AITCC) and AI sandbox with the AP.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "AI-toezichtcoördinatiecentrum (AITCC)",
+          "category": "Centre"
+        }
+      ],
+      "flagshipProjects": [
+        "AI-toezichtcoördinatiecentrum (AITCC)",
+        "AI regulatory sandbox (with AP)",
+        "Eindadvies inrichting AI-toezicht Nederland (with AP, November 2024)",
+        "Generatieve AI: een transformatieve impact op cybersecurity (with AIVD, October 2024)",
+        "AI Toezichtcongres 2025 (with AP)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The RDI and AP jointly run the AITCC and the AI sandbox and co-organised the AI Toezichtcongres 2025",
+          "source": "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc"
+        },
+        {
+          "partner": "General Intelligence and Security Service (AIVD)",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "Joint publication 'Generatieve AI: een transformatieve impact op cybersecurity' introducing the AI Cybersecurity Quadrant (October 2024)",
+          "source": "https://www.dutchitchannel.nl/news/511004/aivd-en-rdi-impact-van-generatieve-ai-vraagt-om-een-nieuwe-benadering-cybersecurity"
+        },
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The RDI is an inspectorate of the Ministry of Economic Affairs and Climate Policy",
+          "source": "https://www.rdi.nl/over-ons"
+        },
+        {
+          "partner": "Royal Netherlands Standardization Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The RDI is a member of NEN's standards committee on Artificial Intelligence & Big Data",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie",
+        "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc",
+        "https://www.rdi.nl/documenten/2024/10/11/generatieve-ai-impact-op-cybersecurity",
+        "https://www.rdi.nl/service/contact"
+      ]
+    },
+    {
+      "name": "AI Supervision Coordination Centre (AI-toezichtcoördinatiecentrum)",
+      "shortName": "AITCC",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": "Dutch Authority for Digital Infrastructure",
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "STANDARDS_AUDITING",
+        "AI_GOVERNANCE"
+      ],
+      "city": null,
+      "address": null,
+      "website": "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc",
+      "description": "Joint coordination centre of the RDI and the AP that connects the roughly ten Dutch authorities supervising compliance with the EU AI Act, aligning their approaches, pooling legal, technical and sector knowledge and acting as the central contact point for citizens and businesses. Through the AITCC the RDI and AP, with other supervisors, offer an AI regulatory sandbox where developers of innovative AI systems work with regulators on AI Act compliance.",
+      "aiSafetyRelevance": "high",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "AI regulatory sandbox",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "AI regulatory sandbox",
+        "Coordination of the Dutch AI Act supervisory authorities"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AITCC is a cooperation of the RDI and the AP, hosted on the RDI's AI pages",
+          "source": "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc"
+        },
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AP co-runs the AITCC with the RDI",
+          "source": "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.rdi.nl/onderwerpen/technologische-ontwikkelingen/kunstmatige-intelligentie/aitcc",
+        "https://www.dutchitchannel.nl/news/762460/ap-zet-volgende-stap-in-toezicht-op-ai"
+      ]
+    },
+    {
+      "name": "Netherlands Authority for Consumers and Markets",
+      "shortName": "ACM",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_GOVERNANCE",
+        "HUMAN_AI_INTERACTION",
+        "DISINFORMATION",
+        "PRIVACY_DATA"
+      ],
+      "city": "The Hague",
+      "address": "Muzenstraat 41, 2511 WB Den Haag",
+      "website": "https://www.acm.nl",
+      "description": "Competition and consumer authority and, since February 2025, the competent supervisor and Digital Services Coordinator for the EU Digital Services Act, which covers online platforms and their systems. With the AP it published a guideline on responsible AI chatbots in citizen and customer contact (November 2026), and it co-founded the Samenwerkingsplatform Digitale Toezichthouders (SDT) with the AP, AFM and Dutch Media Authority in 2021.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2013,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Leidraad chatbots voor burger- en klantcontact (with AP, November 2026)",
+        "Joint ACM–AP opinion on AI chatbots in customer service (October 2025)",
+        "Samenwerkingsplatform Digitale Toezichthouders (SDT)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint guideline on responsible chatbots (November 2026) and joint opinion on AI chatbots (October 2025)",
+          "source": "https://www.acm.nl/nl/publicaties/leidraad-chatbots-voor-burger-en-klantcontact"
+        },
+        {
+          "partner": "Dutch Authority for the Financial Markets (AFM)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Both are founding members of the Samenwerkingsplatform Digitale Toezichthouders (SDT)",
+          "source": "https://www.acm.nl/nl/organisatie/samenwerking/nationale-samenwerking/samenwerkingsplatform-digitale-toezichthouders-sdt"
+        },
+        {
+          "partner": "Dutch Media Authority (Commissariaat voor de Media)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Both are founding members of the Samenwerkingsplatform Digitale Toezichthouders (SDT)",
+          "source": "https://www.acm.nl/nl/organisatie/samenwerking/nationale-samenwerking/samenwerkingsplatform-digitale-toezichthouders-sdt"
+        }
+      ],
+      "chapterNote": "ACM's digital-markets and DSA specialists in The Hague could speak on platform and chatbot regulation, and the joint ACM–AP chatbot guideline is a practical case for SAIN workshops.",
+      "sources": [
+        "https://www.acm.nl/nl/publicaties/leidraad-chatbots-voor-burger-en-klantcontact",
+        "https://www.acm.nl/nl/publicaties/opinie-acm-en-ap-over-inzet-ai-chatbots-bij-klantenservice",
+        "https://www.acm.nl/nl/organisatie/samenwerking/nationale-samenwerking/samenwerkingsplatform-digitale-toezichthouders-sdt",
+        "https://www.acm.nl/system/files/documents/dsa-jaarverslag-2025.pdf",
+        "https://www.acm.nl/nl/contact"
+      ]
+    },
+    {
+      "name": "Dutch Authority for the Financial Markets",
+      "shortName": "AFM",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "CYBERSECURITY",
+        "FOUNDATION_MODELS",
+        "FAIRNESS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.afm.nl",
+      "description": "Conduct supervisor of the Dutch financial markets that will supervise AI Act obligations in financial services, such as prohibited practices, consumer transparency and high-risk uses like credit assessment and insurance pricing. In June 2026 it published its implementation assessment of the draft AI Act implementing act and a report warning that advanced general-purpose AI models with growing cyber capabilities increase cyber risks for supervised institutions; with DNB it published a 2024 report on the impact of AI on the financial sector.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2002,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Advanced AI models increase cyber risks for institutions (June 2026)",
+        "Uitvoeringstoets Uitvoeringswet AI-verordening (June 2026)",
+        "De impact van AI op de financiële sector en het toezicht (with DNB, April 2024)"
+      ],
+      "relationships": [
+        {
+          "partner": "De Nederlandsche Bank (DNB)",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "Joint report on the impact of AI on the financial sector and its supervision (April 2024)",
+          "source": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2024/afm-en-dnb-publiceren-rapport-over-de-impact-van-ai-in-de-financiele-sector-en-het-toezicht-daarop/"
+        },
+        {
+          "partner": "Royal Netherlands Standardization Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AFM is a member of NEN's standards committee on Artificial Intelligence & Big Data",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "Netherlands Authority for Consumers and Markets (ACM)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Both participate in the Samenwerkingsplatform Digitale Toezichthouders (SDT)",
+          "source": "https://www.acm.nl/nl/organisatie/samenwerking/nationale-samenwerking/samenwerkingsplatform-digitale-toezichthouders-sdt"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.afm.nl/~/profmedia/files/rapporten/2026/advanced--ai-models-increase-cyber--risks-for-institutions.pdf",
+        "https://www.accountant.nl/nieuws/2026/6/afm-noemt-uitvoeringswet-ai-verordening-uitvoerbaar-maar-voor-effectief-toezicht-is-aanpassing-nodig/",
+        "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2024/afm-en-dnb-publiceren-rapport-over-de-impact-van-ai-in-de-financiele-sector-en-het-toezicht-daarop/"
+      ]
+    },
+    {
+      "name": "De Nederlandsche Bank",
+      "shortName": "DNB",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_ACT",
+        "CYBERSECURITY",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "Amsterdam",
+      "address": null,
+      "website": "https://www.dnb.nl",
+      "description": "Dutch central bank and prudential supervisor that, together with the AFM, will supervise AI Act rules for AI used in financial services. In July 2026 it called on financial institutions to reassess risk assumptions, controls and ICT dependencies because frontier AI models let attackers find and exploit vulnerabilities faster, more cheaply and at larger scale.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1814,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Krachtiger AI-modellen vragen nieuwe afwegingen rond cyberrisico's (July 2026)",
+        "De impact van AI op de financiële sector en het toezicht (with AFM, April 2024)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Authority for the Financial Markets (AFM)",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "Joint report on the impact of AI on the financial sector and its supervision (April 2024)",
+          "source": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2024/afm-en-dnb-publiceren-rapport-over-de-impact-van-ai-in-de-financiele-sector-en-het-toezicht-daarop/"
+        },
+        {
+          "partner": "Royal Netherlands Standardization Institute",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "DNB is a member of NEN's standards committee on Artificial Intelligence & Big Data",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q3/krachtiger-ai-modellen-vragen-nieuwe-afwegingen-rond-cyberrisico-s/",
+        "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2024/afm-en-dnb-publiceren-rapport-over-de-impact-van-ai-in-de-financiele-sector-en-het-toezicht-daarop/"
+      ]
+    },
+    {
+      "name": "Netherlands Institute for Human Rights",
+      "shortName": "College voor de Rechten van de Mens",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "HUMAN_RIGHTS",
+        "FAIRNESS",
+        "AI_ACT",
+        "PUBLIC_SECTOR_ALGORITHMS"
+      ],
+      "city": "Utrecht",
+      "address": "Kleinesingel 1-3, 3572 CG Utrecht",
+      "website": "https://www.mensenrechten.nl/themas/grondrechtenautoriteit-ai",
+      "description": "National human rights institute and equal treatment body, designated as a fundamental-rights authority under Article 77 of the EU AI Act. It monitors the impact of AI on fundamental rights, advises government and parliament on AI and discrimination, and will be able to request documentation from users of high-risk AI once the high-risk rules apply (listed by the institute for 2 December 2027).",
+      "aiSafetyRelevance": "medium",
+      "founded": 2012,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Grondrechtenautoriteit AI (fundamental-rights authority under the AI Act)",
+        "Overview of fundamental-rights protection in the EU AI Act"
+      ],
+      "relationships": [],
+      "chapterNote": null,
+      "sources": [
+        "https://www.mensenrechten.nl/themas/grondrechtenautoriteit-ai",
+        "https://www.rechtspraak.nl/binaries/_rts_1784721574163/content/assets/rvdr/wa/2026/rvdr-wa-2026-uitvoeringswet-ai-verordening-jenv.pdf",
+        "https://www.mensenrechten.nl/contact"
+      ]
+    },
+    {
+      "name": "Review Committee on the Intelligence and Security Services",
+      "shortName": "CTIVD",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "regulator",
+      "parentOrganization": null,
+      "pillar": "Regulation & Oversight",
+      "domains": [
+        "AI_GOVERNANCE",
+        "PRIVACY_DATA",
+        "HUMAN_RIGHTS",
+        "AI_SECURITY"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.ctivd.nl",
+      "description": "Independent oversight body for the AIVD and the MIVD. Its review report no. 86 'Gebruik van AI neemt toe, beheersing en grip blijven achter' (published 21 September 2026) found that both services increasingly use AI and automated data analysis while the frameworks, safeguards and AI literacy needed to control them lag behind.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2002,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Toezichtsrapport 86 on AI and automated data analysis by the AIVD and MIVD (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "General Intelligence and Security Service (AIVD)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The CTIVD oversees the AIVD; its report 86 reviewed the service's use of AI",
+          "source": "https://www.ctivd.nl/actueel/nieuws/2026/09/21/gebruik-van-ai-neemt-toe-beheersing-en-grip-blijven-achter"
+        },
+        {
+          "partner": "Defence Intelligence and Security Service (MIVD)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The CTIVD oversees the MIVD; its report 86 reviewed the service's use of AI",
+          "source": "https://www.ctivd.nl/actueel/nieuws/2026/09/21/gebruik-van-ai-neemt-toe-beheersing-en-grip-blijven-achter"
+        }
+      ],
+      "chapterNote": "The committee's report on AI use by the intelligence services is a concrete case for SAIN discussions on AI oversight in national security; the CTIVD is based in The Hague.",
+      "sources": [
+        "https://www.ctivd.nl/actueel/nieuws/2026/09/21/gebruik-van-ai-neemt-toe-beheersing-en-grip-blijven-achter",
+        "https://www.ctivd.nl/contact"
+      ]
+    },
+    {
+      "name": "Netherlands Court of Audit",
+      "shortName": "Algemene Rekenkamer",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "STANDARDS_AUDITING",
+        "AI_GOVERNANCE",
+        "FAIRNESS"
+      ],
+      "city": "The Hague",
+      "address": "Lange Vijverberg 3, 2513 AC Den Haag",
+      "website": "https://www.rekenkamer.nl/onderwerpen/a/algoritmes",
+      "description": "Independent audit institution of the Dutch state that audits government use of algorithms and AI. It developed an audit framework for algorithms, tested government algorithms in 'Algoritmes getoetst' (2022), and in 'Focus op AI bij de rijksoverheid' (October 2024) found that for more than half of the 433 AI systems reported by 70 government organisations the opportunities had not yet been weighed against the risks, and that only 5% appeared in the algorithm register.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1814,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Toetsingskader algoritmes (audit framework)",
+        "Algoritmes getoetst (2022)",
+        "Focus op AI bij de rijksoverheid (2024)"
+      ],
+      "relationships": [],
+      "chapterNote": "Its algorithm audit framework and public reports suit SAIN reading groups and student audit exercises, and auditors in The Hague could be invited to speak on AI assurance in government.",
+      "sources": [
+        "https://www.rekenkamer.nl/onderwerpen/a/algoritmes",
+        "https://www.rekenkamer.nl/documenten/2024/10/16/focus-op-ai-bij-de-rijksoverheid",
+        "https://www.rekenkamer.nl/documenten/2022/05/18/algoritmes-getoetst",
+        "https://www.rekenkamer.nl/contact"
+      ]
+    },
+    {
+      "name": "National Cyber Security Centre",
+      "shortName": "NCSC",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Justice and Security",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "The Hague",
+      "address": "Turfmarkt 147, 2511 DP Den Haag",
+      "website": "https://www.ncsc.nl",
+      "description": "National cybersecurity authority within the Ministry of Justice and Security. In April 2026 it warned that frontier AI models able to find software vulnerabilities and chain them into full exploits require organisations to shorten patch and response times and include AI developments in their security measures, and in September 2026 it co-signed a joint warning by Dutch security services that AI makes cyberattacks faster and easier.",
+      "aiSafetyRelevance": "high",
+      "founded": 2012,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Anthropic's frontiermodel Mythos vraagt om directe actie (April 2026)",
+        "Joint statement on AI-driven cyber threats (September 2026)",
+        "Contribution to Cybersecuritybeeld Nederland 2026"
+      ],
+      "relationships": [
+        {
+          "partner": "National Coordinator for Security and Counterterrorism (NCTV)",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "The NCSC contributes to the NCTV's Cyber Security Assessment Netherlands 2026, which centres on AI",
+          "source": "https://www.tweedekamer.nl/downloads/document?id=2026D56215"
+        },
+        {
+          "partner": "General Intelligence and Security Service (AIVD)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Joint open letter (September 2026) by NCTV, NCSC, AIVD, MIVD, police, Public Prosecution Service and CIO Rijk warning that AI accelerates cyber threats",
+          "source": "https://nltimes.nl/2026/09/24/dutch-intelligence-services-warn-ai-making-cyberattacks-faster-easier"
+        },
+        {
+          "partner": "Ministry of Justice and Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The NCSC is part of the Ministry of Justice and Security",
+          "source": "https://www.ncsc.nl/over-ons/wettelijke-taken"
+        }
+      ],
+      "chapterNote": "NCSC experts in The Hague are relevant speakers on AI-enabled cyber threats and frontier-model security, and its public advisories can anchor SAIN workshops on AI security.",
+      "sources": [
+        "https://www.ncsc.nl/nieuws/anthropics-frontiermodel-mythos-vraagt-om-directe-actie",
+        "https://nltimes.nl/2026/09/24/dutch-intelligence-services-warn-ai-making-cyberattacks-faster-easier",
+        "https://www.tweedekamer.nl/downloads/document?id=2026D56215",
+        "https://www.ncsc.nl/contact"
+      ]
+    },
+    {
+      "name": "General Intelligence and Security Service",
+      "shortName": "AIVD",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of the Interior and Kingdom Relations",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "ROBUSTNESS"
+      ],
+      "city": "Zoetermeer",
+      "address": null,
+      "website": "https://www.aivd.nl",
+      "description": "Dutch civil intelligence and security service. Its National Communications Security Agency published 'AI systems: develop them securely' (2023), describing attacks on AI systems and five principles for secure AI development, and with the RDI it published 'Generatieve AI: een transformatieve impact op cybersecurity' (2024), which introduced the AI Cybersecurity Quadrant for risk analysis.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2002,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "National Communications Security Agency (NBV)",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "AI systems: develop them securely (2023)",
+        "Generatieve AI: een transformatieve impact op cybersecurity (with RDI, 2024)",
+        "Joint statement on AI-driven cyber threats (September 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "Joint publication on generative AI and cybersecurity introducing the AI Cybersecurity Quadrant (October 2024)",
+          "source": "https://www.dutchitchannel.nl/news/511004/aivd-en-rdi-impact-van-generatieve-ai-vraagt-om-een-nieuwe-benadering-cybersecurity"
+        },
+        {
+          "partner": "Ministry of the Interior and Kingdom Relations",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AIVD falls under the Ministry of the Interior and Kingdom Relations",
+          "source": "https://www.aivd.nl/contact"
+        },
+        {
+          "partner": "Review Committee on the Intelligence and Security Services (CTIVD)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The CTIVD oversees the AIVD and reviewed its AI use in report 86 (2026)",
+          "source": "https://www.ctivd.nl/actueel/nieuws/2026/09/21/gebruik-van-ai-neemt-toe-beheersing-en-grip-blijven-achter"
+        },
+        {
+          "partner": "National Cyber Security Centre (NCSC)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "Co-signatories of the September 2026 joint warning on AI-driven cyberattacks",
+          "source": "https://nltimes.nl/2026/09/24/dutch-intelligence-services-warn-ai-making-cyberattacks-faster-easier"
+        }
+      ],
+      "chapterNote": "Based in Zoetermeer near The Hague; its public AI-security publications on adversarial attacks and secure AI development are useful SAIN course material.",
+      "sources": [
+        "https://english.aivd.nl/latest/news/2023/02/15/ai-systems-develop-them-securely",
+        "https://www.dutchitchannel.nl/news/511004/aivd-en-rdi-impact-van-generatieve-ai-vraagt-om-een-nieuwe-benadering-cybersecurity",
+        "https://nltimes.nl/2026/09/24/dutch-intelligence-services-warn-ai-making-cyberattacks-faster-easier",
+        "https://www.aivd.nl/contact"
+      ]
+    },
+    {
+      "name": "National Coordinator for Security and Counterterrorism",
+      "shortName": "NCTV",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Justice and Security",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "FOUNDATION_MODELS",
+        "DISINFORMATION"
+      ],
+      "city": "The Hague",
+      "address": "Turfmarkt 147, 2511 DP Den Haag",
+      "website": "https://www.nctv.nl",
+      "description": "Coordinator for national security and counterterrorism within the Ministry of Justice and Security, which compiles the annual Cyber Security Assessment Netherlands with input from the NCSC, AIVD and MIVD. The November 2026 edition, 'AI versnelt, verdiept en verbreedt de dreiging', concludes that malicious actors use AI in all phases of cyberattacks and that frontier AI models widen the gap between threats and digital resilience.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Cybersecuritybeeld Nederland 2026: AI versnelt, verdiept en verbreedt de dreiging",
+        "Joint statement on AI-driven cyber threats (September 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "National Cyber Security Centre (NCSC)",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "The NCSC contributes to the Cyber Security Assessment Netherlands 2026 compiled by the NCTV",
+          "source": "https://www.tweedekamer.nl/downloads/document?id=2026D56215"
+        },
+        {
+          "partner": "General Intelligence and Security Service (AIVD)",
+          "partnerCountry": "NL",
+          "type": "co_publication",
+          "description": "The AIVD contributes to the Cyber Security Assessment Netherlands 2026 compiled by the NCTV",
+          "source": "https://www.tweedekamer.nl/downloads/document?id=2026D56215"
+        },
+        {
+          "partner": "Ministry of Justice and Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The NCTV is part of the Ministry of Justice and Security",
+          "source": "https://www.nctv.nl/"
+        }
+      ],
+      "chapterNote": "The AI-focused Cyber Security Assessment 2026 is a ready-made basis for a SAIN The Hague session on AI-enabled threats, and NCTV analysts could be approached as speakers.",
+      "sources": [
+        "https://www.tweedekamer.nl/downloads/document?id=2026D56215",
+        "https://nltimes.nl/2026/09/24/dutch-intelligence-services-warn-ai-making-cyberattacks-faster-easier",
+        "https://www.nctv.nl/contact"
+      ]
+    },
+    {
+      "name": "Netherlands Forensic Institute",
+      "shortName": "NFI",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Justice and Security",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "DISINFORMATION",
+        "AI_SECURITY"
+      ],
+      "city": "The Hague",
+      "address": "Laan van Ypenburg 6, 2497 GB Den Haag",
+      "website": "https://www.forensischinstituut.nl",
+      "description": "Forensic agency of the Ministry of Justice and Security that researches the detection of AI-generated deepfakes for criminal investigations, together with the University of Amsterdam. In 2025 it presented a method that detects deepfake videos through the absence of heartbeat-related colour changes in faces, usable as a supporting technique although not yet fully validated for court use.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "Deepfake detection via blood-flow (heartbeat) analysis (2025)",
+        "Deepfake detection methods developed with the University of Amsterdam (2022)"
+      ],
+      "relationships": [
+        {
+          "partner": "University of Amsterdam",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The NFI and the University of Amsterdam have researched deepfake detection together for several years",
+          "source": "https://www.forensischinstituut.nl/en/news/new-nfi-and-university-amsterdam-methods-recognizing-deepfakes"
+        },
+        {
+          "partner": "Ministry of Justice and Security",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The NFI is an agency of the Ministry of Justice and Security",
+          "source": "https://www.forensischinstituut.nl/"
+        }
+      ],
+      "chapterNote": "NFI deepfake researchers in The Hague could give technical talks for SAIN on synthetic-media detection and forensic AI.",
+      "sources": [
+        "https://www.forensischinstituut.nl/en/news/new-nfi-and-university-amsterdam-methods-recognizing-deepfakes",
+        "https://www.forensischinstituut.nl/achtergrondverhaal/hoe-onze-hartslag-kan-verraden-dat-een-video-deepfake-eafs-2025-deel-2",
+        "https://www.dutchnews.nl/2025/05/dutch-forensic-experts-develop-deepfake-video-detector",
+        "https://www.forensischinstituut.nl/contact"
+      ]
+    },
+    {
+      "name": "Netherlands Scientific Council for Government Policy",
+      "shortName": "WRR",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ETHICS",
+        "INTERNATIONAL_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.wrr.nl/documenten/2021/11/11/opgave-ai-de-nieuwe-systeemtechnologie",
+      "description": "Independent strategic advisory council to the Dutch government. Its report no. 105 'Opgave AI. De nieuwe systeemtechnologie' (November 2021; English summary 'Mission AI. The New System Technology') frames AI as a system technology comparable to electricity and sets out five tasks for embedding it in society: demystification, contextualisation, engagement, regulation and positioning.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1972,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Project team Artificial Intelligence",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Opgave AI. De nieuwe systeemtechnologie (WRR report 105, 2021)",
+        "Mission AI. The New System Technology (English summary)"
+      ],
+      "relationships": [],
+      "chapterNote": "The WRR's AI report is a foundational text for a SAIN reading group on AI governance, and council staff in The Hague could be invited to talk about long-term AI policy.",
+      "sources": [
+        "https://www.wrr.nl/documenten/2021/11/11/opgave-ai-de-nieuwe-systeemtechnologie",
+        "https://english.wrr.nl/topics/artificial-intelligence"
+      ]
+    },
+    {
+      "name": "Advisory Council on International Affairs",
+      "shortName": "AIV",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "INTERNATIONAL_GOVERNANCE",
+        "AI_GOVERNANCE",
+        "HUMAN_RIGHTS"
+      ],
+      "city": "The Hague",
+      "address": "Rijnstraat 8, Den Haag",
+      "website": "https://www.adviesraadinternationalevraagstukken.nl",
+      "description": "Independent council advising the government and parliament on foreign policy. Its advisory letter 'AI: technologie, macht en democratische waarden in het Nederlandse buitenlandbeleid' (17 June 2025) urged the Netherlands to take a guiding international role on AI and to address AI's risks to democracy and the rule of law; the cabinet's December 2025 response called it directional for the International AI Strategy.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1997,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI: technologie, macht en democratische waarden in het Nederlandse buitenlandbeleid (June 2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The cabinet, led by the Ministry of Foreign Affairs, responded to the AIV's AI advice on 12 December 2025",
+          "source": "https://zoek.officielebekendmakingen.nl/kst-26643-1445.html"
+        }
+      ],
+      "chapterNote": "The AIV's AI advice and the cabinet response are useful SAIN reading-group material, and the council in The Hague could be approached for panel discussions on international AI governance.",
+      "sources": [
+        "https://www.eerstekamer.nl/bijlage/20250618/advies_van_de_adviesraad/document3/f=/vmocldaym9y5.pdf",
+        "https://zoek.officielebekendmakingen.nl/kst-26643-1445.html",
+        "https://www.adviesraadinternationalevraagstukken.nl/service/contact"
+      ]
+    },
+    {
+      "name": "Social and Economic Council of the Netherlands",
+      "shortName": "SER",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "advisory_council",
+      "parentOrganization": null,
+      "pillar": "Ethics & Society",
+      "domains": [
+        "AI_ETHICS",
+        "HUMAN_AI_INTERACTION",
+        "AI_GOVERNANCE"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.ser.nl/nl/publicaties/ai-en-werk",
+      "description": "Advisory council of employers' organisations, unions and independent experts. Its advice 'AI en werk – Samen naar een werkende toekomst met AI' (22 May 2025) calls for human-centred, responsible AI implementation at work with early involvement of employees; the cabinet sent its response to Parliament alongside the AI vision in November 2026.",
+      "aiSafetyRelevance": "low",
+      "founded": 1950,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AI en werk – Samen naar een werkende toekomst met AI (2025)"
+      ],
+      "relationships": [],
+      "chapterNote": "Relevant for SAIN events on AI and the labour market; SER staff in The Hague could contribute speakers on the societal impact of AI at work.",
+      "sources": [
+        "https://www.ser.nl/nl/publicaties/ai-en-werk",
+        "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+        "https://www.tweedekamer.nl/downloads/document?id=2026D56156"
+      ]
+    },
+    {
+      "name": "Standing Committee on Digital Affairs, House of Representatives",
+      "shortName": "DiZa",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "parliament",
+      "parentOrganization": "House of Representatives of the Netherlands (Tweede Kamer)",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "AI_ACT",
+        "DISINFORMATION",
+        "PUBLIC_SECTOR_ALGORITHMS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.tweedekamer.nl/kamerleden-en-commissies/commissies/digitale-zaken/kennisagenda",
+      "description": "Standing committee (vaste commissie voor Digitale Zaken) of the Dutch House of Representatives that scrutinises government policy on digitalisation, including AI, algorithms and the AI Act, and keeps a knowledge agenda on these themes. It commissioned the Rathenau Instituut study on recommender algorithms and election interference ('Scrollend naar de stembus', March 2026) and is preparing a foresight study to broaden parliament's knowledge of AI and data.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Kennisagenda Digitale Zaken (incl. AI and data foresight study)",
+        "Scrollend naar de stembus (Rathenau study for the committee, 2026)",
+        "Digitale toets (digital rule-of-law check)"
+      ],
+      "relationships": [
+        {
+          "partner": "Rathenau Instituut",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The committee asked the Rathenau Instituut to study recommender algorithms and election interference ('Scrollend naar de stembus', 11 March 2026)",
+          "source": "https://www.tweedekamer.nl/kamerleden-en-commissies/commissies/digitale-zaken/kennisagenda"
+        }
+      ],
+      "chapterNote": "Committee debates and roundtables in The Hague are public; SAIN members can follow AI debates, and the committee's knowledge agenda indicates where expert input from roundtables is sought.",
+      "sources": [
+        "https://www.tweedekamer.nl/kamerleden-en-commissies/commissies/digitale-zaken/kennisagenda",
+        "https://www.tweedekamer.nl/vergaderingen/commissievergaderingen/details?id=2026A01146"
+      ]
+    },
+    {
+      "name": "Royal Netherlands Standardization Institute",
+      "shortName": "NEN",
+      "actorGroup": "Connectors",
+      "type": "ngo",
+      "subtype": "ngo",
+      "parentOrganization": null,
+      "pillar": "Evaluation, Audit & Standards",
+      "domains": [
+        "STANDARDS_AUDITING",
+        "AI_ACT",
+        "FAIRNESS",
+        "HEALTH_AI"
+      ],
+      "city": "Delft",
+      "address": "Vlinderweg 6, 2623 AX Delft",
+      "website": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data",
+      "description": "National standards body, designated by EZK to represent the Netherlands in ISO and CEN. Its standards committee on Artificial Intelligence & Big Data mirrors CEN-CENELEC JTC 21, which drafts the harmonised standards for the EU AI Act, and contributes to ISO/IEC JTC 1/SC 42, with working groups on AI in healthcare and on ethics and fundamental rights; in June 2026 it published a Dutch Technical Agreement (NTA) on responsible use of profiling algorithms.",
+      "aiSafetyRelevance": "high",
+      "founded": 1916,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "Normcommissie Artificial Intelligence & Big Data",
+          "category": "Team"
+        },
+        {
+          "name": "Werkgroep AI in de Zorg",
+          "category": "Team"
+        },
+        {
+          "name": "Werkgroep Ethiek en fundamentele rechten",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Dutch mirror committee for CEN-CENELEC JTC 21 and ISO/IEC JTC 1/SC 42",
+        "NTA Profileringsalgoritmes (June 2026)",
+        "Webinar Europese AI-normen (October 2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "CEN-CENELEC JTC 21 Artificial Intelligence",
+          "partnerCountry": "BE",
+          "type": "curated_organisation_relation",
+          "description": "NEN's AI & Big Data committee is the Dutch mirror of JTC 21",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "ISO/IEC JTC 1/SC 42 Artificial Intelligence",
+          "partnerCountry": "CH",
+          "type": "curated_organisation_relation",
+          "description": "NEN's AI & Big Data committee contributes to SC 42",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EZK designated NEN as the formal standardisation institute representing the Netherlands in ISO and CEN",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "Dutch Data Protection Authority",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The AP is a member of NEN's AI & Big Data committee",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "Dutch Authority for Digital Infrastructure",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The RDI is a member of NEN's AI & Big Data committee",
+          "source": "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data"
+        },
+        {
+          "partner": "TNO",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "TNO is a committee member and provided the project lead for the NTA on profiling algorithms",
+          "source": "https://www.nen.nl/consultatie-gestart-voor-nederlandse-technische-afspraak-over-profileringsalgoritmes"
+        }
+      ],
+      "chapterNote": "Based in Delft, NEN lets organisations join its AI standards committee and runs public webinars and consultations; SAIN Delft students could follow AI Act standardisation through these or respond to consultations on draft standards and NTAs.",
+      "sources": [
+        "https://www.nen.nl/normcommissie-artificial-intelligence-en-big-data",
+        "https://www.nen.nl/consultatie-gestart-voor-nederlandse-technische-afspraak-over-profileringsalgoritmes",
+        "https://www.nen.nl/nieuws/start-ontwikkeling-nta--beheersmaatregelen-ten-behoeve-van-de-verantwoorde-inzet-van-risicoprofileringsalgoritmen-/"
+      ]
+    },
+    {
+      "name": "Dutch Research Council",
+      "shortName": "NWO",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "ROBUSTNESS",
+        "AI_ETHICS",
+        "AI_ACT"
+      ],
+      "city": "The Hague",
+      "address": "Laan van Nieuw Oost-Indië 300, 2593 CE Den Haag",
+      "website": "https://www.nwo.nl",
+      "description": "National research funder. It funds ROBUST, a ten-year Long-Term Programme on trustworthy AI with 17 public-private ICAI labs (about EUR 87 million in total, EUR 25 million from NWO), funded five NWA ELSA Labs on human-centred AI in 2022 together with the Netherlands AI Coalition, and runs AiNed calls including the AiNed ELSA Labs (EUR 6.8 million call, four projects launched in 2025) and AiNed Fellowship Grants.",
+      "aiSafetyRelevance": "medium",
+      "founded": null,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "ROBUST – Trustworthy AI-based Systems for Sustainable Growth (Long-Term Programme)",
+          "category": "Programme"
+        },
+        {
+          "name": "NWA ELSA Labs – Human-centred AI for an inclusive society",
+          "category": "Programme"
+        },
+        {
+          "name": "AiNed ELSA Labs and AiNed Fellowship Grants",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "ROBUST (NWO Long-Term Programme on trustworthy AI)",
+        "NWA ELSA Labs (2022)",
+        "AiNed ELSA Labs call (EUR 6.8 million)",
+        "AiNed Fellowship Grants",
+        "AiNed XS Europa"
+      ],
+      "relationships": [
+        {
+          "partner": "Innovation Center for Artificial Intelligence (ICAI)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "ROBUST, an ICAI initiative backed by the University of Amsterdam and 51 partners, is funded through NWO's Long-Term Programmes",
+          "source": "https://www.maastrichtuniversity.nl/news/artificial-intelligence-programme-robust-receives-additional-%E2%82%AC25-million-funding-nwo"
+        },
+        {
+          "partner": "AI Coalitie 4 NL",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "The 2022 ELSA Labs were funded under the joint NWO and Netherlands AI Coalition call 'Human-centred AI for an inclusive society'",
+          "source": "https://www.rug.nl/news/2022/06/elsa-labs-are-awarded-funding-by-the-nwo?lang=en"
+        },
+        {
+          "partner": "AiNed",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "NWO runs the AiNed ELSA Labs call within the National Growth Fund programme AiNed",
+          "source": "https://www.nwo.nl/en/news/call-open-68-million-euros-available-for-ained-elsa-labs-research-on-human-centred-ai"
+        },
+        {
+          "partner": "Taskforce for Applied Research SIA",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Regieorgaan SIA is an autonomous part of NWO",
+          "source": "https://regieorgaan-sia.nl/overzichtspaginas/over-regieorgaan-sia"
+        }
+      ],
+      "chapterNote": "NWO's head office is in The Hague; its AI calls (ROBUST labs, ELSA Labs) map which Dutch groups do funded trustworthy-AI research, useful for matching SAIN students to thesis and research projects.",
+      "sources": [
+        "https://www.maastrichtuniversity.nl/news/artificial-intelligence-programme-robust-receives-additional-%E2%82%AC25-million-funding-nwo",
+        "https://www.rug.nl/news/2022/06/elsa-labs-are-awarded-funding-by-the-nwo?lang=en",
+        "https://www.nwo.nl/en/news/call-open-68-million-euros-available-for-ained-elsa-labs-research-on-human-centred-ai",
+        "https://www.nwo.nl/en/news/four-research-projects-launched-for-ngf-call-ained-elsa-labs",
+        "https://www.nwo.nl/contact"
+      ]
+    },
+    {
+      "name": "The Netherlands Organisation for Health Research and Development",
+      "shortName": "ZonMw",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "HEALTH_AI",
+        "FUNDING",
+        "EVALUATIONS",
+        "AI_ETHICS"
+      ],
+      "city": "The Hague",
+      "address": "Laan van Nieuw Oost-Indië 334, 2593 CE Den Haag",
+      "website": "https://www.zonmw.nl/nl/artificial-intelligence",
+      "description": "Funder of health research and innovation. Its 2025 report 'Toekomstbestendige zorg met AI' identified knowledge gaps including validation and ethics, followed in November 2026 by the 'AI Kennisagenda 2026 – zorg en ondersteuning', and it supports the RIGH:T consortium, which is developing a validation framework for assessing generative AI in healthcare.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Signalement Toekomstbestendige zorg met AI (2025)",
+        "AI Kennisagenda 2026 – zorg en ondersteuning",
+        "RIGH:T – Responsible Implementation and Governance of generative Healthcare Technology"
+      ],
+      "relationships": [],
+      "chapterNote": "ZonMw's office is in The Hague; its AI knowledge agenda for health and care lists research questions on validating (generative) AI that could inspire SAIN student projects on health AI.",
+      "sources": [
+        "https://www.zonmw.nl/nl/artificial-intelligence",
+        "https://www.zonmw.nl/nl/contact"
+      ]
+    },
+    {
+      "name": "Taskforce for Applied Research SIA",
+      "shortName": "Regieorgaan SIA",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": "Dutch Research Council (NWO)",
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "PUBLIC_SECTOR_ALGORITHMS",
+        "EDUCATION"
+      ],
+      "city": "Utrecht",
+      "address": "Winthontlaan 2, 3526 KV Utrecht",
+      "website": "https://regieorgaan-sia.nl/calls/sprong-versnelling-ai-opschaling-in-het-publieke-domein",
+      "description": "Funder of practice-based research at Dutch universities of applied sciences and an autonomous part of NWO since 2014. In 2026 it opened 'SPRONG-versnelling: AI-opschaling in het publieke domein', a four-year grant for a multidisciplinary group of universities of applied sciences, organised through the PRIO lectors' platform, on scaling up AI solutions in the public domain faster, responsibly and sustainably.",
+      "aiSafetyRelevance": "low",
+      "founded": 2014,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "SPRONG-versnelling: AI-opschaling in het publieke domein (2026)",
+        "KIEM Arbeidsbesparende AI"
+      ],
+      "relationships": [
+        {
+          "partner": "Dutch Research Council (NWO)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "Regieorgaan SIA is an autonomous part of NWO",
+          "source": "https://regieorgaan-sia.nl/overzichtspaginas/over-regieorgaan-sia"
+        },
+        {
+          "partner": "Lectorenplatform PRIO (Praktijkgericht ICT-onderzoek)",
+          "partnerCountry": "NL",
+          "type": "collaboration",
+          "description": "The SPRONG AI call is open to groups led by PRIO lectors from 17 universities of applied sciences, a platform SIA supports",
+          "source": "https://regieorgaan-sia.nl/calls/sprong-versnelling-ai-opschaling-in-het-publieke-domein"
+        }
+      ],
+      "chapterNote": null,
+      "sources": [
+        "https://regieorgaan-sia.nl/calls/sprong-versnelling-ai-opschaling-in-het-publieke-domein",
+        "https://regieorgaan-sia.nl/overzichtspaginas/over-regieorgaan-sia",
+        "https://regieorgaan-sia.nl/contact"
+      ]
+    },
+    {
+      "name": "AiNed",
+      "shortName": null,
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "programme",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "AI_ACT",
+        "AI_ETHICS",
+        "FIELD_BUILDING",
+        "EDUCATION"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained",
+      "description": "National Growth Fund investment programme for AI (2021–2030, EUR 189 million from the fund) under the responsibility of EZK, with current programme information published by AI Coalitie 4 NL. Besides innovation labs, learning communities and fellowships it funds AiNed ELSA Labs on the ethical, legal and societal aspects of AI; the third round (opened September 2026) focuses on 'AI Lifecycle Compliance', developing practical guides and RegTech tools for complying with the EU AI Act, with a supervisor involved in each use case.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2021,
+      "sizeBand": "unknown",
+      "departments": [
+        {
+          "name": "AiNed ELSA Labs",
+          "category": "Programme"
+        },
+        {
+          "name": "AiNed Innovation Labs",
+          "category": "Programme"
+        },
+        {
+          "name": "AiNed Learning Communities",
+          "category": "Programme"
+        },
+        {
+          "name": "AiNed Fellowship Grants",
+          "category": "Programme"
+        }
+      ],
+      "flagshipProjects": [
+        "AiNed ELSA Labs, third round on AI Lifecycle Compliance (2026)",
+        "AiNed Innovation Labs",
+        "AiNed Fellowship Grants",
+        "MIT R&D-samenwerkingsprojecten AI (2026)"
+      ],
+      "relationships": [
+        {
+          "partner": "National Growth Fund (Nationaal Groeifonds)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "AiNed received EUR 189 million from the National Growth Fund (round 1)",
+          "source": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained"
+        },
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "EZK is the ministry responsible for AiNed",
+          "source": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained"
+        },
+        {
+          "partner": "AI Coalitie 4 NL",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "AIC4NL publishes current AiNed information and launched the third AiNed ELSA Labs round (September 2026)",
+          "source": "https://aic4nl.nl/nieuws/derde-ronde-ained-elsa-labs/"
+        },
+        {
+          "partner": "Dutch Research Council (NWO)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "NWO runs AiNed ELSA Labs and fellowship calls",
+          "source": "https://www.nwo.nl/en/news/four-research-projects-launched-for-ngf-call-ained-elsa-labs"
+        },
+        {
+          "partner": "Netherlands Enterprise Agency (RVO)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "RVO runs the AiNed MIT R&D collaboration call for SME AI projects",
+          "source": "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai"
+        }
+      ],
+      "chapterNote": "AiNed ELSA Lab calls bring together companies, knowledge institutions and supervisors around AI Act compliance cases; SAIN The Hague could connect students to these labs for thesis projects or co-host events with the programme.",
+      "sources": [
+        "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained",
+        "https://aic4nl.nl/nieuws/derde-ronde-ained-elsa-labs/",
+        "https://www.nwo.nl/en/news/call-open-68-million-euros-available-for-ained-elsa-labs-research-on-human-centred-ai",
+        "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai"
+      ]
+    },
+    {
+      "name": "National Growth Fund",
+      "shortName": "Nationaal Groeifonds",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "funder",
+      "parentOrganization": null,
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING",
+        "EDUCATION",
+        "FIELD_BUILDING"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.nationaalgroeifonds.nl",
+      "description": "Government investment fund that invests more than EUR 11 billion in 50 long-term innovation projects, assessed and monitored by an independent advisory committee. Its AI-related projects include AiNed (EUR 189 million) and the National Education Lab AI (NOLAI, EUR 91.5 million awarded plus EUR 51.1 million conditionally), and in September 2026 the cabinet announced its intention to open a new round.",
+      "aiSafetyRelevance": "low",
+      "founded": null,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "AiNed",
+        "Nationaal Onderwijslab AI (NOLAI)"
+      ],
+      "relationships": [
+        {
+          "partner": "AiNed",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "The fund awarded EUR 189 million to AiNed",
+          "source": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained"
+        },
+        {
+          "partner": "Nationaal Onderwijslab AI (NOLAI)",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "The fund awarded EUR 91.5 million to NOLAI, plus EUR 51.1 million conditionally",
+          "source": "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-onderwijs/nationaal-onderwijslab"
+        }
+      ],
+      "chapterNote": "Mainly relevant as the funder behind AiNed and NOLAI; direct engagement potential for a student chapter is limited.",
+      "sources": [
+        "https://www.nationaalgroeifonds.nl",
+        "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained",
+        "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-onderwijs/nationaal-onderwijslab"
+      ]
+    },
+    {
+      "name": "Netherlands Enterprise Agency",
+      "shortName": "RVO",
+      "actorGroup": "Finance",
+      "type": "government",
+      "subtype": "agency",
+      "parentOrganization": "Ministry of Economic Affairs and Climate Policy",
+      "pillar": "Funding & Programmes",
+      "domains": [
+        "FUNDING"
+      ],
+      "city": "The Hague",
+      "address": "Prinses Beatrixlaan 2, 2595 AL Den Haag",
+      "website": "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai",
+      "description": "Government agency that executes subsidy schemes, including AiNed instruments such as the 2026 MIT R&D collaboration call for SME AI projects (EUR 3.55 million, 18 projects funded), which requires an approach to trustworthy and human-centred AI, and grants for AiNed innovation labs. It also documents EU Recovery and Resilience Facility support for Dutch AI programmes such as the AiNed ELSA Labs.",
+      "aiSafetyRelevance": "low",
+      "founded": 2014,
+      "sizeBand": "250+",
+      "departments": [],
+      "flagshipProjects": [
+        "MIT R&D-samenwerkingsprojecten AI (AiNed, 2026)",
+        "AiNed innovation lab grants"
+      ],
+      "relationships": [
+        {
+          "partner": "Ministry of Economic Affairs and Climate Policy",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "RVO runs the AiNed MIT R&D AI call on behalf of EZK",
+          "source": "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai"
+        },
+        {
+          "partner": "AiNed",
+          "partnerCountry": "NL",
+          "type": "subsidy_consortium",
+          "description": "RVO executes AiNed subsidy calls",
+          "source": "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai"
+        }
+      ],
+      "chapterNote": "Useful mainly as a source of AI subsidy information for start-ups or projects emerging from SAIN; RVO has an office in The Hague.",
+      "sources": [
+        "https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten-ai",
+        "https://www.rvo.nl/sites/default/files/2026-08/Maatwerkbeschikking%2017082026%20NGFAI2503%20Besluit%20tot%20verlening%20subsidie.pdf",
+        "https://www.rvo.nl/onderwerpen/met-europese-steun-werkt-nederland-aan-verantwoord-ai-gebruik",
+        "https://www.rvo.nl/onderwerpen/contact/vestigingen"
+      ]
+    },
+    {
+      "name": "European Union Agency for Law Enforcement Cooperation",
+      "shortName": "Europol",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "CYBERSECURITY",
+        "DISINFORMATION",
+        "AI_ACT"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.europol.europa.eu/operations-services-and-innovation/innovation-lab",
+      "description": "EU law-enforcement agency based in The Hague. Its Innovation Lab published the observatory report 'AI and Policing' (2024) on the benefits and risks of AI for law enforcement and on AI Act compliance, and its EU Serious and Organised Crime Threat Assessment 2025 warned that AI acts as a catalyst for crime through deepfakes, voice cloning and AI-generated child abuse material.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1999,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Europol Innovation Lab",
+          "category": "Lab"
+        },
+        {
+          "name": "European Cybercrime Centre (EC3)",
+          "category": "Centre"
+        }
+      ],
+      "flagshipProjects": [
+        "AI and Policing: The Benefits and Challenges of Artificial Intelligence for Law Enforcement (Innovation Lab, 2024)",
+        "EU Serious and Organised Crime Threat Assessment 2025 (AI as crime catalyst)"
+      ],
+      "relationships": [],
+      "chapterNote": "Europol in The Hague is relevant for SAIN talks on AI-enabled crime and on law-enforcement use of AI, and its public Innovation Lab reports are good discussion material.",
+      "sources": [
+        "https://eucrim.eu/news/europol-report-benefits-and-challenges-of-ai-for-law-enforcement/",
+        "https://www.nbcnews.com/tech/security/ai-turbocharging-organized-crime-eu-police-agency-warns-rcna196939",
+        "https://www.europol.europa.eu/operations-services-and-innovation/innovation-lab"
+      ]
+    },
+    {
+      "name": "NATO Communications and Information Agency",
+      "shortName": "NCIA",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": "North Atlantic Treaty Organization (NATO)",
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "MILITARY_AI",
+        "CYBERSECURITY",
+        "AI_SECURITY"
+      ],
+      "city": "The Hague",
+      "address": "Oude Waalsdorperweg 61, 2597 AK The Hague",
+      "website": "https://www.ncia.nato.int",
+      "description": "NATO's technology and cyber agency, with a major campus in The Hague that hosts the NATO Cyber Security Centre. In 2025 it acquired the AI-enabled Maven Smart System NATO for Allied Command Operations, a data-fusion and decision-support platform drawing on machine learning and large language models.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2012,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "NATO Cyber Security Centre",
+          "category": "Centre"
+        }
+      ],
+      "flagshipProjects": [
+        "Maven Smart System NATO (acquired 2025)"
+      ],
+      "relationships": [
+        {
+          "partner": "The Hague Security Delta (HSD)",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "NCIA is a network partner of HSD and takes part in its International Cyber Security Summer School",
+          "source": "https://securitydelta.nl/nl/partners/partneroverzicht/nato-communications-and-information-agency"
+        }
+      ],
+      "chapterNote": "NCIA's Hague campus and its role in The Hague Security Delta's cyber summer school suggest routes for SAIN talks or career events on military AI and cyber.",
+      "sources": [
+        "https://securitydelta.nl/nl/partners/partneroverzicht/nato-communications-and-information-agency",
+        "https://defensescoop.com/2025/04/14/nato-palantir-maven-smart-system-contract/",
+        "https://www.ncia.nato.int/newsroom/news/nato-acquires-aienabled-warfighting-system"
+      ]
+    },
+    {
+      "name": "UNICRI Centre for Artificial Intelligence and Robotics",
+      "shortName": null,
+      "actorGroup": "Knowledge",
+      "type": "research",
+      "subtype": "international_org",
+      "parentOrganization": "United Nations Interregional Crime and Justice Research Institute (UNICRI)",
+      "pillar": "Governance, Policy & Law",
+      "domains": [
+        "AI_GOVERNANCE",
+        "HUMAN_RIGHTS",
+        "AI_ETHICS",
+        "EDUCATION"
+      ],
+      "city": "The Hague",
+      "address": "Alexanderveld 5, 2585 DB The Hague",
+      "website": "https://www.unicri.org/robotics",
+      "description": "UN centre established in The Hague in 2017, under a host country agreement signed by the Dutch Ministry of Foreign Affairs, that works on AI and robotics in crime prevention, criminal justice and law enforcement. With INTERPOL it developed a toolkit for the responsible use of AI by law enforcement, and it runs initiatives such as AI for Safer Children against online child sexual abuse.",
+      "aiSafetyRelevance": "medium",
+      "founded": 2017,
+      "sizeBand": "unknown",
+      "departments": [],
+      "flagshipProjects": [
+        "Toolkit for responsible AI innovation in law enforcement (with INTERPOL)",
+        "AI for Safer Children",
+        "Global Meetings on AI for Law Enforcement (with INTERPOL)"
+      ],
+      "relationships": [
+        {
+          "partner": "INTERPOL",
+          "partnerCountry": "FR",
+          "type": "collaboration",
+          "description": "Joint global meetings on AI for law enforcement and a jointly developed toolkit for responsible AI use by law enforcement",
+          "source": "https://en.wikipedia.org/wiki/UNICRI_Centre_for_AI_and_Robotics"
+        },
+        {
+          "partner": "Ministry of Foreign Affairs",
+          "partnerCountry": "NL",
+          "type": "curated_organisation_relation",
+          "description": "The Dutch Ministry of Foreign Affairs signed the host country agreement for the Centre",
+          "source": "https://en.wikipedia.org/wiki/UNICRI_Centre_for_AI_and_Robotics"
+        }
+      ],
+      "chapterNote": "Located in The Hague, the centre is a potential source of speakers on AI in law enforcement and human rights, and UNICRI's courses on AI, ethics and human rights could complement SAIN's programme.",
+      "sources": [
+        "https://www.unicri.org/robotics",
+        "https://en.wikipedia.org/wiki/UNICRI_Centre_for_AI_and_Robotics"
+      ]
+    },
+    {
+      "name": "Organisation for the Prohibition of Chemical Weapons",
+      "shortName": "OPCW",
+      "actorGroup": "Government",
+      "type": "government",
+      "subtype": "international_org",
+      "parentOrganization": null,
+      "pillar": "AI Security & Defence",
+      "domains": [
+        "AI_SECURITY",
+        "INTERNATIONAL_GOVERNANCE",
+        "FOUNDATION_MODELS"
+      ],
+      "city": "The Hague",
+      "address": null,
+      "website": "https://www.opcw.org",
+      "description": "International organisation in The Hague that implements the Chemical Weapons Convention. A Temporary Working Group on AI of its Scientific Advisory Board concluded in its 2026 final report that AI tools that accelerate legitimate chemistry could be misused to design harmful chemicals more quickly or with less expertise, and recommended action on monitoring AI, outreach, verification, organisational readiness and capacity building.",
+      "aiSafetyRelevance": "medium",
+      "founded": 1997,
+      "sizeBand": "250+",
+      "departments": [
+        {
+          "name": "Scientific Advisory Board – Temporary Working Group on Artificial Intelligence",
+          "category": "Team"
+        }
+      ],
+      "flagshipProjects": [
+        "Final Report of the SAB Temporary Working Group on AI (2026)"
+      ],
+      "relationships": [],
+      "chapterNote": "The OPCW's work on AI-enabled chemical risks is a concrete CBRN-misuse case for SAIN The Hague, and its scientific staff could be approached for talks on AI and chemical-weapons verification.",
+      "sources": [
+        "https://www.opcw.org/sites/default/files/documents/2026/03/Final%20Report%20of%20the%20SAB%27s%20TWG%20on%20AI%20FINAL%20VERSION.pdf",
+        "https://www.opcw.org"
+      ]
+    }
+  ]
+}
